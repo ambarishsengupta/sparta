@@ -1,0 +1,1563 @@
+{
+ "themes": [
+  {
+   "id": "TH-1",
+   "title": "I can't see or trust what I own",
+   "colour": "1E88E5",
+   "clusters": [
+    "AF-01",
+    "AF-02",
+    "AF-03"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "TH-2",
+   "title": "Getting dressed is a daily decision tax",
+   "colour": "8E24AA",
+   "clusters": [
+    "AF-04",
+    "AF-05",
+    "AF-06",
+    "AF-07",
+    "AF-08",
+    "AF-09"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "TH-3",
+   "title": "Adding things has to be effortless",
+   "colour": "00897B",
+   "clusters": [
+    "AF-10",
+    "AF-11",
+    "AF-12",
+    "AF-13"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "TH-4",
+   "title": "Buying smarter: spend, wishlists, gaps and proof",
+   "colour": "FB8C00",
+   "clusters": [
+    "AF-14",
+    "AF-15",
+    "AF-16",
+    "AF-17"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "TH-5",
+   "title": "Occasions, festivals, climate and tailors change the rules",
+   "colour": "F4511E",
+   "clusters": [
+    "AF-18",
+    "AF-19",
+    "AF-20",
+    "AF-21"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "TH-6",
+   "title": "Trust, privacy and control",
+   "colour": "5E35B1",
+   "clusters": [
+    "AF-22",
+    "AF-23",
+    "AF-24",
+    "AF-25",
+    "AF-26"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "TH-7",
+   "title": "Who the app is for and what it leaves out",
+   "colour": "546E7A",
+   "clusters": [
+    "AF-27",
+    "AF-28",
+    "AF-29",
+    "AF-30",
+    "AF-31"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "THV-1",
+   "title": "Brands plan ranges blind",
+   "colour": "37474F",
+   "clusters": [
+    "AFV-01",
+    "AFV-02",
+    "AFV-03"
+   ],
+   "vendor": true
+  },
+  {
+   "id": "THV-2",
+   "title": "Trust in aggregates",
+   "colour": "455A64",
+   "clusters": [
+    "AFV-04"
+   ],
+   "vendor": true
+  },
+  {
+   "id": "THV-3",
+   "title": "Cuts that make the report actionable",
+   "colour": "607D8B",
+   "clusters": [
+    "AFV-05",
+    "AFV-06",
+    "AFV-07"
+   ],
+   "vendor": true
+  }
+ ],
+ "clusters": [
+  {
+   "id": "AF-01",
+   "title": "Can't see what I own",
+   "codes": [
+    "C-01"
+   ],
+   "summary": "Clothes sit in two cupboards, a trunk and a pile; people rediscover items.",
+   "obs": [
+    "OBS-IDI01-01",
+    "OBS-IDI01-14",
+    "OBS-IDI02-01",
+    "OBS-IDI03-01",
+    "OBS-IDI03-11",
+    "OBS-IDI04-01",
+    "OBS-IDI05-07",
+    "OBS-IDI05-12",
+    "OBS-IDI06-01",
+    "OBS-IDI07-01",
+    "OBS-IDI08-01",
+    "OBS-IDI08-11",
+    "OBS-IDI09-12",
+    "OBS-IDI10-01",
+    "OBS-PC07-02",
+    "OBS-PC12-01",
+    "OBS-PC16-02",
+    "OBS-PC26-01",
+    "OBS-PC34-01",
+    "OBS-PC36-01",
+    "OBS-PC51-01"
+   ]
+  },
+  {
+   "id": "AF-02",
+   "title": "Buying what I already have",
+   "codes": [
+    "C-02"
+   ],
+   "summary": "Duplicates (blue shirts, black tees, white sneakers) are bought in sales and impulse.",
+   "obs": [
+    "OBS-IDI01-02",
+    "OBS-IDI03-04",
+    "OBS-IDI05-06",
+    "OBS-IDI06-04",
+    "OBS-IDI09-02",
+    "OBS-PC04-01",
+    "OBS-PC13-02",
+    "OBS-PC15-01",
+    "OBS-PC21-02",
+    "OBS-PC40-01"
+   ]
+  },
+  {
+   "id": "AF-03",
+   "title": "Wear and replacement come as a surprise",
+   "codes": [
+    "C-12"
+   ],
+   "summary": "Collars, soles and silk fade; people notice late and replace at full price.",
+   "obs": [
+    "OBS-IDI04-19",
+    "OBS-IDI04-20",
+    "OBS-IDI09-03",
+    "OBS-IDI09-13",
+    "OBS-IDI10-16",
+    "OBS-PC12-02",
+    "OBS-PC17-01",
+    "OBS-PC22-02",
+    "OBS-PC40-02",
+    "OBS-PC42-01",
+    "OBS-PC45-02",
+    "OBS-PC47-02",
+    "OBS-PC54-01"
+   ]
+  },
+  {
+   "id": "AF-04",
+   "title": "Full cupboard, nothing to wear",
+   "codes": [
+    "C-03"
+   ],
+   "summary": "Owning is not the problem; people rotate a few safe combinations.",
+   "obs": [
+    "OBS-IDI05-01",
+    "OBS-IDI05-02",
+    "OBS-IDI05-04",
+    "OBS-IDI06-02",
+    "OBS-PC03-02",
+    "OBS-PC22-01",
+    "OBS-PC24-01"
+   ]
+  },
+  {
+   "id": "AF-05",
+   "title": "No time in the morning",
+   "codes": [
+    "C-05"
+   ],
+   "summary": "Ten seconds to choose; packing from what is clean; three answers are enough.",
+   "obs": [
+    "OBS-IDI03-02",
+    "OBS-IDI03-03",
+    "OBS-IDI03-14",
+    "OBS-IDI05-03",
+    "OBS-PC14-02"
+   ]
+  },
+  {
+   "id": "AF-06",
+   "title": "Unsure what goes with what",
+   "codes": [
+    "C-23"
+   ],
+   "summary": "Colour and pattern doubt; fear of being laughed at; a spouse or sibling is the authority.",
+   "obs": [
+    "OBS-IDI01-03",
+    "OBS-IDI05-05",
+    "OBS-IDI06-03",
+    "OBS-IDI09-16",
+    "OBS-IDI10-03",
+    "OBS-PC24-02",
+    "OBS-PC25-01",
+    "OBS-PC33-02"
+   ]
+  },
+  {
+   "id": "AF-07",
+   "title": "Occasions raise the stakes",
+   "codes": [
+    "C-04"
+   ],
+   "summary": "Weddings, interviews, client meetings and functions force improvisation.",
+   "obs": [
+    "OBS-IDI02-02",
+    "OBS-IDI04-02",
+    "OBS-IDI07-04",
+    "OBS-IDI10-02",
+    "OBS-PC21-01",
+    "OBS-PC30-01"
+   ]
+  },
+  {
+   "id": "AF-08",
+   "title": "I want to know why",
+   "codes": [
+    "C-18"
+   ],
+   "summary": "A one-line reason makes a suggestion trusted and teaches the rule.",
+   "obs": [
+    "OBS-IDI01-04",
+    "OBS-IDI01-18",
+    "OBS-IDI02-15",
+    "OBS-IDI03-13",
+    "OBS-IDI04-11",
+    "OBS-IDI05-14",
+    "OBS-IDI05-16",
+    "OBS-IDI06-12",
+    "OBS-IDI08-14",
+    "OBS-IDI10-13",
+    "OBS-IDI10-22",
+    "OBS-PC05-02",
+    "OBS-PC08-02"
+   ]
+  },
+  {
+   "id": "AF-09",
+   "title": "I want to stay in control",
+   "codes": [
+    "C-17"
+   ],
+   "summary": "Swap, reject, no repeats; show me, do not tell me.",
+   "obs": [
+    "OBS-IDI01-16",
+    "OBS-IDI01-19",
+    "OBS-IDI05-15",
+    "OBS-IDI06-13",
+    "OBS-IDI08-15"
+   ]
+  },
+  {
+   "id": "AF-10",
+   "title": "Typing is homework",
+   "codes": [
+    "C-07"
+   ],
+   "summary": "Long item forms, long setup and a ten-minute tolerance are exit triggers.",
+   "obs": [
+    "OBS-IDI01-15",
+    "OBS-IDI02-21",
+    "OBS-IDI03-20",
+    "OBS-IDI05-13",
+    "OBS-IDI05-22",
+    "OBS-IDI09-01",
+    "OBS-IDI09-22",
+    "OBS-PC08-01"
+   ]
+  },
+  {
+   "id": "AF-11",
+   "title": "Photos are easier than typing",
+   "codes": [
+    "C-08"
+   ],
+   "summary": "Photo with auto category works for branded and stitched pieces; the seed catalogue works for basics.",
+   "obs": [
+    "OBS-IDI03-12",
+    "OBS-IDI04-10",
+    "OBS-IDI06-11",
+    "OBS-IDI08-13",
+    "OBS-IDI09-14",
+    "OBS-IDI10-12"
+   ]
+  },
+  {
+   "id": "AF-12",
+   "title": "Weak phones and weak data",
+   "codes": [
+    "C-19",
+    "C-28"
+   ],
+   "summary": "Full storage, slow data, patchy Wi-Fi: heavy apps and big uploads are avoided.",
+   "obs": [
+    "OBS-IDI01-11",
+    "OBS-IDI01-13",
+    "OBS-IDI02-08",
+    "OBS-IDI02-11",
+    "OBS-IDI02-13",
+    "OBS-IDI03-22",
+    "OBS-IDI04-21",
+    "OBS-IDI06-09",
+    "OBS-IDI07-21",
+    "OBS-IDI09-11",
+    "OBS-IDI10-09",
+    "OBS-IDI10-19",
+    "OBS-PC27-02",
+    "OBS-PC35-01",
+    "OBS-PC48-01",
+    "OBS-PC50-01",
+    "OBS-PC52-02"
+   ]
+  },
+  {
+   "id": "AF-13",
+   "title": "One tap to sign in",
+   "codes": [
+    "C-20"
+   ],
+   "summary": "Google sign-in is the default; new passwords end the session.",
+   "obs": [
+    "OBS-IDI01-12",
+    "OBS-IDI02-10",
+    "OBS-IDI05-11",
+    "OBS-IDI08-22"
+   ]
+  },
+  {
+   "id": "AF-14",
+   "title": "Spend is invisible",
+   "codes": [
+    "C-06"
+   ],
+   "summary": "People want a monthly view of clothing spend and cost sense.",
+   "obs": [
+    "OBS-IDI01-06",
+    "OBS-IDI02-03",
+    "OBS-IDI03-07",
+    "OBS-IDI06-06",
+    "OBS-IDI07-06",
+    "OBS-IDI08-07",
+    "OBS-IDI09-06",
+    "OBS-IDI10-21",
+    "OBS-PC38-01",
+    "OBS-PC54-02"
+   ]
+  },
+  {
+   "id": "AF-15",
+   "title": "Wishlists live in screenshots and carts",
+   "codes": [
+    "C-11"
+   ],
+   "summary": "Plans for sales, festivals and salary days sit in Notes, carts or notebooks.",
+   "obs": [
+    "OBS-IDI01-07",
+    "OBS-IDI02-06",
+    "OBS-IDI04-05",
+    "OBS-IDI06-07",
+    "OBS-IDI07-03",
+    "OBS-IDI08-03",
+    "OBS-IDI09-04",
+    "OBS-PC18-02",
+    "OBS-PC42-02"
+   ]
+  },
+  {
+   "id": "AF-16",
+   "title": "What single piece next?",
+   "codes": [
+    "C-25",
+    "C-24"
+   ],
+   "summary": "Users want the one purchase that unlocks most outfits and outfits around a new piece.",
+   "obs": [
+    "OBS-IDI01-08",
+    "OBS-IDI01-20",
+    "OBS-IDI01-21",
+    "OBS-IDI02-16",
+    "OBS-IDI03-15",
+    "OBS-IDI03-16",
+    "OBS-IDI04-13",
+    "OBS-IDI04-14",
+    "OBS-IDI05-17",
+    "OBS-IDI05-18",
+    "OBS-IDI06-14",
+    "OBS-IDI06-15",
+    "OBS-IDI07-14",
+    "OBS-IDI07-15",
+    "OBS-IDI08-16",
+    "OBS-IDI08-17",
+    "OBS-IDI09-17",
+    "OBS-IDI09-18",
+    "OBS-IDI10-14",
+    "OBS-IDI10-15",
+    "OBS-PC44-02"
+   ]
+  },
+  {
+   "id": "AF-17",
+   "title": "Receipts and proof are scattered",
+   "codes": [
+    "C-09",
+    "C-10"
+   ],
+   "summary": "Email, SMS, WhatsApp, paper slips; returns and warranties are missed.",
+   "obs": [
+    "OBS-IDI01-05",
+    "OBS-IDI02-05",
+    "OBS-IDI03-05",
+    "OBS-IDI03-06",
+    "OBS-IDI04-04",
+    "OBS-IDI04-22",
+    "OBS-IDI05-08",
+    "OBS-IDI06-05",
+    "OBS-IDI06-22",
+    "OBS-IDI07-22",
+    "OBS-IDI08-06",
+    "OBS-IDI10-05",
+    "OBS-PC04-02",
+    "OBS-PC15-02",
+    "OBS-PC31-02",
+    "OBS-PC39-02",
+    "OBS-PC49-02",
+    "OBS-PC53-02"
+   ]
+  },
+  {
+   "id": "AF-18",
+   "title": "Festive and wedding dressing",
+   "codes": [
+    "C-21"
+   ],
+   "summary": "Navratri, Puja, Diwali, Eid and weddings are first-class occasions with their own garments.",
+   "obs": [
+    "OBS-IDI04-12",
+    "OBS-IDI07-02",
+    "OBS-IDI07-10",
+    "OBS-IDI07-12",
+    "OBS-IDI07-13",
+    "OBS-IDI08-02",
+    "OBS-IDI08-21",
+    "OBS-PC23-02",
+    "OBS-PC26-02",
+    "OBS-PC53-01"
+   ]
+  },
+  {
+   "id": "AF-19",
+   "title": "Weather and season",
+   "codes": [
+    "C-22"
+   ],
+   "summary": "Monsoon, humidity and winter decide fabric and layering.",
+   "obs": [
+    "OBS-IDI04-18",
+    "OBS-IDI07-07",
+    "OBS-IDI08-05",
+    "OBS-PC03-01",
+    "OBS-PC07-01",
+    "OBS-PC09-01",
+    "OBS-PC16-01",
+    "OBS-PC23-01",
+    "OBS-PC31-01",
+    "OBS-PC34-02",
+    "OBS-PC48-02"
+   ]
+  },
+  {
+   "id": "AF-20",
+   "title": "Stitched and unbranded pieces",
+   "codes": [
+    "C-31"
+   ],
+   "summary": "Tailor-made and market clothes have no brand, tag or bill.",
+   "obs": [
+    "OBS-IDI02-04",
+    "OBS-IDI02-12",
+    "OBS-IDI04-03",
+    "OBS-IDI07-05",
+    "OBS-IDI07-11",
+    "OBS-IDI07-20",
+    "OBS-IDI10-04",
+    "OBS-PC06-01",
+    "OBS-PC13-01"
+   ]
+  },
+  {
+   "id": "AF-21",
+   "title": "Clean, ironed and ready",
+   "codes": [
+    "C-34"
+   ],
+   "summary": "Availability (washed, ironed, borrowed) shapes the choice more than style.",
+   "obs": [
+    "OBS-IDI06-20",
+    "OBS-PC14-01",
+    "OBS-PC27-01",
+    "OBS-PC30-02",
+    "OBS-PC32-01",
+    "OBS-PC33-01"
+   ]
+  },
+  {
+   "id": "AF-22",
+   "title": "Wary of sharing and spam",
+   "codes": [
+    "C-14"
+   ],
+   "summary": "Past loan-app and coupon spam makes \"anonymous\" a claim to verify.",
+   "obs": [
+    "OBS-IDI01-23",
+    "OBS-IDI02-18",
+    "OBS-IDI02-19",
+    "OBS-IDI03-18",
+    "OBS-IDI04-06",
+    "OBS-IDI04-15",
+    "OBS-IDI04-16",
+    "OBS-IDI06-17",
+    "OBS-IDI08-08",
+    "OBS-IDI08-18",
+    "OBS-IDI09-09",
+    "OBS-IDI09-20",
+    "OBS-IDI10-06",
+    "OBS-IDI10-17",
+    "OBS-PC05-01",
+    "OBS-PC17-02",
+    "OBS-PC38-02",
+    "OBS-PC41-01",
+    "OBS-PC47-01"
+   ]
+  },
+  {
+   "id": "AF-23",
+   "title": "Fine if grouped and anonymous",
+   "codes": [
+    "C-15"
+   ],
+   "summary": "Many accept grouped data if the group size and the exit are clear.",
+   "obs": [
+    "OBS-IDI01-09",
+    "OBS-IDI02-07",
+    "OBS-IDI03-09",
+    "OBS-IDI05-09",
+    "OBS-IDI05-20",
+    "OBS-IDI06-08",
+    "OBS-IDI07-08",
+    "OBS-IDI07-17",
+    "OBS-IDI09-08"
+   ]
+  },
+  {
+   "id": "AF-24",
+   "title": "No AI training",
+   "codes": [
+    "C-16"
+   ],
+   "summary": "A hard line for a vocal minority; wants a separate consent.",
+   "obs": [
+    "OBS-IDI01-10",
+    "OBS-IDI04-08",
+    "OBS-IDI05-10",
+    "OBS-IDI08-09",
+    "OBS-IDI09-10",
+    "OBS-PC41-02"
+   ]
+  },
+  {
+   "id": "AF-25",
+   "title": "Export, delete and minimal data",
+   "codes": [
+    "C-26",
+    "C-27"
+   ],
+   "summary": "A visible leave button, full deletion and no extra personal fields.",
+   "obs": [
+    "OBS-IDI03-10",
+    "OBS-IDI04-07",
+    "OBS-IDI06-18",
+    "OBS-IDI10-07",
+    "OBS-IDI10-08",
+    "OBS-IDI10-20"
+   ]
+  },
+  {
+   "id": "AF-26",
+   "title": "Don't nag me",
+   "codes": [
+    "C-13"
+   ],
+   "summary": "Daily logs are dropped within a week; reminders get the app deleted.",
+   "obs": [
+    "OBS-IDI01-22",
+    "OBS-IDI02-17",
+    "OBS-IDI03-17",
+    "OBS-IDI05-19",
+    "OBS-IDI06-16",
+    "OBS-IDI07-16",
+    "OBS-IDI08-12",
+    "OBS-IDI09-07",
+    "OBS-PC36-02",
+    "OBS-PC45-01"
+   ]
+  },
+  {
+   "id": "AF-27",
+   "title": "My language",
+   "codes": [
+    "C-30"
+   ],
+   "summary": "Hindi and regional languages decide whether family and Tier 2 users can start.",
+   "obs": [
+    "OBS-IDI02-09",
+    "OBS-IDI02-22",
+    "OBS-IDI04-17",
+    "OBS-IDI06-10",
+    "OBS-IDI06-21",
+    "OBS-IDI07-09",
+    "OBS-IDI07-19",
+    "OBS-IDI08-10",
+    "OBS-IDI10-11",
+    "OBS-IDI10-18",
+    "OBS-PC25-02",
+    "OBS-PC35-02",
+    "OBS-PC50-02",
+    "OBS-PC51-02",
+    "OBS-PC52-01"
+   ]
+  },
+  {
+   "id": "AF-28",
+   "title": "Bring my people",
+   "codes": [
+    "C-32"
+   ],
+   "summary": "Friends, spouse and family want to join or share a plan; invitation-only blocks it.",
+   "obs": [
+    "OBS-IDI01-24",
+    "OBS-IDI02-20",
+    "OBS-IDI03-19",
+    "OBS-IDI04-09",
+    "OBS-IDI05-21",
+    "OBS-IDI06-19",
+    "OBS-IDI07-18",
+    "OBS-IDI08-04",
+    "OBS-IDI08-19",
+    "OBS-PC06-02",
+    "OBS-PC32-02"
+   ]
+  },
+  {
+   "id": "AF-29",
+   "title": "Store app expectation",
+   "codes": [
+    "C-36"
+   ],
+   "summary": "Some expect an app in a store and do not know where to find a website again.",
+   "obs": [
+    "OBS-IDI01-25",
+    "OBS-IDI10-10"
+   ]
+  },
+  {
+   "id": "AF-30",
+   "title": "Resale and inspiration",
+   "codes": [
+    "C-33",
+    "C-37"
+   ],
+   "summary": "Selling old pieces and saving creator looks are adjacent wishes.",
+   "obs": [
+    "OBS-IDI08-20",
+    "OBS-IDI09-05",
+    "OBS-IDI09-19",
+    "OBS-IDI09-21",
+    "OBS-PC09-02",
+    "OBS-PC39-01",
+    "OBS-PC43-01",
+    "OBS-PC43-02"
+   ]
+  },
+  {
+   "id": "AF-31",
+   "title": "Email and SMS receipts, other currencies",
+   "codes": [
+    "C-35",
+    "C-29"
+   ],
+   "summary": "Most receipts arrive digitally; some buy abroad.",
+   "obs": [
+    "OBS-IDI01-17",
+    "OBS-IDI02-14",
+    "OBS-IDI03-08",
+    "OBS-IDI03-21",
+    "OBS-IDI09-15",
+    "OBS-PC18-01",
+    "OBS-PC44-01",
+    "OBS-PC49-01"
+   ]
+  },
+  {
+   "id": "AFV-01",
+   "title": "Rear-view-mirror planning",
+   "codes": [
+    "C-V1"
+   ],
+   "summary": "Ranges come from past sales and gut feel; saturation is invisible.",
+   "obs": [
+    "OBS-IDI11-01",
+    "OBS-IDI11-02",
+    "OBS-IDI12-01",
+    "OBS-IDI12-02",
+    "OBS-PV03-01"
+   ]
+  },
+  {
+   "id": "AFV-02",
+   "title": "Dead stock and markdowns",
+   "codes": [
+    "C-V2"
+   ],
+   "summary": "Misjudged colours and fits lead to markdowns and credit stress.",
+   "obs": [
+    "OBS-IDI11-03",
+    "OBS-IDI12-03",
+    "OBS-IDI12-19",
+    "OBS-PV03-02"
+   ]
+  },
+  {
+   "id": "AFV-03",
+   "title": "Marketplaces keep the customer",
+   "codes": [
+    "C-V3"
+   ],
+   "summary": "No cohorts, wishlists or names from marketplaces.",
+   "obs": [
+    "OBS-IDI11-04",
+    "OBS-IDI11-21",
+    "OBS-IDI12-04"
+   ]
+  },
+  {
+   "id": "AFV-04",
+   "title": "Aggregates only, with coverage and a clear agreement",
+   "codes": [
+    "C-V6"
+   ],
+   "summary": "Accept groups; want coverage, bias notes and a plain agreement.",
+   "obs": [
+    "OBS-IDI11-08",
+    "OBS-IDI11-09",
+    "OBS-IDI11-12",
+    "OBS-IDI11-13",
+    "OBS-IDI11-14",
+    "OBS-IDI11-18",
+    "OBS-IDI11-19",
+    "OBS-IDI12-10",
+    "OBS-IDI12-11"
+   ]
+  },
+  {
+   "id": "AFV-05",
+   "title": "Gaps and replacement signals",
+   "codes": [
+    "C-V4",
+    "C-V8"
+   ],
+   "summary": "High wishlist with low ownership and worn bands would change buys.",
+   "obs": [
+    "OBS-IDI11-05",
+    "OBS-IDI11-07",
+    "OBS-IDI11-10",
+    "OBS-IDI11-16",
+    "OBS-IDI11-17",
+    "OBS-IDI11-20",
+    "OBS-IDI12-07",
+    "OBS-IDI12-08",
+    "OBS-IDI12-14",
+    "OBS-IDI12-15",
+    "OBS-IDI12-16",
+    "OBS-IDI12-18"
+   ]
+  },
+  {
+   "id": "AFV-06",
+   "title": "Size, region and season cuts",
+   "codes": [
+    "C-V5"
+   ],
+   "summary": "Size curves, small-town regions and wedding seasons decide depth.",
+   "obs": [
+    "OBS-IDI11-06",
+    "OBS-IDI11-11",
+    "OBS-IDI11-22",
+    "OBS-IDI12-05",
+    "OBS-IDI12-06",
+    "OBS-IDI12-09",
+    "OBS-IDI12-17"
+   ]
+  },
+  {
+   "id": "AFV-07",
+   "title": "A feed that returns something",
+   "codes": [
+    "C-V7"
+   ],
+   "summary": "Upload only if add counts come back; the template must be simple.",
+   "obs": [
+    "OBS-IDI11-15",
+    "OBS-IDI12-12",
+    "OBS-IDI12-13",
+    "OBS-IDI12-20"
+   ]
+  }
+ ],
+ "problem_tree": [
+  {
+   "id": "PB-0",
+   "parent": null,
+   "title": "Men cannot easily see, combine and plan their wardrobes, and brands plan ranges without seeing what customers own or want.",
+   "af": []
+  },
+  {
+   "id": "PB-1",
+   "parent": "PB-0",
+   "title": "I can't see what I own",
+   "af": []
+  },
+  {
+   "id": "PB-1.1",
+   "parent": "PB-1",
+   "title": "Clothes are spread across cupboards, trunks and piles",
+   "af": [
+    "AF-01"
+   ]
+  },
+  {
+   "id": "PB-1.2",
+   "parent": "PB-1",
+   "title": "Duplicates are bought because nothing is checked",
+   "af": [
+    "AF-02"
+   ]
+  },
+  {
+   "id": "PB-1.3",
+   "parent": "PB-1",
+   "title": "Wear and replacement are noticed late",
+   "af": [
+    "AF-03"
+   ]
+  },
+  {
+   "id": "PB-2",
+   "parent": "PB-0",
+   "title": "Getting dressed costs a decision every day",
+   "af": []
+  },
+  {
+   "id": "PB-2.1",
+   "parent": "PB-2",
+   "title": "Pairing rules are unknown or feared",
+   "af": [
+    "AF-04",
+    "AF-06"
+   ]
+  },
+  {
+   "id": "PB-2.2",
+   "parent": "PB-2",
+   "title": "There is no time to think",
+   "af": [
+    "AF-05"
+   ]
+  },
+  {
+   "id": "PB-2.3",
+   "parent": "PB-2",
+   "title": "Occasions and festivals raise the stakes",
+   "af": [
+    "AF-07",
+    "AF-18",
+    "AF-19"
+   ]
+  },
+  {
+   "id": "PB-2.4",
+   "parent": "PB-2",
+   "title": "Suggestions need a reason and the user in charge",
+   "af": [
+    "AF-08",
+    "AF-09"
+   ]
+  },
+  {
+   "id": "PB-3",
+   "parent": "PB-0",
+   "title": "Putting a wardrobe into an app is work",
+   "af": []
+  },
+  {
+   "id": "PB-3.1",
+   "parent": "PB-3",
+   "title": "Typing every item is too much",
+   "af": [
+    "AF-10"
+   ]
+  },
+  {
+   "id": "PB-3.2",
+   "parent": "PB-3",
+   "title": "Phones and data are constrained",
+   "af": [
+    "AF-12",
+    "AF-13"
+   ]
+  },
+  {
+   "id": "PB-3.3",
+   "parent": "PB-3",
+   "title": "Many pieces are stitched or unbranded",
+   "af": [
+    "AF-20",
+    "AF-21"
+   ]
+  },
+  {
+   "id": "PB-3.4",
+   "parent": "PB-3",
+   "title": "Proof of purchase is scattered",
+   "af": [
+    "AF-17",
+    "AF-31"
+   ]
+  },
+  {
+   "id": "PB-4",
+   "parent": "PB-0",
+   "title": "Buying is not planned against what I own",
+   "af": []
+  },
+  {
+   "id": "PB-4.1",
+   "parent": "PB-4",
+   "title": "Spend is invisible",
+   "af": [
+    "AF-14"
+   ]
+  },
+  {
+   "id": "PB-4.2",
+   "parent": "PB-4",
+   "title": "Wishlists live in screenshots and carts",
+   "af": [
+    "AF-15"
+   ]
+  },
+  {
+   "id": "PB-4.3",
+   "parent": "PB-4",
+   "title": "No one points to the gap",
+   "af": [
+    "AF-16"
+   ]
+  },
+  {
+   "id": "PB-5",
+   "parent": "PB-0",
+   "title": "People do not trust apps with wardrobe data",
+   "af": []
+  },
+  {
+   "id": "PB-5.1",
+   "parent": "PB-5",
+   "title": "Spam and misuse in the past",
+   "af": [
+    "AF-22"
+   ]
+  },
+  {
+   "id": "PB-5.2",
+   "parent": "PB-5",
+   "title": "Fear of AI training and silent logging",
+   "af": [
+    "AF-24",
+    "AF-26"
+   ]
+  },
+  {
+   "id": "PB-5.3",
+   "parent": "PB-5",
+   "title": "Exit, language and family limits the notice has to meet",
+   "af": [
+    "AF-23",
+    "AF-25",
+    "AF-27",
+    "AF-28"
+   ]
+  },
+  {
+   "id": "PB-6",
+   "parent": "PB-0",
+   "title": "Brands plan ranges blind",
+   "af": []
+  },
+  {
+   "id": "PB-6.1",
+   "parent": "PB-6",
+   "title": "Only sales data, no ownership or wishlist",
+   "af": [
+    "AFV-01",
+    "AFV-03"
+   ]
+  },
+  {
+   "id": "PB-6.2",
+   "parent": "PB-6",
+   "title": "Dead stock and markdowns",
+   "af": [
+    "AFV-02"
+   ]
+  },
+  {
+   "id": "PB-6.3",
+   "parent": "PB-6",
+   "title": "No size, region or season view",
+   "af": [
+    "AFV-06",
+    "AFV-05"
+   ]
+  },
+  {
+   "id": "PB-6.4",
+   "parent": "PB-6",
+   "title": "Aggregates must be trusted and honest",
+   "af": [
+    "AFV-04",
+    "AFV-07"
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "id": "INS-01",
+   "title": "A wardrobe you can see ends accidental duplicates",
+   "af": [
+    "AF-01",
+    "AF-02"
+   ],
+   "we_saw": "People rediscover clothes and buy near-copies (eleven blue shirts, three white sneakers)",
+   "because": "there is no single view of what they own",
+   "so": "a searchable grid with colour family and filters is the core value",
+   "hmw": "How might we let a man see everything he owns in under a minute?",
+   "decisions": [
+    "BR-02",
+    "BR-03",
+    "BR-04",
+    "BR-09",
+    "BR-58",
+    "BO-4",
+    "SC-04"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-02",
+   "title": "Wear shows up late; people want lead time",
+   "af": [
+    "AF-03"
+   ],
+   "we_saw": "Collars, soles and silk wear out unnoticed",
+   "because": "condition is judged by eye and replaced at full price",
+   "so": "a self-rated condition spectrum gives lead time for replacement",
+   "hmw": "How might we warn a man that something is ageing before it is obvious?",
+   "decisions": [
+    "BR-14"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-03",
+   "title": "The decision tax is combining, not owning",
+   "af": [
+    "AF-04",
+    "AF-06",
+    "AF-07"
+   ],
+   "we_saw": "Men with forty shirts wear six and fear colour mistakes",
+   "because": "they lack pairing rules and a safe check",
+   "so": "rules-first outfit suggestions with a reason beat a mood board",
+   "hmw": "How might we give a safe, explained outfit for an occasion?",
+   "decisions": [
+    "BR-10",
+    "BR-11",
+    "BR-50",
+    "BR-54",
+    "BR-56",
+    "BO-6",
+    "SC-08",
+    "RK-9",
+    "DL-09",
+    "BR-52"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-04",
+   "title": "Speed beats choice: three answers in seconds",
+   "af": [
+    "AF-05",
+    "AF-07"
+   ],
+   "we_saw": "Busy users want ten-second answers and call more than three \"decision fatigue\"",
+   "because": "mornings and packing leave no time",
+   "so": "a cap of three suggestions, instant and repeatable, keeps trust",
+   "hmw": "How might we answer \"what do I wear\" before the user stops caring?",
+   "decisions": [
+    "BR-11",
+    "BR-50",
+    "BR-53",
+    "BR-55",
+    "SC-08"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-05",
+   "title": "A reason line builds trust and teaches",
+   "af": [
+    "AF-08",
+    "AF-06"
+   ],
+   "we_saw": "Users learned words like \"neutral\" from the reason",
+   "because": "unexplained outfits feel random",
+   "so": "every suggestion should carry one plain-language reason",
+   "hmw": "How might we explain a suggestion in one line a beginner understands?",
+   "decisions": [
+    "BR-50",
+    "BR-54",
+    "SC-08",
+    "BR-56"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-06",
+   "title": "People accept help only while staying in charge",
+   "af": [
+    "AF-09",
+    "AF-08"
+   ],
+   "we_saw": "Users want swap, reject and no repeats, and will not be \"told\"",
+   "because": "dressing is personal and mistakes feel embarrassing",
+   "so": "accept, swap and reject, the same result every time, with the engine only suggesting",
+   "hmw": "How might we keep every suggestion optional and reversible?",
+   "decisions": [
+    "BR-53",
+    "BR-51",
+    "BR-52",
+    "BR-56"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-07",
+   "title": "Entry effort is the adoption risk",
+   "af": [
+    "AF-10",
+    "AF-11",
+    "AF-12"
+   ],
+   "we_saw": "Setup beyond ten minutes or a long form ends the session; photos cost data on weak phones",
+   "because": "typing a wardrobe is work and many phones are constrained",
+   "so": "a seed catalogue, a short form and an optional photo suggestion lower the cost",
+   "hmw": "How might we get a wardrobe in with the least typing?",
+   "decisions": [
+    "BR-03",
+    "BR-04",
+    "BR-05",
+    "BR-07",
+    "BR-51",
+    "RK-1",
+    "RK-2",
+    "RK-8",
+    "SC-09"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-08",
+   "title": "Weak phones and data make a light, browser-first app the right call",
+   "af": [
+    "AF-12",
+    "AF-13"
+   ],
+   "we_saw": "Full storage, slow data and a refusal of new passwords",
+   "because": "users avoid installs and sign-ups",
+   "so": "a PWA with Google sign-in and offline viewing fits T2 conditions",
+   "hmw": "How might we make the app work on a full phone and a slow connection?",
+   "decisions": [
+    "BR-13",
+    "BR-01",
+    "AD-1",
+    "DL-02"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-09",
+   "title": "Spend and wishlists are scattered across screenshots and carts",
+   "af": [
+    "AF-14",
+    "AF-15"
+   ],
+   "we_saw": "Plans live in Notes, carts and notebooks without prices or dates",
+   "because": "there is no place that joins what I own to what I plan to buy",
+   "so": "purchases, wishlist and month budgets in one place add value",
+   "hmw": "How might we turn scattered plans into one calm list?",
+   "decisions": [
+    "BR-08",
+    "BR-09",
+    "BR-12",
+    "BO-4",
+    "SC-04"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-10",
+   "title": "Fill gaps, do not buy more of the same",
+   "af": [
+    "AF-16",
+    "AF-02"
+   ],
+   "we_saw": "Users love \"one piece unlocks six outfits\" and reject another navy shirt",
+   "because": "they want purchases that fit what they own",
+   "so": "attribute-only gap suggestions that exclude duplicates, with a one-tap wishlist add",
+   "hmw": "How might we point to the single most useful purchase?",
+   "decisions": [
+    "BR-57",
+    "BR-58",
+    "BR-09",
+    "BO-6",
+    "SC-08"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-11",
+   "title": "Receipts and warranty proof are scattered across five places",
+   "af": [
+    "AF-17",
+    "AF-31"
+   ],
+   "we_saw": "Email, SMS, WhatsApp, paper and tailor slips",
+   "because": "returns and warranties are missed",
+   "so": "attach receipts to purchases; paper scan helps, email import is the wish",
+   "hmw": "How might we keep proof of purchase without a filing habit?",
+   "decisions": [
+    "BR-06",
+    "BR-08",
+    "BR-12",
+    "BR-29"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-12",
+   "title": "Festive and wedding dressing is a first-class need",
+   "af": [
+    "AF-18",
+    "AF-19",
+    "AF-20"
+   ],
+   "we_saw": "Navratri, Puja, Eid and weddings are most of the year for some men",
+   "because": "occasion lists that stop at office, party and casual fail them",
+   "so": "ethnic garments, festive occasions and seasonal fabric must be in the taxonomy and rules",
+   "hmw": "How might we dress a man for nine festive days without repeats?",
+   "decisions": [
+    "BR-10",
+    "BR-11",
+    "BR-40",
+    "BR-04",
+    "BR-02",
+    "DL-09",
+    "AD-6",
+    "BR-50"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-13",
+   "title": "Tailor-made and unbranded pieces are normal",
+   "af": [
+    "AF-20",
+    "AF-21"
+   ],
+   "we_saw": "Many pieces have no brand, tag, bill or barcode",
+   "because": "markets and tailors do not issue them",
+   "so": "brand must be optional and manual entry first-class",
+   "hmw": "How might we capture a stitched kurta as easily as a branded shirt?",
+   "decisions": [
+    "BR-04",
+    "BR-40",
+    "BR-07",
+    "BR-03",
+    "BR-02"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-14",
+   "title": "Privacy comfort depends on verifiability and an exit",
+   "af": [
+    "AF-22",
+    "AF-23",
+    "AF-25"
+   ],
+   "we_saw": "Past spam makes \"anonymous\" a claim to check; the leave button turns a no into a maybe",
+   "because": "users have been burned before",
+   "so": "a plain notice, group-size rules, visible deletion and an exit make locked sharing tolerable in a study",
+   "hmw": "How might we let a wary man verify what is shared and leave at will?",
+   "decisions": [
+    "BR-20",
+    "BR-21",
+    "BR-22",
+    "BR-23",
+    "BR-24",
+    "BR-25",
+    "BR-26",
+    "BR-27",
+    "BR-33",
+    "BR-35",
+    "BR-45",
+    "DL-03",
+    "DL-04",
+    "DL-06",
+    "DL-16",
+    "AD-6"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-15",
+   "title": "No AI training is a hard line for a vocal minority",
+   "af": [
+    "AF-24"
+   ],
+   "we_saw": "Several users named \"no AI training\" as the line they will not cross",
+   "because": "they distrust where wardrobe data goes",
+   "so": "keep the engine rule-based and pre-trained, and promise no learning from participants",
+   "hmw": "How might we keep recommendations good without learning from users?",
+   "decisions": [
+    "BR-28",
+    "BR-52",
+    "DL-10",
+    "DL-17",
+    "AD-10",
+    "BR-21"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-16",
+   "title": "Never nag: daily logs and reminders drive deletion",
+   "af": [
+    "AF-26"
+   ],
+   "we_saw": "Wear logs are abandoned within a week; reminders get apps deleted",
+   "because": "logging feels like clerical work",
+   "so": "keep wear logging optional and measure through ordinary use events",
+   "hmw": "How might we learn what works without asking users to record?",
+   "decisions": [
+    "BR-15",
+    "BR-44",
+    "SC-04"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-17",
+   "title": "Language and household are the adoption gates in Tier 2",
+   "af": [
+    "AF-27",
+    "AF-28",
+    "AF-29"
+   ],
+   "we_saw": "Hindi and regional text, a spouse who dresses him, and friends who cannot be invited",
+   "because": "English-only and invitation-only exclude the people who matter",
+   "so": "the pilot accepts this loss knowingly; language and sharing are the first post-pilot items",
+   "hmw": "How might we bring family and friends in without breaking the pilot rules?",
+   "decisions": [
+    "DL-01",
+    "BR-16",
+    "BR-13",
+    "AD-1"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INS-18",
+   "title": "Adjacent wishes the pilot deliberately leaves out",
+   "af": [
+    "AF-30",
+    "AF-31"
+   ],
+   "we_saw": "Resale, creator inspiration, share links, email import and other currencies",
+   "because": "users bring habits from other apps",
+   "so": "record them as backlog evidence, not pilot scope",
+   "hmw": "How might we sequence adjacent wishes after the pilot?",
+   "decisions": [
+    "BR-06",
+    "BR-12",
+    "BR-15"
+   ],
+   "vendor": false
+  },
+  {
+   "id": "INSV-01",
+   "title": "Ownership and wishlist signals fill the brands' blind spot",
+   "af": [
+    "AFV-01",
+    "AFV-03",
+    "AFV-05"
+   ],
+   "we_saw": "A D2C head and a small retailer both see sales only",
+   "because": "marketplaces keep the customer and sales say nothing about saturation",
+   "so": "ownership mix, wishlist trends and gaps are the product",
+   "hmw": "How might we show what customers own and want before they buy?",
+   "decisions": [
+    "BR-30",
+    "BR-31",
+    "BO-2",
+    "DL-08"
+   ],
+   "vendor": true
+  },
+  {
+   "id": "INSV-02",
+   "title": "Dead stock is what makes the signal worth paying for",
+   "af": [
+    "AFV-02"
+   ],
+   "we_saw": "Forty percent markdowns; a year of stuck stock on credit",
+   "because": "ranges followed last year or Delhi trends",
+   "so": "a gap report that lowers misjudged depth has a concrete payoff",
+   "hmw": "How might we show the buy that would have avoided a markdown?",
+   "decisions": [
+    "BO-3",
+    "BR-31",
+    "SC-06"
+   ],
+   "vendor": true
+  },
+  {
+   "id": "INSV-03",
+   "title": "Size, region and season cuts decide whether the report is actionable",
+   "af": [
+    "AFV-06",
+    "AFV-05"
+   ],
+   "we_saw": "Size curves, small-town regions and wedding seasons drive depth; worn bands signal replacement",
+   "because": "national averages do not map to a store",
+   "so": "support size, season, price band and region filters, and the condition spectrum",
+   "hmw": "How might we offer cuts that stay above the minimum group size?",
+   "decisions": [
+    "BR-34",
+    "BR-30",
+    "BR-31",
+    "BR-14",
+    "SC-06"
+   ],
+   "vendor": true
+  },
+  {
+   "id": "INSV-04",
+   "title": "Aggregates only, with a coverage statement and a plain agreement",
+   "af": [
+    "AFV-04"
+   ],
+   "we_saw": "Vendors do not want individuals and want to know who is in the sample",
+   "because": "they fear legal exposure and over-reading a thin sample",
+   "so": "minimum group size, rounding, coverage notes and a clear agreement are features",
+   "hmw": "How might we make thin data honest and safe to use?",
+   "decisions": [
+    "BR-25",
+    "BR-26",
+    "BR-33",
+    "BR-35",
+    "BR-36",
+    "SC-05"
+   ],
+   "vendor": true
+  },
+  {
+   "id": "INSV-05",
+   "title": "A feed is worth uploading only if it returns add counts",
+   "af": [
+    "AFV-07"
+   ],
+   "we_saw": "A retailer asks \"what do I get\" if men add his items",
+   "because": "effort without return is not worth it",
+   "so": "feed upload should report how many users added items",
+   "hmw": "How might we show a vendor the effect of uploading?",
+   "decisions": [
+    "BR-32",
+    "SC-05",
+    "DL-08"
+   ],
+   "vendor": true
+  }
+ ]
+}

@@ -1,0 +1,1177 @@
+{
+ "maps": [
+  {
+   "id": "EM-S1",
+   "segment": "S1",
+   "persona_name": "Vikram and Mohit",
+   "tag": "The sale-day saver",
+   "n_personas": 9,
+   "idis": [
+    "IDI-01",
+    "IDI-02"
+   ],
+   "quote": "\"I buy a black tee every sale and then find three at home.\"",
+   "city_mix": "5 T1 · 4 T2",
+   "insights": [
+    "INS-01",
+    "INS-07",
+    "INS-08",
+    "INS-09",
+    "INS-10"
+   ],
+   "decisions": [
+    "BR-02",
+    "BR-03",
+    "BR-04",
+    "BR-05",
+    "BR-08",
+    "BR-09",
+    "BR-13",
+    "BR-01",
+    "BR-58",
+    "BR-26"
+   ],
+   "zones": {
+    "TF": [
+     {
+      "text": "Ashamed after finding duplicate buys; a 400-rupee tee is a lunch week",
+      "ev": "IDI-01 P-C01"
+     },
+     {
+      "text": "Anxious about interviews and cousins' weddings",
+      "ev": "IDI-02 P-C07"
+     },
+     {
+      "text": "Worried a heavy app will fill an already full phone",
+      "ev": "IDI-01 IDI-02"
+     },
+     {
+      "text": "Fine with grouped data, afraid of spam calls",
+      "ev": "IDI-01 IDI-02 P-C06"
+     },
+     {
+      "text": "Wants to look put together on a tiny budget",
+      "ev": "P-C03 P-C08"
+     }
+    ],
+    "HR": [
+     {
+      "text": "Seniors and cousins: \"wear the good shirt\"",
+      "ev": "IDI-02"
+     },
+     {
+      "text": "Friends: \"sale is on, buy now\"",
+      "ev": "IDI-01"
+     },
+     {
+      "text": "Roommates lend a formal shirt before placements",
+      "ev": "IDI-01 P-C04"
+     },
+     {
+      "text": "Creators on Instagram and reels set the look",
+      "ev": "P-C03 P-C09"
+     },
+     {
+      "text": "Parents: \"spend less\"",
+      "ev": "P-C06 P-C08"
+     }
+    ],
+    "SE": [
+     {
+      "text": "Myntra and Ajio sale banners, Meesho and local market racks",
+      "ev": "IDI-01 IDI-02"
+     },
+     {
+      "text": "Order screenshots buried among memes and slides",
+      "ev": "IDI-01"
+     },
+     {
+      "text": "A shelf of folded clothes and a pile never worn",
+      "ev": "IDI-01 IDI-02"
+     },
+     {
+      "text": "A phone with 64 GB or less, nearly full",
+      "ev": "IDI-01 IDI-02 P-C06"
+     },
+     {
+      "text": "Friends wearing similar looks",
+      "ev": "P-C03"
+     }
+    ],
+    "SD": [
+     {
+      "text": "Rotates four tees and two jeans; screenshots carts",
+      "ev": "IDI-01"
+     },
+     {
+      "text": "Orders two sizes and returns one, sometimes too late",
+      "ev": "IDI-02"
+     },
+     {
+      "text": "Signs in with Google; closes apps that want a password",
+      "ev": "IDI-01 IDI-02"
+     },
+     {
+      "text": "Compares prices across apps before buying",
+      "ev": "IDI-02 P-C07"
+     },
+     {
+      "text": "Asks friends or a cousin what to wear",
+      "ev": "IDI-02"
+     }
+    ],
+    "PN": [
+     {
+      "text": "Duplicate buys and no record of what is owned",
+      "ev": "IDI-01 P-C04"
+     },
+     {
+      "text": "Typing a wardrobe feels like homework",
+      "ev": "IDI-01 IDI-02"
+     },
+     {
+      "text": "Slow uploads and full storage on weak phones",
+      "ev": "IDI-02 P-C02"
+     },
+     {
+      "text": "No bills from local shops; missed return windows",
+      "ev": "IDI-02 P-C07"
+     },
+     {
+      "text": "English-only forms slow T2 users",
+      "ev": "IDI-02 P-C02"
+     }
+    ],
+    "GN": [
+     {
+      "text": "A grid of everything owned, seed catalogue to start",
+      "ev": "IDI-01 IDI-02"
+     },
+     {
+      "text": "Outfit reasons that teach the rule",
+      "ev": "IDI-01"
+     },
+     {
+      "text": "Wardrobe unlock: the one piece to wait for a sale on",
+      "ev": "IDI-01 IDI-02"
+     },
+     {
+      "text": "A site that installs without using storage",
+      "ev": "IDI-02 IDI-01"
+     },
+     {
+      "text": "Export and delete in one tap",
+      "ev": "P-C09 IDI-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "EM-S2",
+   "segment": "S2",
+   "persona_name": "Rahul and Nitin",
+   "tag": "The ten-second dresser",
+   "n_personas": 9,
+   "idis": [
+    "IDI-03",
+    "IDI-04"
+   ],
+   "quote": "\"I need an answer in ten seconds, not a mood board.\"",
+   "city_mix": "6 T1 · 3 T2",
+   "insights": [
+    "INS-03",
+    "INS-04",
+    "INS-05",
+    "INS-10",
+    "INS-11",
+    "INS-14",
+    "INS-15"
+   ],
+   "decisions": [
+    "BR-11",
+    "BR-50",
+    "BR-53",
+    "BR-55",
+    "BR-08",
+    "BR-12",
+    "BR-20",
+    "BR-22",
+    "BR-24",
+    "BR-28",
+    "BR-58",
+    "BR-14"
+   ],
+   "zones": {
+    "TF": [
+     {
+      "text": "Rushed: picks the safe navy shirt and then notices the shoes are wrong",
+      "ev": "IDI-03"
+     },
+     {
+      "text": "Anxious that wedding photos show a repeated kurta",
+      "ev": "IDI-04"
+     },
+     {
+      "text": "Wary after loan-app spam; \"who verifies anonymous?\"",
+      "ev": "IDI-04"
+     },
+     {
+      "text": "No AI training is a hard line",
+      "ev": "IDI-03 IDI-04"
+     },
+     {
+      "text": "Guilty about eleven blue shirts",
+      "ev": "IDI-03"
+     }
+    ],
+    "HR": [
+     {
+      "text": "Spouse: \"too many shirts\"",
+      "ev": "IDI-03 IDI-04"
+     },
+     {
+      "text": "Clients and colleagues notice what you wear",
+      "ev": "IDI-03 P-C13"
+     },
+     {
+      "text": "Wedding invitations arrive a week ahead",
+      "ev": "IDI-04 P-C11"
+     },
+     {
+      "text": "WhatsApp family groups share the wedding photos",
+      "ev": "IDI-04"
+     },
+     {
+      "text": "Colleagues recommend apps and tricks",
+      "ev": "P-C12 P-C14"
+     }
+    ],
+    "SE": [
+     {
+      "text": "Two cupboards and an unpacked suitcase",
+      "ev": "IDI-03"
+     },
+     {
+      "text": "A shelf of festive clothes and a drawer of bills",
+      "ev": "IDI-04"
+     },
+     {
+      "text": "Receipts spread across email, SMS and WhatsApp",
+      "ev": "IDI-03 P-C18"
+     },
+     {
+      "text": "Group photos from the last wedding",
+      "ev": "IDI-04"
+     },
+     {
+      "text": "Foreign price tags on trips",
+      "ev": "IDI-03 P-C13"
+     }
+    ],
+    "SD": [
+     {
+      "text": "Wears formals by rule; packs from what is clean on Sunday",
+      "ev": "IDI-03 IDI-04"
+     },
+     {
+      "text": "Asks his wife where things are",
+      "ev": "IDI-04"
+     },
+     {
+      "text": "Forwards receipts to himself for expense claims",
+      "ev": "IDI-03 P-C18"
+     },
+     {
+      "text": "Reads the notice carefully before accepting",
+      "ev": "IDI-03 IDI-04"
+     },
+     {
+      "text": "Shops while travelling in dirhams or dollars",
+      "ev": "IDI-03"
+     }
+    ],
+    "PN": [
+     {
+      "text": "Ten seconds in the morning and a car-park shoe regret",
+      "ev": "IDI-03"
+     },
+     {
+      "text": "Short-notice weddings and repeat outfits",
+      "ev": "IDI-04"
+     },
+     {
+      "text": "Lost receipts and missed return windows",
+      "ev": "IDI-03 P-C13"
+     },
+     {
+      "text": "Locked sharing worries the privacy-wary",
+      "ev": "IDI-04 P-C17"
+     },
+     {
+      "text": "Stitched kurtas have no bill or brand",
+      "ev": "IDI-04 P-C13"
+     }
+    ],
+    "GN": [
+     {
+      "text": "Three outfits with a one-line reason and a swap list",
+      "ev": "IDI-03"
+     },
+     {
+      "text": "Occasion rules that include weddings and festivals",
+      "ev": "IDI-04"
+     },
+     {
+      "text": "Purchases in original currency with receipts attached",
+      "ev": "IDI-03"
+     },
+     {
+      "text": "A plain notice and a clear leave button",
+      "ev": "IDI-04 IDI-03"
+     },
+     {
+      "text": "Wardrobe unlock that avoids another navy shirt",
+      "ev": "IDI-03"
+     }
+    ]
+   }
+  },
+  {
+   "id": "EM-S3",
+   "segment": "S3",
+   "persona_name": "Varun and Manish",
+   "tag": "The six-shirt rotator",
+   "n_personas": 9,
+   "idis": [
+    "IDI-05",
+    "IDI-06"
+   ],
+   "quote": "\"I own a lot, I wear a little. I just need a few good combos.\"",
+   "city_mix": "5 T1 · 4 T2",
+   "insights": [
+    "INS-03",
+    "INS-05",
+    "INS-06",
+    "INS-10",
+    "INS-17",
+    "INS-07"
+   ],
+   "decisions": [
+    "BR-10",
+    "BR-11",
+    "BR-50",
+    "BR-53",
+    "BR-57",
+    "BR-58",
+    "BR-05",
+    "BR-51",
+    "DL-01"
+   ],
+   "zones": {
+    "TF": [
+     {
+      "text": "Embarrassed: an engineer who cannot choose a shirt",
+      "ev": "IDI-05"
+     },
+     {
+      "text": "Afraid people will laugh at red with brown",
+      "ev": "IDI-06"
+     },
+     {
+      "text": "Unsure why yellow does not suit blue",
+      "ev": "IDI-06 P-C25"
+     },
+     {
+      "text": "Wants to learn, not be told",
+      "ev": "IDI-05 IDI-06"
+     },
+     {
+      "text": "Relieved by a notice that says no AI training",
+      "ev": "IDI-05"
+     }
+    ],
+    "HR": [
+     {
+      "text": "Sister or wife: \"that does not match\"",
+      "ev": "IDI-05 IDI-06"
+     },
+     {
+      "text": "Shopkeeper: \"this one suits you\"",
+      "ev": "IDI-06"
+     },
+     {
+      "text": "Sale ads: \"buy now, 60% off\"",
+      "ev": "IDI-05 P-C21"
+     },
+     {
+      "text": "Colleagues: \"wear navy with grey\"",
+      "ev": "P-C22 P-C24"
+     },
+     {
+      "text": "Friends who say go for the safe colour",
+      "ev": "IDI-05"
+     }
+    ],
+    "SE": [
+     {
+      "text": "Forty shirts in a cupboard, six in use",
+      "ev": "IDI-05"
+     },
+     {
+      "text": "A wife who arranges the cupboard",
+      "ev": "IDI-06"
+     },
+     {
+      "text": "Product photos that look good online, not at home",
+      "ev": "IDI-05"
+     },
+     {
+      "text": "English labels on screens",
+      "ev": "IDI-06"
+     },
+     {
+      "text": "Packing lists for trips",
+      "ev": "P-C24"
+     }
+    ],
+    "SD": [
+     {
+      "text": "Stands five minutes at the cupboard, then picks the safe shirt",
+      "ev": "IDI-05"
+     },
+     {
+      "text": "Asks a sister or wife before leaving",
+      "ev": "IDI-05 IDI-06"
+     },
+     {
+      "text": "Buys by price or picture, then finds it matches nothing",
+      "ev": "IDI-05 IDI-06"
+     },
+     {
+      "text": "Signs in with Google; avoids long setups",
+      "ev": "IDI-05"
+     },
+     {
+      "text": "Asks a son to help with photos",
+      "ev": "IDI-06"
+     }
+    ],
+    "PN": [
+     {
+      "text": "Owning many and wearing few",
+      "ev": "IDI-05 P-C19"
+     },
+     {
+      "text": "Colour doubt and fear of mistakes",
+      "ev": "IDI-06 P-C25"
+     },
+     {
+      "text": "Duplicates from impulse sales",
+      "ev": "IDI-05 P-C21"
+     },
+     {
+      "text": "English-only labels shut out family",
+      "ev": "IDI-06 P-C25"
+     },
+     {
+      "text": "Ten minutes of setup is the limit",
+      "ev": "IDI-05"
+     }
+    ],
+    "GN": [
+     {
+      "text": "A grid that shows what is similar",
+      "ev": "IDI-05"
+     },
+     {
+      "text": "A reason line that explains why it works",
+      "ev": "IDI-05 IDI-06"
+     },
+     {
+      "text": "Complete the look around one favourite piece",
+      "ev": "IDI-05 IDI-06"
+     },
+     {
+      "text": "Swap and reject; no one decides for him",
+      "ev": "IDI-05 IDI-06"
+     },
+     {
+      "text": "Buy the one piece that fills the gap",
+      "ev": "IDI-05 IDI-06"
+     }
+    ]
+   }
+  },
+  {
+   "id": "EM-S4",
+   "segment": "S4",
+   "persona_name": "Hitesh and Soumyadeep",
+   "tag": "The nine-day planner",
+   "n_personas": 9,
+   "idis": [
+    "IDI-07",
+    "IDI-08"
+   ],
+   "quote": "\"Durga Puja is my fashion week. I plan five days.\"",
+   "city_mix": "4 T1 · 5 T2",
+   "insights": [
+    "INS-12",
+    "INS-13",
+    "INS-10",
+    "INS-17",
+    "INS-09",
+    "INS-16"
+   ],
+   "decisions": [
+    "BR-10",
+    "BR-11",
+    "BR-40",
+    "BR-04",
+    "BR-02",
+    "BR-09",
+    "BR-15",
+    "BR-57",
+    "BR-58",
+    "DL-01",
+    "BR-16"
+   ],
+   "zones": {
+    "TF": [
+     {
+      "text": "Pressured: group photos with a repeated outfit get teased",
+      "ev": "IDI-07 IDI-08"
+     },
+     {
+      "text": "Excited about festivals; stressed by timing",
+      "ev": "IDI-08 IDI-07"
+     },
+     {
+      "text": "Proud of stitched pieces; annoyed by apps that ask for a brand",
+      "ev": "IDI-07"
+     },
+     {
+      "text": "Wants to see last year to avoid repeating",
+      "ev": "IDI-08 P-C30"
+     },
+     {
+      "text": "Wants family to use it in their language",
+      "ev": "IDI-07 P-C32"
+     }
+    ],
+    "HR": [
+     {
+      "text": "Cousins: \"you wore that last year\"",
+      "ev": "IDI-07 IDI-08"
+     },
+     {
+      "text": "Tailor: \"send the cloth two months ahead\"",
+      "ev": "IDI-07"
+     },
+     {
+      "text": "WhatsApp group: friends share outfit plans",
+      "ev": "IDI-08"
+     },
+     {
+      "text": "Mother and aunts: \"wear the traditional set\"",
+      "ev": "IDI-07 P-C30"
+     },
+     {
+      "text": "Boutiques: \"new punjabi collection\"",
+      "ev": "IDI-08 P-C36"
+     }
+    ],
+    "SE": [
+     {
+      "text": "Cloth bundles and tailor slips with no brand",
+      "ev": "IDI-07"
+     },
+     {
+      "text": "A separate suitcase of festive wear",
+      "ev": "IDI-08"
+     },
+     {
+      "text": "Group photos and Instagram festive looks",
+      "ev": "IDI-08 IDI-07"
+     },
+     {
+      "text": "A notebook plan that gets lost",
+      "ev": "IDI-07"
+     },
+     {
+      "text": "Humid weather and October rain",
+      "ev": "IDI-08 P-C34"
+     }
+    ],
+    "SD": [
+     {
+      "text": "Plans two months ahead and sorts outfits by day",
+      "ev": "IDI-07 IDI-08"
+     },
+     {
+      "text": "Orders cloth and punjabis weeks before the festival",
+      "ev": "IDI-07 IDI-08"
+     },
+     {
+      "text": "Asks friends in WhatsApp for opinions",
+      "ev": "IDI-08"
+     },
+     {
+      "text": "Keeps a different outfit per day of Navratri",
+      "ev": "IDI-07"
+     },
+     {
+      "text": "Would log what he wore only for festivals",
+      "ev": "IDI-08 IDI-07"
+     }
+    ],
+    "PN": [
+     {
+      "text": "Same punjabi colour twice in one photo",
+      "ev": "IDI-08 P-C29"
+     },
+     {
+      "text": "Stitched pieces have no brand or bill",
+      "ev": "IDI-07 P-C28"
+     },
+     {
+      "text": "Apps that treat festive wear as an afterthought",
+      "ev": "IDI-07 IDI-08"
+     },
+     {
+      "text": "English-only for family",
+      "ev": "IDI-07 P-C30"
+     },
+     {
+      "text": "Invitation-only blocks cousins from joining",
+      "ev": "IDI-07 P-C32"
+     }
+    ],
+    "GN": [
+     {
+      "text": "Festive and wedding occasions that really work",
+      "ev": "IDI-07 IDI-08"
+     },
+     {
+      "text": "Brand optional; tailor-made tag allowed",
+      "ev": "IDI-07"
+     },
+     {
+      "text": "A calendar plan with no repeats across days",
+      "ev": "IDI-08 IDI-07"
+     },
+     {
+      "text": "Unlock suggestion: \"a mustard punjabi makes five outfits\"",
+      "ev": "IDI-08 IDI-07"
+     },
+     {
+      "text": "Season rules that know humidity and silk",
+      "ev": "IDI-07 IDI-08"
+     }
+    ]
+   }
+  },
+  {
+   "id": "EM-S5",
+   "segment": "S5",
+   "persona_name": "Aditya",
+   "tag": "The spreadsheet quitter",
+   "n_personas": 9,
+   "idis": [
+    "IDI-09",
+    "IDI-08",
+    "IDI-01"
+   ],
+   "quote": "\"Which one piece would give me the most new outfits?\"",
+   "city_mix": "6 T1 · 3 T2",
+   "insights": [
+    "INS-02",
+    "INS-10",
+    "INS-09",
+    "INS-16",
+    "INS-14",
+    "INS-18"
+   ],
+   "decisions": [
+    "BR-14",
+    "BR-58",
+    "BR-57",
+    "BR-09",
+    "BR-12",
+    "BR-15",
+    "BR-26",
+    "BR-30",
+    "BR-02",
+    "BR-08"
+   ],
+   "zones": {
+    "TF": [
+     {
+      "text": "Rueful: his own spreadsheet died because typing was too much",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "Likes the idea that brands see what people actually own",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "Wants cost per wear but hates logging",
+      "ev": "IDI-09 P-C38"
+     },
+     {
+      "text": "Reads privacy policies; wants a leave button first",
+      "ev": "P-C38 P-C41"
+     },
+     {
+      "text": "Excited by a gap suggestion, not another duplicate",
+      "ev": "IDI-09 IDI-08 IDI-01"
+     }
+    ],
+    "HR": [
+     {
+      "text": "Resale groups: \"that pair is worth more with the box\"",
+      "ev": "IDI-09 P-C43"
+     },
+     {
+      "text": "Drop calendars and creators",
+      "ev": "IDI-09 P-C39"
+     },
+     {
+      "text": "Friends: \"you have enough white sneakers\"",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "Brand stores announce drops",
+      "ev": "P-C40 P-C37"
+     },
+     {
+      "text": "Data-privacy blogs and threads",
+      "ev": "P-C41"
+     }
+    ],
+    "SE": [
+     {
+      "text": "A rack of eighteen sneakers, three white",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "A notes-app list of drops",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "Soles flat and whites yellowed",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "Wishlist items that sell out",
+      "ev": "P-C42 P-C39"
+     },
+     {
+      "text": "Condition scores in his head",
+      "ev": "IDI-09 P-C40"
+     }
+    ],
+    "SD": [
+     {
+      "text": "Plans purchases three months ahead",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "Sells year-old unworn pairs on resale groups",
+      "ev": "IDI-09 P-C40"
+     },
+     {
+      "text": "Quit the wear log after a month; felt like a clerk",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "Exports data from every app",
+      "ev": "P-C38 P-C41"
+     },
+     {
+      "text": "Buys abroad and in other currencies",
+      "ev": "IDI-09 P-C44"
+     }
+    ],
+    "PN": [
+     {
+      "text": "Duplicates even for a deliberate shopper",
+      "ev": "IDI-09 P-C40"
+     },
+     {
+      "text": "Wear noticed late; buys at full price",
+      "ev": "IDI-09 P-C42"
+     },
+     {
+      "text": "Typing killed the spreadsheet",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "No wear counts, so no cost per wear",
+      "ev": "IDI-09 P-C38"
+     },
+     {
+      "text": "Resale links and inspiration are out of scope",
+      "ev": "IDI-09 P-C43"
+     }
+    ],
+    "GN": [
+     {
+      "text": "A spreadsheet without the typing: filters and colour family",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "A 0 to 100 condition score he sets himself",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "Unlock suggestions that fill gaps",
+      "ev": "IDI-09 IDI-08"
+     },
+     {
+      "text": "Archive as sold, donated, discarded or lost",
+      "ev": "IDI-09"
+     },
+     {
+      "text": "A minimum-group rule that stops identifying figures",
+      "ev": "IDI-09"
+     }
+    ]
+   }
+  },
+  {
+   "id": "EM-S6",
+   "segment": "S6",
+   "persona_name": "Prakash",
+   "tag": "The tailor's regular",
+   "n_personas": 9,
+   "idis": [
+    "IDI-10",
+    "IDI-04",
+    "IDI-06"
+   ],
+   "quote": "\"My tailor knows my size. I only forget what is in the trunk.\"",
+   "city_mix": "6 T1 · 3 T2",
+   "insights": [
+    "INS-17",
+    "INS-08",
+    "INS-14",
+    "INS-13",
+    "INS-02",
+    "INS-05"
+   ],
+   "decisions": [
+    "DL-01",
+    "BR-13",
+    "AD-1",
+    "BR-21",
+    "BR-22",
+    "BR-24",
+    "BR-27",
+    "BR-04",
+    "BR-14",
+    "BR-16"
+   ],
+   "zones": {
+    "TF": [
+     {
+      "text": "Cautious: tells children never to share data online",
+      "ev": "IDI-10 P-C47"
+     },
+     {
+      "text": "Willing if the notice is simple and the leave button is clear",
+      "ev": "IDI-10 IDI-04"
+     },
+     {
+      "text": "Wife is the stylist; he only confirms",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Worries about children's data and extra fields",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Cannot read English labels comfortably",
+      "ev": "IDI-10 IDI-06"
+     }
+    ],
+    "HR": [
+     {
+      "text": "Wife: \"that tie goes with the suit\"",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Daughter: \"I will install it for you\"",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Tailor: \"bring the cloth in March\"",
+      "ev": "IDI-10 P-C48"
+     },
+     {
+      "text": "Colleagues: \"apps sell your data\"",
+      "ev": "IDI-10 IDI-04 P-C47"
+     },
+     {
+      "text": "Government circulars on data safety",
+      "ev": "P-C47"
+     }
+    ],
+    "SE": [
+     {
+      "text": "A winter trunk opened once a year",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "English text on a phone screen",
+      "ev": "IDI-10 P-C48"
+     },
+     {
+      "text": "A cloth bill in a file; a warranty card in the locker",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "A 64 GB phone with WhatsApp and banking apps",
+      "ev": "IDI-10 P-C48"
+     },
+     {
+      "text": "The tailor's measurement slips",
+      "ev": "IDI-10 P-C52"
+     }
+    ],
+    "SD": [
+     {
+      "text": "Installs very few apps; asks his daughter for help",
+      "ev": "IDI-10 P-C50"
+     },
+     {
+      "text": "Goes with the tailor to the cloth shop twice a year",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Wants only the camera permission, not contacts",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Keeps simple formals and a few functions sets",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Asks family opinions over WhatsApp photos",
+      "ev": "IDI-10 P-C46"
+     }
+    ],
+    "PN": [
+     {
+      "text": "English-only text for himself and his staff",
+      "ev": "IDI-10 P-C52"
+     },
+     {
+      "text": "Tailor-made clothes have no bill or brand",
+      "ev": "IDI-10 P-C46"
+     },
+     {
+      "text": "Unsure where to find a website again",
+      "ev": "IDI-10 P-C50"
+     },
+     {
+      "text": "Heavy apps and small screens",
+      "ev": "P-C50 P-C48"
+     },
+     {
+      "text": "Worn collars noticed late",
+      "ev": "IDI-10 P-C54"
+     }
+    ],
+    "GN": [
+     {
+      "text": "Marathi or Hindi text, one simple screen with big letters",
+      "ev": "IDI-10 IDI-06"
+     },
+     {
+      "text": "A plain notice and a leave button that deletes everything",
+      "ev": "IDI-10 IDI-04"
+     },
+     {
+      "text": "Manual entry with no brand; daughter-assisted photos",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Suggestions that confirm his choices",
+      "ev": "IDI-10"
+     },
+     {
+      "text": "Condition rating to time replacement",
+      "ev": "IDI-10 P-C54"
+     }
+    ]
+   }
+  },
+  {
+   "id": "EM-V",
+   "segment": "SV",
+   "persona_name": "Meera and Anil",
+   "tag": "The rear-view planner",
+   "n_personas": 3,
+   "idis": [
+    "IDI-11",
+    "IDI-12"
+   ],
+   "quote": "\"I know what sold. I do not know what they already have in the cupboard.\"",
+   "city_mix": "T1 · T2",
+   "insights": [
+    "INSV-01",
+    "INSV-02",
+    "INSV-03",
+    "INSV-04",
+    "INSV-05"
+   ],
+   "decisions": [
+    "BR-30",
+    "BR-31",
+    "BR-32",
+    "BR-34",
+    "BR-36",
+    "BR-25",
+    "BR-26",
+    "BR-14",
+    "BO-2",
+    "BO-3",
+    "DL-08"
+   ],
+   "zones": {
+    "TF": [
+     {
+      "text": "Frustrated: plans from past sales and gut feel",
+      "ev": "IDI-11 IDI-12"
+     },
+     {
+      "text": "Anxious about the next markdown or stuck stock on credit",
+      "ev": "IDI-11 IDI-12 P-V03"
+     },
+     {
+      "text": "Cautious: a hundred users is thin, bias must be stated",
+      "ev": "IDI-11"
+     },
+     {
+      "text": "Wary of anything that exposes customers or himself legally",
+      "ev": "IDI-11 IDI-12"
+     },
+     {
+      "text": "Hopeful that wishlist demand can lift a buy by 10 to 15 percent",
+      "ev": "IDI-11 IDI-12"
+     }
+    ],
+    "HR": [
+     {
+      "text": "Wholesalers push what they have",
+      "ev": "IDI-12"
+     },
+     {
+      "text": "Founder and finance: \"justify the buy depth\"",
+      "ev": "IDI-11"
+     },
+     {
+      "text": "Marketplaces: \"we own the customer\"",
+      "ev": "IDI-11 P-V03"
+     },
+     {
+      "text": "Retail staff: \"customers asked for it and we did not have it\"",
+      "ev": "IDI-12"
+     },
+     {
+      "text": "Trade shows and trend reports",
+      "ev": "P-V03 IDI-11"
+     }
+    ],
+    "SE": [
+     {
+      "text": "Seller dashboards with sales and returns only",
+      "ev": "IDI-11"
+     },
+     {
+      "text": "Markdown tags on last season's olive overshirts",
+      "ev": "IDI-11"
+     },
+     {
+      "text": "Stuck stock and credit due",
+      "ev": "IDI-12 P-V03"
+     },
+     {
+      "text": "Handwritten ledgers and billing software",
+      "ev": "IDI-12"
+     },
+     {
+      "text": "Size sets that do not match local demand",
+      "ev": "IDI-12 P-V03"
+     }
+    ],
+    "SD": [
+     {
+      "text": "Plans two ranges and monthly drops; asks for sample data first",
+      "ev": "IDI-11 P-V01"
+     },
+     {
+      "text": "Walks the floor and asks customers what they could not find",
+      "ev": "IDI-12"
+     },
+     {
+      "text": "Orders early for a better wholesale price",
+      "ev": "IDI-12"
+     },
+     {
+      "text": "Uploads a feed only if add counts come back",
+      "ev": "IDI-11 IDI-12"
+     },
+     {
+      "text": "Reads a short monthly report, not real time",
+      "ev": "IDI-11 IDI-12"
+     }
+    ],
+    "PN": [
+     {
+      "text": "Sees the sale but not the saturation",
+      "ev": "IDI-11 IDI-12"
+     },
+     {
+      "text": "Dead stock and forty percent markdowns",
+      "ev": "IDI-11 P-V03"
+     },
+     {
+      "text": "No size, region or season view in marketplace data",
+      "ev": "IDI-11 IDI-12"
+     },
+     {
+      "text": "Pilot may not cover his city",
+      "ev": "IDI-12 IDI-11"
+     },
+     {
+      "text": "Legal and agreement text unclear or English-only",
+      "ev": "IDI-11 IDI-12"
+     }
+    ],
+    "GN": [
+     {
+      "text": "Wishlist against ownership, by colour family and fit",
+      "ev": "IDI-11 IDI-12"
+     },
+     {
+      "text": "Condition bands that signal replacement",
+      "ev": "IDI-11 IDI-12"
+     },
+     {
+      "text": "Filters for size, season, price band and region",
+      "ev": "IDI-11 IDI-12"
+     },
+     {
+      "text": "Coverage and bias statement with every report",
+      "ev": "IDI-11"
+     },
+     {
+      "text": "Add counts from the feed: \"that is marketing for me\"",
+      "ev": "IDI-12 IDI-11"
+     }
+    ]
+   }
+  }
+ ]
+}

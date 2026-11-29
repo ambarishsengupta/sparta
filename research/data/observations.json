@@ -1,0 +1,4757 @@
+[
+ {
+  "id": "OBS-IDI01-01",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:02:58",
+  "text": "\"I open the bag and think, oh, I bought this.\" Found a black tee with the tag still on.",
+  "codes": [
+   "C-01",
+   "C-02"
+  ],
+  "emotion": "embarrassed",
+  "implication": "A browsable wardrobe grid answers \"what do I own\" (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI01-02",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:03:45",
+  "text": "Bought three black tees at 400 rupees each; \"that is a lunch week.\"",
+  "codes": [
+   "C-02",
+   "C-06"
+  ],
+  "emotion": "regretful",
+  "implication": "Duplicate buying has a real cost for a student (BR-09, BR-58).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-IDI01-03",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:04:55",
+  "text": "Wore a roommate's shirt and did not think about colour.",
+  "codes": [
+   "C-23",
+   "C-04"
+  ],
+  "emotion": "uncertain",
+  "implication": "Occasion plus colour help matters for placements (BR-11, BR-50).",
+  "cluster": "AF-06"
+ },
+ {
+  "id": "OBS-IDI01-04",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:06:10",
+  "text": "\"If someone told me why one thing works, I would actually learn it.\"",
+  "codes": [
+   "C-18",
+   "C-23"
+  ],
+  "emotion": "curious",
+  "implication": "A one-line reason per suggestion teaches users (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI01-05",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:08:40",
+  "text": "Order screenshots sit in the gallery next to memes and are never found.",
+  "codes": [
+   "C-09",
+   "C-10"
+  ],
+  "emotion": "resigned",
+  "implication": "Purchase records with receipts fill a gap (BR-08).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI01-06",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:09:42",
+  "text": "\"I would like to know how much I really spent this semester.\"",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "motivated",
+  "implication": "Spend tracking by month is wanted (BR-08, BR-09).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-IDI01-07",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:10:50",
+  "text": "Wishlist is a Notes list with no prices or dates.",
+  "codes": [
+   "C-11"
+  ],
+  "emotion": "neutral",
+  "implication": "A wishlist with month and budget planning has value (BR-09).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-IDI01-08",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:11:45",
+  "text": "\"I just buy and think later.\" One good shirt, nothing matches.",
+  "codes": [
+   "C-24",
+   "C-03"
+  ],
+  "emotion": "frustrated",
+  "implication": "Complete the look around one item is relevant (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI01-09",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:13:40",
+  "text": "Fine with grouped data if no calls follow; coupon-site calls lasted months.",
+  "codes": [
+   "C-15",
+   "C-14"
+  ],
+  "emotion": "guarded",
+  "implication": "Anonymous groups are acceptable; spam is the fear (BR-25, BR-26).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI01-10",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:14:55",
+  "text": "AI use should be told clearly, not hidden in terms.",
+  "codes": [
+   "C-16"
+  ],
+  "emotion": "wary",
+  "implication": "Plain-language notice, no AI training (BR-21, BR-28).",
+  "cluster": "AF-24"
+ },
+ {
+  "id": "OBS-IDI01-11",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:15:50",
+  "text": "Phone storage is full; he uninstalls apps to take photos.",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "constrained",
+  "implication": "PWA, light footprint (BR-13, AD-1).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI01-12",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:16:55",
+  "text": "\"I will not make another password\"; Google sign-in only.",
+  "codes": [
+   "C-20"
+  ],
+  "emotion": "decisive",
+  "implication": "Google sign-in is a must for this group (BR-01).",
+  "cluster": "AF-13"
+ },
+ {
+  "id": "OBS-IDI01-13",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:17:48",
+  "text": "Hostel wifi is bad; offline use would be nice.",
+  "codes": [
+   "C-28"
+  ],
+  "emotion": "mild annoyance",
+  "implication": "Previously viewed pages offline (FDD NFR-2).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI01-14",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:19:20",
+  "text": "\"It is like a gallery. If I could see all my things like this, I would stop buying duplicates.\"",
+  "codes": [
+   "C-01",
+   "C-02"
+  ],
+  "emotion": "delighted",
+  "implication": "The wardrobe grid is the core outcome (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI01-15",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:21:05",
+  "text": "\"Typing every item is homework.\" Seed catalogue first, then photo.",
+  "codes": [
+   "C-07",
+   "C-08"
+  ],
+  "emotion": "relieved",
+  "implication": "Seed catalogue and photo entry reduce effort (BR-03, BR-05).",
+  "cluster": "AF-10"
+ },
+ {
+  "id": "OBS-IDI01-16",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:22:45",
+  "text": "Wrong guess is fine if it does not make him feel wrong.",
+  "codes": [
+   "C-17"
+  ],
+  "emotion": "relaxed",
+  "implication": "Suggestions must be editable and low-stakes (BR-51).",
+  "cluster": "AF-09"
+ },
+ {
+  "id": "OBS-IDI01-17",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:24:05",
+  "text": "Receipts come by email and SMS; would use scan daily only if it read those.",
+  "codes": [
+   "C-35",
+   "C-09"
+  ],
+  "emotion": "hopeful",
+  "implication": "Email and SMS import is a wished feature outside the pilot (BRD 4.2).",
+  "cluster": "AF-31"
+ },
+ {
+  "id": "OBS-IDI01-18",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:26:20",
+  "text": "\"If it just said outfit 1, I would ignore it.\" Likes the reason line.",
+  "codes": [
+   "C-18"
+  ],
+  "emotion": "engaged",
+  "implication": "Reasons build trust (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI01-19",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:27:50",
+  "text": "Wants options, and wants rejected outfits not to repeat.",
+  "codes": [
+   "C-17"
+  ],
+  "emotion": "firm",
+  "implication": "Swap and reject, same wardrobe gives same result (BR-53).",
+  "cluster": "AF-09"
+ },
+ {
+  "id": "OBS-IDI01-20",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:29:35",
+  "text": "\"Show me what goes with the one good shirt.\"",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "excited",
+  "implication": "Complete the look is a hit before interviews (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI01-21",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:31:25",
+  "text": "Would add \"olive overshirt unlocks six outfits\" to a wishlist and wait for a sale.",
+  "codes": [
+   "C-25",
+   "C-11"
+  ],
+  "emotion": "excited",
+  "implication": "Wardrobe unlock to wishlist in one tap (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI01-22",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:33:00",
+  "text": "Daily logs forgotten in a week; glad it never reminds.",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "relieved",
+  "implication": "Optional, never prompted wear log is right (BR-15).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-IDI01-23",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:34:50",
+  "text": "Locked-on sharing is fine for him but friends would object; leave button helps.",
+  "codes": [
+   "C-14",
+   "C-15"
+  ],
+  "emotion": "accepting",
+  "implication": "Leave the pilot is the key trust mechanism (BR-22).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI01-24",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:36:15",
+  "text": "\"Two roommates would use it. I would send them my invite.\"",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "eager",
+  "implication": "Invite sharing is wanted; the pilot is invitation-only (BR-16).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI01-25",
+  "source": "IDI-01",
+  "persona": "P-C01",
+  "time": "00:38:50",
+  "text": "A website that installs like an app is fine; just do not make me type.",
+  "codes": [
+   "C-36",
+   "C-07"
+  ],
+  "emotion": "pragmatic",
+  "implication": "PWA is acceptable if effort is low (BR-13, AD-1).",
+  "cluster": "AF-29"
+ },
+ {
+  "id": "OBS-IDI02-01",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:03:25",
+  "text": "Forgets what is in the festival trunk before weddings.",
+  "codes": [
+   "C-01",
+   "C-21"
+  ],
+  "emotion": "uncertain",
+  "implication": "Seasonal and festive items drop out of sight (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI02-02",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:05:50",
+  "text": "Engagement outfit: blazer with kurta, \"still not sure\" in the mirror.",
+  "codes": [
+   "C-04",
+   "C-21"
+  ],
+  "emotion": "anxious",
+  "implication": "Occasion rules help mixed ethnic and western pieces (BR-11).",
+  "cluster": "AF-07"
+ },
+ {
+  "id": "OBS-IDI02-03",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:07:40",
+  "text": "Budget one to two thousand a month; compares prices a lot.",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "careful",
+  "implication": "Budget visibility matters (BR-09).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-IDI02-04",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:09:30",
+  "text": "Local shop gives no bill, so he cannot exchange torn jeans.",
+  "codes": [
+   "C-31",
+   "C-10"
+  ],
+  "emotion": "annoyed",
+  "implication": "Many items have no receipt; manual entry must be easy (BR-04, BR-08).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-IDI02-05",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:10:55",
+  "text": "Orders two sizes, forgets the seven-day return window, loses the money.",
+  "codes": [
+   "C-10",
+   "C-09"
+  ],
+  "emotion": "regretful",
+  "implication": "Purchase records with dates support returns (BR-08).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI02-06",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:12:20",
+  "text": "The Ajio cart is his wishlist; waits for a price drop.",
+  "codes": [
+   "C-11"
+  ],
+  "emotion": "patient",
+  "implication": "Wishlist and planning (BR-09).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-IDI02-07",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:13:55",
+  "text": "Grouped data is no issue; his number must not go anywhere.",
+  "codes": [
+   "C-15",
+   "C-14"
+  ],
+  "emotion": "wary",
+  "implication": "No contact data to vendors (BR-25).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI02-08",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:15:30",
+  "text": "32 GB phone always full; 2 GB a day of data runs out by evening.",
+  "codes": [
+   "C-19",
+   "C-28"
+  ],
+  "emotion": "constrained",
+  "implication": "PWA and light pages matter for T2 (BR-13, AD-1, NFR-2).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI02-09",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:17:15",
+  "text": "Hindi at home; English forms are slow.",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "hesitant",
+  "implication": "English-only is a barrier (DL-01).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI02-10",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:18:35",
+  "text": "Google sign-in; avoids OTP.",
+  "codes": [
+   "C-20"
+  ],
+  "emotion": "decisive",
+  "implication": "Google sign-in (BR-01).",
+  "cluster": "AF-13"
+ },
+ {
+  "id": "OBS-IDI02-11",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:20:30",
+  "text": "\"No install, no storage problem.\"",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "pleased",
+  "implication": "PWA suits low-storage phones (BR-13).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI02-12",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:21:50",
+  "text": "Local-market jeans have no brand; asks if brand can be empty.",
+  "codes": [
+   "C-31"
+  ],
+  "emotion": "relieved",
+  "implication": "Brand is optional in the item form (BR-04, BR-40).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-IDI02-13",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:22:35",
+  "text": "A 3 MB photo over slow data; \"if it takes two minutes I will not do it for thirty items\".",
+  "codes": [
+   "C-28",
+   "C-08"
+  ],
+  "emotion": "doubtful",
+  "implication": "Photo entry is only partly workable on low data (BR-05).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI02-14",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:24:30",
+  "text": "No paper receipts; scan helps only if it reads email and SMS.",
+  "codes": [
+   "C-35",
+   "C-09"
+  ],
+  "emotion": "disappointed",
+  "implication": "Receipt scan has limited reach in T2 (BR-06).",
+  "cluster": "AF-31"
+ },
+ {
+  "id": "OBS-IDI02-15",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:26:00",
+  "text": "The reason \"dark blazer over a light kurta\" is understood.",
+  "codes": [
+   "C-18"
+  ],
+  "emotion": "satisfied",
+  "implication": "Reasons make suggestions usable (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI02-16",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:27:40",
+  "text": "Would wait for a sale and wishlist a navy chino that unlocks six outfits.",
+  "codes": [
+   "C-25",
+   "C-11"
+  ],
+  "emotion": "interested",
+  "implication": "Wardrobe unlock to wishlist (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI02-17",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:29:10",
+  "text": "Would not use the wear log; fine that it is optional.",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "neutral",
+  "implication": "Optional wear log (BR-15).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-IDI02-18",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:30:35",
+  "text": "The English notice is long; he ticks without reading because a friend invited him.",
+  "codes": [
+   "C-14",
+   "C-30"
+  ],
+  "emotion": "trusting",
+  "implication": "Notice must be short and plain; a Hindi version is wished (BR-21, DL-01).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI02-19",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:32:25",
+  "text": "His father says never accept what you did not read.",
+  "codes": [
+   "C-14"
+  ],
+  "emotion": "cautious",
+  "implication": "Consent is generational; leave button essential (BR-22).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI02-20",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:33:45",
+  "text": "Two shop friends would join, but invitation-only blocks them.",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "disappointed",
+  "implication": "Invitation-only limits peer recruitment (BR-16).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI02-21",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:36:20",
+  "text": "Too many fields in the item form; fills only three.",
+  "codes": [
+   "C-07"
+  ],
+  "emotion": "impatient",
+  "implication": "Short item form; most fields optional (BR-04).",
+  "cluster": "AF-10"
+ },
+ {
+  "id": "OBS-IDI02-22",
+  "source": "IDI-02",
+  "persona": "P-C02",
+  "time": "00:37:40",
+  "text": "Wants Hindi and a single place to see Meesho spend.",
+  "codes": [
+   "C-30",
+   "C-06"
+  ],
+  "emotion": "hopeful",
+  "implication": "Language and spend overview (DL-01, BR-08).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI03-01",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:03:00",
+  "text": "Two cupboards and a suitcase; packs from what is clean on Sunday night.",
+  "codes": [
+   "C-01",
+   "C-05"
+  ],
+  "emotion": "resigned",
+  "implication": "A wardrobe view saves packing time (BR-02, BR-11).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI03-02",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:04:30",
+  "text": "Picked the safe shirt in ten seconds; realised in the car that the shoes were wrong.",
+  "codes": [
+   "C-05",
+   "C-23"
+  ],
+  "emotion": "rushed",
+  "implication": "Quick outfit completion with footwear (BR-50).",
+  "cluster": "AF-05"
+ },
+ {
+  "id": "OBS-IDI03-03",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:06:20",
+  "text": "\"A quick answer. Not a mood board.\"",
+  "codes": [
+   "C-05",
+   "C-17"
+  ],
+  "emotion": "impatient",
+  "implication": "Up to three suggestions, no feed (BR-11, BR-53).",
+  "cluster": "AF-05"
+ },
+ {
+  "id": "OBS-IDI03-04",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:07:40",
+  "text": "Counted eleven blue shirts; \"I was shocked.\"",
+  "codes": [
+   "C-02"
+  ],
+  "emotion": "shocked",
+  "implication": "Colour-family counts reveal duplicates (BR-30 view mirrors this for vendors; BR-02, BR-58).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-IDI03-05",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:09:00",
+  "text": "Returned three shirts; two return windows had passed; receipts in email.",
+  "codes": [
+   "C-10",
+   "C-09"
+  ],
+  "emotion": "frustrated",
+  "implication": "Receipt attachment and dates (BR-08).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI03-06",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:10:20",
+  "text": "Receipts in email, SMS, WhatsApp, paper; forwards to himself for expense claims.",
+  "codes": [
+   "C-09",
+   "C-35"
+  ],
+  "emotion": "chaotic",
+  "implication": "Email and SMS receipts are the real source; scan covers paper only (BR-06).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI03-07",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:11:50",
+  "text": "Spends ten to fifteen thousand a month; wants one place for it.",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "motivated",
+  "implication": "Purchase history and monthly totals (BR-08).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-IDI03-08",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:13:20",
+  "text": "Buys in dirhams and dollars; wants both original and rupee prices.",
+  "codes": [
+   "C-29"
+  ],
+  "emotion": "specific",
+  "implication": "Original currency with display conversion (BR-12).",
+  "cluster": "AF-31"
+ },
+ {
+  "id": "OBS-IDI03-09",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:14:45",
+  "text": "Fine with grouped data; no AI training is a hard line.",
+  "codes": [
+   "C-15",
+   "C-16"
+  ],
+  "emotion": "firm",
+  "implication": "BR-28 is a trust anchor; keep it in the notice (BR-21).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI03-10",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:16:20",
+  "text": "Export and delete are \"must have\".",
+  "codes": [
+   "C-26"
+  ],
+  "emotion": "firm",
+  "implication": "Data rights (BR-24).",
+  "cluster": "AF-25"
+ },
+ {
+  "id": "OBS-IDI03-11",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:18:30",
+  "text": "Filters by colour family would \"show me the blue problem\".",
+  "codes": [
+   "C-01",
+   "C-02"
+  ],
+  "emotion": "curious",
+  "implication": "Colour family and filters (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI03-12",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:20:15",
+  "text": "Seed catalogue is useless for branded shirts; photo needed, tolerable on a Sunday.",
+  "codes": [
+   "C-08",
+   "C-07"
+  ],
+  "emotion": "tolerant",
+  "implication": "Photo entry with background removal (BR-05).",
+  "cluster": "AF-11"
+ },
+ {
+  "id": "OBS-IDI03-13",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:22:20",
+  "text": "Wants a reason line and a swap list.",
+  "codes": [
+   "C-18",
+   "C-17"
+  ],
+  "emotion": "engaged",
+  "implication": "Reasons and swap (BR-50, BR-53).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI03-14",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:23:55",
+  "text": "\"Three is right. More than that is decision fatigue.\"",
+  "codes": [
+   "C-05",
+   "C-03"
+  ],
+  "emotion": "decisive",
+  "implication": "Cap of three (BR-11).",
+  "cluster": "AF-05"
+ },
+ {
+  "id": "OBS-IDI03-15",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:25:30",
+  "text": "Buys a jacket, then wonders what goes with it.",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "curious",
+  "implication": "Complete the look (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI03-16",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:26:50",
+  "text": "\"Do not tell me to buy another navy shirt; tell me something that fills a gap.\"",
+  "codes": [
+   "C-25",
+   "C-02"
+  ],
+  "emotion": "pointed",
+  "implication": "Wardrobe unlock must avoid duplicates (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI03-17",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:28:15",
+  "text": "If the wear log nags, he deletes the app.",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "firm",
+  "implication": "No prompts, no reminders (BR-15).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-IDI03-18",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:29:30",
+  "text": "Accepts locked sharing because it is a student study; commercial would be a problem.",
+  "codes": [
+   "C-14",
+   "C-15"
+  ],
+  "emotion": "conditional",
+  "implication": "Pilot framing makes locked sharing tolerable; shipped product needs a switch (BR-22, BR-23).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI03-19",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:31:20",
+  "text": "Would recommend to two colleagues.",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "positive",
+  "implication": "Peer invitations are the natural growth path (BR-16).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI03-20",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:32:20",
+  "text": "Would stop if entry takes more than a Sunday.",
+  "codes": [
+   "C-07"
+  ],
+  "emotion": "firm",
+  "implication": "Entry effort is the adoption risk (RK-2).",
+  "cluster": "AF-10"
+ },
+ {
+  "id": "OBS-IDI03-21",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:33:30",
+  "text": "\"If it read my Myntra emails, I would not need scanning at all.\"",
+  "codes": [
+   "C-35",
+   "C-09"
+  ],
+  "emotion": "hopeful",
+  "implication": "Email receipt import is out of scope (BRD 4.2).",
+  "cluster": "AF-31"
+ },
+ {
+  "id": "OBS-IDI03-22",
+  "source": "IDI-03",
+  "persona": "P-C10",
+  "time": "00:17:15",
+  "text": "iPhone with plenty of storage; installs apps when good.",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "neutral",
+  "implication": "Phone constraints differ by tier; a PWA still works (BR-13).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI04-01",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:03:20",
+  "text": "Asks his wife where the white kurta is; does not track it.",
+  "codes": [
+   "C-01"
+  ],
+  "emotion": "amused",
+  "implication": "Household knowledge is not in any system (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI04-02",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:05:55",
+  "text": "Wedding invitations come two weeks ahead; he cannot recall whether he wore a kurta at the last one.",
+  "codes": [
+   "C-04",
+   "C-01"
+  ],
+  "emotion": "anxious",
+  "implication": "Occasion dressing and wardrobe recall (BR-11).",
+  "cluster": "AF-07"
+ },
+ {
+  "id": "OBS-IDI04-03",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:07:50",
+  "text": "Stitched kurtas have no brand and no bill.",
+  "codes": [
+   "C-31",
+   "C-10"
+  ],
+  "emotion": "neutral",
+  "implication": "Brand-optional manual entry (BR-04, BR-40).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-IDI04-04",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:09:20",
+  "text": "Shoe warranty slips live in the box; bills in a drawer.",
+  "codes": [
+   "C-10",
+   "C-09"
+  ],
+  "emotion": "orderly",
+  "implication": "Receipts and warranty proof (BR-08).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI04-05",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:11:55",
+  "text": "Plans Diwali purchases on paper; his wife keeps the list.",
+  "codes": [
+   "C-11"
+  ],
+  "emotion": "routine",
+  "implication": "Wishlist and planning (BR-09).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-IDI04-06",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:13:25",
+  "text": "A loan app sold his number and ten lenders called; \"who verifies anonymous?\"",
+  "codes": [
+   "C-14"
+  ],
+  "emotion": "distrustful",
+  "implication": "Privacy design must be verifiable, not just claimed (BR-25, BR-26, BR-35).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI04-07",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:15:10",
+  "text": "Wants a clear notice in Hindi, who sees what, and deletion without questions.",
+  "codes": [
+   "C-26",
+   "C-30"
+  ],
+  "emotion": "firm",
+  "implication": "Plain notice and Leave the pilot (BR-21, BR-22).",
+  "cluster": "AF-25"
+ },
+ {
+  "id": "OBS-IDI04-08",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:16:35",
+  "text": "\"No AI training; if it learns, tell me.\"",
+  "codes": [
+   "C-16"
+  ],
+  "emotion": "firm",
+  "implication": "BR-28 and its notice wording.",
+  "cluster": "AF-24"
+ },
+ {
+  "id": "OBS-IDI04-09",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:18:55",
+  "text": "Wants his wife to add her side; one account per user.",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "interested",
+  "implication": "Household use is an unmet need (BR-16; outside the pilot).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI04-10",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:20:40",
+  "text": "Photo for formals, manual for stitched kurtas, catalogue for shoes.",
+  "codes": [
+   "C-08",
+   "C-31"
+  ],
+  "emotion": "pragmatic",
+  "implication": "All four entry methods have a place (BR-03 to BR-05).",
+  "cluster": "AF-11"
+ },
+ {
+  "id": "OBS-IDI04-11",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:22:50",
+  "text": "Reason line \"cream kurta with a maroon Nehru jacket\" is useful; shows only own clothes.",
+  "codes": [
+   "C-18",
+   "C-21"
+  ],
+  "emotion": "pleased",
+  "implication": "Reasons plus ethnic pieces (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI04-12",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:24:40",
+  "text": "If occasions were only office, party and casual he would uninstall.",
+  "codes": [
+   "C-21",
+   "C-04"
+  ],
+  "emotion": "firm",
+  "implication": "Ethnic and festive occasions in the taxonomy (BR-40, FDD 13).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-IDI04-13",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:26:10",
+  "text": "A new kurta raises questions about churidar and stole.",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "curious",
+  "implication": "Complete the look around one item (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI04-14",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:27:40",
+  "text": "Wardrobe unlock is fine as a list; no brand push.",
+  "codes": [
+   "C-25",
+   "C-17"
+  ],
+  "emotion": "approving",
+  "implication": "Attribute-only suggestions (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI04-15",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:29:50",
+  "text": "Stops at \"sharing cannot be switched off\", then relents on \"leave any time\".",
+  "codes": [
+   "C-14",
+   "C-26"
+  ],
+  "emotion": "torn",
+  "implication": "Locked-on sharing is only acceptable with a visible exit (BR-22).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI04-16",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:32:50",
+  "text": "Accepts because it is a college project; a company doing this would get a no.",
+  "codes": [
+   "C-14",
+   "C-15"
+  ],
+  "emotion": "conditional",
+  "implication": "Pilot framing is doing real work; shipped product needs the switch (BR-23).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI04-17",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:34:25",
+  "text": "His parents cannot read English; Hindi matters for older family.",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "concerned",
+  "implication": "English-only limits family use (DL-01).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI04-18",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:35:50",
+  "text": "Wants wedding outfits shown first in season.",
+  "codes": [
+   "C-22",
+   "C-04"
+  ],
+  "emotion": "specific",
+  "implication": "Season and occasion ranking (FDD 14.1).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-IDI04-19",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:37:10",
+  "text": "Collars go in two years; wants to know when a shirt is old.",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "practical",
+  "implication": "Condition rating (BR-14).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-IDI04-20",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:38:20",
+  "text": "Will rate condition himself once a year.",
+  "codes": [
+   "C-12",
+   "C-13"
+  ],
+  "emotion": "fine",
+  "implication": "Self-rated condition is workable if infrequent (BR-14, BR-15).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-IDI04-21",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:17:45",
+  "text": "Network fine at home; uses WhatsApp most.",
+  "codes": [
+   "C-28"
+  ],
+  "emotion": "neutral",
+  "implication": "Connectivity is not universal across T2 households (NFR-2).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI04-22",
+  "source": "IDI-04",
+  "persona": "P-C11",
+  "time": "00:21:30",
+  "text": "Brand stores give a print receipt; scan has limited use for him.",
+  "codes": [
+   "C-09"
+  ],
+  "emotion": "neutral",
+  "implication": "Receipt scan is a Should, not a Must (BR-06).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI05-01",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:01:45",
+  "text": "Forty shirts, wears six.",
+  "codes": [
+   "C-03",
+   "C-01"
+  ],
+  "emotion": "resigned",
+  "implication": "Owning is not the problem; combining is (BR-10, BR-11).",
+  "cluster": "AF-04"
+ },
+ {
+  "id": "OBS-IDI05-02",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:03:05",
+  "text": "Wears the six shirts he knows go with his trousers; the rest hang.",
+  "codes": [
+   "C-03",
+   "C-23"
+  ],
+  "emotion": "uncertain",
+  "implication": "Pairing knowledge is the gap (BR-50, BR-56).",
+  "cluster": "AF-04"
+ },
+ {
+  "id": "OBS-IDI05-03",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:04:20",
+  "text": "Five minutes at the cupboard; sister corrects him.",
+  "codes": [
+   "C-05",
+   "C-23"
+  ],
+  "emotion": "embarrassed",
+  "implication": "Reasons and colour rules save the morning (BR-50).",
+  "cluster": "AF-05"
+ },
+ {
+  "id": "OBS-IDI05-04",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:05:55",
+  "text": "\"I am twenty-eight, an engineer, and I cannot choose a shirt.\"",
+  "codes": [
+   "C-03"
+  ],
+  "emotion": "ashamed",
+  "implication": "Suggestions must be framed as help, not correction (BR-53).",
+  "cluster": "AF-04"
+ },
+ {
+  "id": "OBS-IDI05-05",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:07:35",
+  "text": "Does not know whether brown and olive, or navy and black, work.",
+  "codes": [
+   "C-23"
+  ],
+  "emotion": "unsure",
+  "implication": "Colour rules explained in plain language (BR-50, FDD 14.1).",
+  "cluster": "AF-06"
+ },
+ {
+  "id": "OBS-IDI05-06",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:09:15",
+  "text": "Buys on price or a good picture; at home it matches nothing.",
+  "codes": [
+   "C-02",
+   "C-24"
+  ],
+  "emotion": "regretful",
+  "implication": "Complete the look at the point of purchase (BR-57).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-IDI05-07",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:10:50",
+  "text": "No tracking; sister says \"you already have this\".",
+  "codes": [
+   "C-01",
+   "C-02"
+  ],
+  "emotion": "sheepish",
+  "implication": "Duplicates are a daily cost (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI05-08",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:13:15",
+  "text": "Keeps the Amazon order page and never finds it.",
+  "codes": [
+   "C-10",
+   "C-09"
+  ],
+  "emotion": "frustrated",
+  "implication": "Receipt and order record (BR-08).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI05-09",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:14:40",
+  "text": "Grouped data is fine; \"if it helps brands make better shirts, good\".",
+  "codes": [
+   "C-15"
+  ],
+  "emotion": "open",
+  "implication": "Vendor purpose resonates (BO-2).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI05-10",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:15:45",
+  "text": "Would object to AI use without a notice; relieved the notice says no.",
+  "codes": [
+   "C-16"
+  ],
+  "emotion": "relieved",
+  "implication": "BR-28 is a reassurance (BR-21).",
+  "cluster": "AF-24"
+ },
+ {
+  "id": "OBS-IDI05-11",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:17:00",
+  "text": "Android, 128 GB; Google sign-in always.",
+  "codes": [
+   "C-20"
+  ],
+  "emotion": "neutral",
+  "implication": "Google sign-in again (BR-01).",
+  "cluster": "AF-13"
+ },
+ {
+  "id": "OBS-IDI05-12",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:18:20",
+  "text": "\"If I could see forty shirts in a grid, I would sell half.\"",
+  "codes": [
+   "C-01",
+   "C-33"
+  ],
+  "emotion": "surprised",
+  "implication": "Seeing the wardrobe changes behaviour; resale is a spill-over wish (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI05-13",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:20:10",
+  "text": "Forty items one by one is too much; photos on a Sunday maybe; typing no.",
+  "codes": [
+   "C-07",
+   "C-08"
+  ],
+  "emotion": "doubtful",
+  "implication": "Photo entry with auto category is the viable route (BR-05, BR-51).",
+  "cluster": "AF-10"
+ },
+ {
+  "id": "OBS-IDI05-14",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:22:00",
+  "text": "Reason line \"light blue shirt with beige chinos, safe combination\" lets him learn.",
+  "codes": [
+   "C-18",
+   "C-23"
+  ],
+  "emotion": "engaged",
+  "implication": "Reason line as teaching device (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI05-15",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:23:45",
+  "text": "\"I do not like being told. I like being shown.\" Uses the swap list.",
+  "codes": [
+   "C-17"
+  ],
+  "emotion": "confident",
+  "implication": "Accept, swap, reject (BR-53).",
+  "cluster": "AF-09"
+ },
+ {
+  "id": "OBS-IDI05-16",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:25:20",
+  "text": "Without a reason he would not trust colour logic.",
+  "codes": [
+   "C-18"
+  ],
+  "emotion": "firm",
+  "implication": "Every suggestion needs a reason (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI05-17",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:26:40",
+  "text": "\"Pick the one shirt I love and see what goes with it.\"",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "excited",
+  "implication": "Complete the look (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI05-18",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:28:10",
+  "text": "Would buy a white shirt he does not own if it gives the most outfits.",
+  "codes": [
+   "C-25"
+  ],
+  "emotion": "interested",
+  "implication": "Wardrobe unlock (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI05-19",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:29:35",
+  "text": "Will not use wear log; fine as optional.",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "neutral",
+  "implication": "Optional log (BR-15).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-IDI05-20",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:30:50",
+  "text": "Short plain notice is read; locked sharing fine for him.",
+  "codes": [
+   "C-15",
+   "C-14"
+  ],
+  "emotion": "accepting",
+  "implication": "Short notice works (BR-21).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI05-21",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:33:30",
+  "text": "Wants his sister to review his outfits on the app.",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "wistful",
+  "implication": "Sharing a wardrobe view with one trusted person is wished (outside pilot, BR-16 and BRD 4.2).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI05-22",
+  "source": "IDI-05",
+  "persona": "P-C19",
+  "time": "00:37:10",
+  "text": "Will quit if setup takes more than ten minutes.",
+  "codes": [
+   "C-07"
+  ],
+  "emotion": "firm",
+  "implication": "Setup budget of ten minutes is an adoption threshold (RK-2).",
+  "cluster": "AF-10"
+ },
+ {
+  "id": "OBS-IDI06-01",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:02:55",
+  "text": "His wife arranges the cupboard; he wears what is on top.",
+  "codes": [
+   "C-01",
+   "C-03"
+  ],
+  "emotion": "passive",
+  "implication": "Household knowledge sits with one person (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI06-02",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:04:10",
+  "text": "Knows three combinations and rotates them.",
+  "codes": [
+   "C-03",
+   "C-23"
+  ],
+  "emotion": "cautious",
+  "implication": "Combination knowledge is the gap (BR-50).",
+  "cluster": "AF-04"
+ },
+ {
+  "id": "OBS-IDI06-03",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:05:40",
+  "text": "Afraid people will laugh if he wears red with brown; does not know why yellow does not suit blue.",
+  "codes": [
+   "C-23",
+   "C-04"
+  ],
+  "emotion": "anxious",
+  "implication": "Explanations in plain language (BR-50).",
+  "cluster": "AF-06"
+ },
+ {
+  "id": "OBS-IDI06-04",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:07:50",
+  "text": "Buys what the shopkeeper recommends, two of ten shirts.",
+  "codes": [
+   "C-02",
+   "C-25"
+  ],
+  "emotion": "passive",
+  "implication": "Wardrobe unlock helps him buy by need (BR-58).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-IDI06-05",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:09:25",
+  "text": "Shop bill disappears; tailor slip not kept.",
+  "codes": [
+   "C-10",
+   "C-31"
+  ],
+  "emotion": "indifferent",
+  "implication": "Receipt capture must be effortless (BR-08).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI06-06",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:10:50",
+  "text": "Two to four thousand a month; does not write it down.",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "careful",
+  "implication": "Light spend view (BR-08).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-IDI06-07",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:12:10",
+  "text": "Plans Diwali purchases in his mind.",
+  "codes": [
+   "C-11",
+   "C-21"
+  ],
+  "emotion": "routine",
+  "implication": "Wishlist and festive planning (BR-09).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-IDI06-08",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:14:35",
+  "text": "Okay with grouped data, if told simply in Hindi.",
+  "codes": [
+   "C-15",
+   "C-30"
+  ],
+  "emotion": "trusting",
+  "implication": "Plain Hindi notice is wished (DL-01).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI06-09",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:15:55",
+  "text": "Redmi 64 GB, installed three apps in a year; school Wi-Fi slow.",
+  "codes": [
+   "C-19",
+   "C-28"
+  ],
+  "emotion": "conservative",
+  "implication": "Few installs; PWA suits (BR-13, AD-1).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI06-10",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:17:40",
+  "text": "English labels (Category, Fit, Season); his wife would not understand.",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "concerned",
+  "implication": "English-only blocks the family (DL-01).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI06-11",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:19:30",
+  "text": "Photo is easiest; asks his son to help; will not type.",
+  "codes": [
+   "C-08",
+   "C-07"
+  ],
+  "emotion": "candid",
+  "implication": "Photo entry; helper-assisted setup (BR-05).",
+  "cluster": "AF-11"
+ },
+ {
+  "id": "OBS-IDI06-12",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:21:10",
+  "text": "Learned the word \"neutral\" from the reason line.",
+  "codes": [
+   "C-18",
+   "C-23"
+  ],
+  "emotion": "pleased",
+  "implication": "Reason lines teach (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI06-13",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:23:10",
+  "text": "The swap does not force him.",
+  "codes": [
+   "C-17"
+  ],
+  "emotion": "comfortable",
+  "implication": "Swap and reject (BR-53).",
+  "cluster": "AF-09"
+ },
+ {
+  "id": "OBS-IDI06-14",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:24:40",
+  "text": "\"When I buy a new shirt I ask: what trousers? If the app says, then no fear.\"",
+  "codes": [
+   "C-24",
+   "C-23"
+  ],
+  "emotion": "relieved",
+  "implication": "Complete the look (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI06-15",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:26:20",
+  "text": "Likes \"buy a black trouser, five outfits\"; will buy at Hazratganj, not online.",
+  "codes": [
+   "C-25"
+  ],
+  "emotion": "interested",
+  "implication": "Attribute-only unlock, no shop push (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI06-16",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:28:15",
+  "text": "Will not use the wear log; fine as optional.",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "neutral",
+  "implication": "Optional log (BR-15).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-IDI06-17",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:29:40",
+  "text": "The notice is too long in English; accepts because a colleague invited him.",
+  "codes": [
+   "C-14",
+   "C-30"
+  ],
+  "emotion": "trusting",
+  "implication": "Social trust substitutes for reading (BR-21).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI06-18",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:31:40",
+  "text": "Likes the leave button.",
+  "codes": [
+   "C-26"
+  ],
+  "emotion": "reassured",
+  "implication": "Leave the pilot (BR-22).",
+  "cluster": "AF-25"
+ },
+ {
+  "id": "OBS-IDI06-19",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:32:50",
+  "text": "Other teachers have the same problem.",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "positive",
+  "implication": "Peer demand exists; invitation-only slows reach (BR-16).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI06-20",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:35:15",
+  "text": "Wants Hindi and to know which shirt is ironed.",
+  "codes": [
+   "C-34",
+   "C-30"
+  ],
+  "emotion": "specific",
+  "implication": "Laundry state is a wished attribute (outside scope).",
+  "cluster": "AF-21"
+ },
+ {
+  "id": "OBS-IDI06-21",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:36:50",
+  "text": "Would stop if he does not understand a word or it is slow.",
+  "codes": [
+   "C-30",
+   "C-28"
+  ],
+  "emotion": "firm",
+  "implication": "Language and speed are exit triggers (DL-01, NFR-3).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI06-22",
+  "source": "IDI-06",
+  "persona": "P-C20",
+  "time": "00:09:10",
+  "text": "Big shops give bills; small ones and tailors do not.",
+  "codes": [
+   "C-09"
+  ],
+  "emotion": "neutral",
+  "implication": "Receipts are partial (BR-06).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI07-01",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:03:30",
+  "text": "Tailor knows measurements, not what he already has; made two green kurtas.",
+  "codes": [
+   "C-01",
+   "C-31"
+  ],
+  "emotion": "amused",
+  "implication": "Stitched pieces need a place in the wardrobe (BR-02, BR-04).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI07-02",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:05:00",
+  "text": "Navratri is nine days, a colour per day; cousins tease him over repeated photos.",
+  "codes": [
+   "C-21",
+   "C-04"
+  ],
+  "emotion": "playful",
+  "implication": "Festive planning by day (BR-10, FDD 14.1).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-IDI07-03",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:06:50",
+  "text": "Plans two months ahead on a notebook page and loses the notebook.",
+  "codes": [
+   "C-11",
+   "C-04"
+  ],
+  "emotion": "self-critical",
+  "implication": "Planning calendar (BR-10).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-IDI07-04",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:08:25",
+  "text": "Wedding season is three events a week; group photos matter.",
+  "codes": [
+   "C-04",
+   "C-21"
+  ],
+  "emotion": "pressured",
+  "implication": "Repeat-avoidance across occasions (BR-11).",
+  "cluster": "AF-07"
+ },
+ {
+  "id": "OBS-IDI07-05",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:11:50",
+  "text": "Tailor gives a slip with no brand; \"any app that wants brand is useless for me\".",
+  "codes": [
+   "C-31"
+  ],
+  "emotion": "firm",
+  "implication": "Brand must be optional (BR-04, BR-40).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-IDI07-06",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:13:40",
+  "text": "Spends four to seven thousand a month, more in wedding months.",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "stable",
+  "implication": "Seasonal budget (BR-09).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-IDI07-07",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:15:00",
+  "text": "Humid city: light cotton in monsoon, silk for winter weddings.",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "practical",
+  "implication": "Season rules include fabric weight (FDD 14.1).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-IDI07-08",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:16:30",
+  "text": "Grouped data fine if he can leave.",
+  "codes": [
+   "C-15",
+   "C-26"
+  ],
+  "emotion": "informed",
+  "implication": "Leave the pilot (BR-22).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI07-09",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:18:35",
+  "text": "His mother and aunts would use it in Gujarati.",
+  "codes": [
+   "C-30",
+   "C-32"
+  ],
+  "emotion": "thoughtful",
+  "implication": "English-only excludes family (DL-01).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI07-10",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:20:10",
+  "text": "Wants to filter by occasion: Navratri, wedding, daily.",
+  "codes": [
+   "C-21",
+   "C-04"
+  ],
+  "emotion": "keen",
+  "implication": "Occasion filter (BR-02).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-IDI07-11",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:21:50",
+  "text": "Manual entry with a \"tailor-made\" tag; photo for stitched pieces.",
+  "codes": [
+   "C-31",
+   "C-08"
+  ],
+  "emotion": "satisfied",
+  "implication": "Custom tags and photo entry (BR-02, BR-05).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-IDI07-12",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:23:50",
+  "text": "Expects the app to know kediyu, chaniya choli and churidar.",
+  "codes": [
+   "C-21"
+  ],
+  "emotion": "demanding",
+  "implication": "Ethnic sub-types in the taxonomy (BR-40, FDD 13).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-IDI07-13",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:25:35",
+  "text": "\"Without festive, it is a tool for office.\"",
+  "codes": [
+   "C-21"
+  ],
+  "emotion": "firm",
+  "implication": "Festive support is a make-or-break (BR-11).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-IDI07-14",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:26:55",
+  "text": "Cloth becomes a kurta; \"now what goes with it?\"",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "curious",
+  "implication": "Complete the look (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI07-15",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:28:20",
+  "text": "Wants \"a cream bandhgala makes eight outfits\" and will stitch it.",
+  "codes": [
+   "C-25",
+   "C-31"
+  ],
+  "emotion": "interested",
+  "implication": "Attribute-only unlock suits stitched buyers (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI07-16",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:30:40",
+  "text": "Would log what he wore at weddings, before the wedding, to plan.",
+  "codes": [
+   "C-13",
+   "C-04"
+  ],
+  "emotion": "open",
+  "implication": "Optional log used as planning, not tracking (BR-15).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-IDI07-17",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:32:00",
+  "text": "Locked sharing fine because it is a project; reads terms.",
+  "codes": [
+   "C-15",
+   "C-14"
+  ],
+  "emotion": "informed",
+  "implication": "Pilot framing is persuasive (BR-22).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI07-18",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:33:15",
+  "text": "Cousins would share a Navratri plan; invitation-only blocks it.",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "wistful",
+  "implication": "Shared plans are wished (BR-16).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI07-19",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:34:25",
+  "text": "Wants Gujarati and a festival calendar.",
+  "codes": [
+   "C-30",
+   "C-11"
+  ],
+  "emotion": "hopeful",
+  "implication": "Language gap; festival calendar idea (DL-01).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI07-20",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:35:25",
+  "text": "Would stop if it says \"brand\" everywhere or ignores festive wear.",
+  "codes": [
+   "C-31",
+   "C-21"
+  ],
+  "emotion": "firm",
+  "implication": "Exit triggers (BR-04).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-IDI07-21",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:17:45",
+  "text": "Android 128 GB; no storage worry.",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "neutral",
+  "implication": "Storage is not universal (BR-13).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI07-22",
+  "source": "IDI-07",
+  "persona": "P-C28",
+  "time": "00:21:30",
+  "text": "Receipts: tailor slip only.",
+  "codes": [
+   "C-09",
+   "C-10"
+  ],
+  "emotion": "neutral",
+  "implication": "Receipt scan has little use here (BR-06).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI08-01",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:03:20",
+  "text": "Puja clothes live in a separate suitcase; he buys a similar one every year.",
+  "codes": [
+   "C-01",
+   "C-02"
+  ],
+  "emotion": "wry",
+  "implication": "Seasonal storage hides inventory (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI08-02",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:04:45",
+  "text": "Five Puja days, five outfits, photographs everywhere.",
+  "codes": [
+   "C-21",
+   "C-04"
+  ],
+  "emotion": "excited",
+  "implication": "Festive occasion rules by day (FDD 14.1).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-IDI08-03",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:06:45",
+  "text": "Six punjabis by September; cannot remember which colour for which day.",
+  "codes": [
+   "C-11",
+   "C-04"
+  ],
+  "emotion": "overwhelmed",
+  "implication": "Planning calendar (BR-10).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-IDI08-04",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:08:20",
+  "text": "A WhatsApp friends group posts outfit plans and \"keeps me honest\".",
+  "codes": [
+   "C-32",
+   "C-37"
+  ],
+  "emotion": "social",
+  "implication": "Sharing a plan is natural (outside pilot scope).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI08-05",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:09:05",
+  "text": "October can be rainy; no heavy silk; cotton and linen.",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "practical",
+  "implication": "Season rules with fabric weight (FDD 14.1).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-IDI08-06",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:12:00",
+  "text": "Boutique slip, online order page, a mail folder called \"clothes\".",
+  "codes": [
+   "C-09",
+   "C-10"
+  ],
+  "emotion": "organised",
+  "implication": "Receipts are fragmented even for organised users (BR-08).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI08-07",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:13:45",
+  "text": "Puja months cost fifteen to twenty thousand.",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "stretched",
+  "implication": "Seasonal budget (BR-09).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-IDI08-08",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:15:00",
+  "text": "Wants to know who uses the data; wants it on the screen, not buried.",
+  "codes": [
+   "C-14",
+   "C-15"
+  ],
+  "emotion": "alert",
+  "implication": "Notice design (BR-21).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI08-09",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:16:25",
+  "text": "AI training \"should be a separate yes\".",
+  "codes": [
+   "C-16"
+  ],
+  "emotion": "firm",
+  "implication": "Any future AI use needs its own consent (BR-28, OI-4).",
+  "cluster": "AF-24"
+ },
+ {
+  "id": "OBS-IDI08-10",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:18:35",
+  "text": "English for him; Bengali would help his parents.",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "neutral",
+  "implication": "Language limits family use (DL-01).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI08-11",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:20:05",
+  "text": "Wants to see last year's Puja wardrobe and which day.",
+  "codes": [
+   "C-01",
+   "C-13"
+  ],
+  "emotion": "nostalgic",
+  "implication": "History view; wear log as memory (BR-15).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI08-12",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:21:20",
+  "text": "Would log wear for Puja, not daily.",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "selective",
+  "implication": "Optional logging is right (BR-15).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-IDI08-13",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:22:40",
+  "text": "Photo for punjabis; catalogue for sneakers.",
+  "codes": [
+   "C-08",
+   "C-07"
+  ],
+  "emotion": "pragmatic",
+  "implication": "Entry methods match item type (BR-03, BR-05).",
+  "cluster": "AF-11"
+ },
+ {
+  "id": "OBS-IDI08-14",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:24:10",
+  "text": "Reason \"white punjabi with dhuti, traditional pairing\" is good.",
+  "codes": [
+   "C-18",
+   "C-21"
+  ],
+  "emotion": "pleased",
+  "implication": "Reasons cover ethnic wear (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI08-15",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:26:15",
+  "text": "Wants no repeats across five days and a warning if worn last year.",
+  "codes": [
+   "C-17",
+   "C-04"
+  ],
+  "emotion": "specific",
+  "implication": "Variety across days; no wear counts kept by design (BR-15, FDD 14.2).",
+  "cluster": "AF-09"
+ },
+ {
+  "id": "OBS-IDI08-16",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:27:35",
+  "text": "New punjabi: which dhuti, which shoes?",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "curious",
+  "implication": "Complete the look (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI08-17",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:28:45",
+  "text": "Would wishlist \"a mustard punjabi makes five outfits\" and order before the rush.",
+  "codes": [
+   "C-25",
+   "C-11"
+  ],
+  "emotion": "excited",
+  "implication": "Wardrobe unlock (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI08-18",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:30:20",
+  "text": "Locked sharing okay in the pilot; wants an off switch in the product.",
+  "codes": [
+   "C-14",
+   "C-15"
+  ],
+  "emotion": "measured",
+  "implication": "BR-23 matters for the shipped product.",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI08-19",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:31:40",
+  "text": "His WhatsApp group would love a shared Puja plan or look link.",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "enthusiastic",
+  "implication": "Share links are an unmet wish (BRD 4.2 spirit).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-IDI08-20",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:32:55",
+  "text": "\"If I could save an idea and find the match in my wardrobe, that would be the dream.\"",
+  "codes": [
+   "C-37"
+  ],
+  "emotion": "dreamy",
+  "implication": "Inspiration matching is out of scope (BRD 4.2).",
+  "cluster": "AF-30"
+ },
+ {
+  "id": "OBS-IDI08-21",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:35:45",
+  "text": "Would stop if it suggests western for Puja.",
+  "codes": [
+   "C-21"
+  ],
+  "emotion": "firm",
+  "implication": "Festive rules must be right (FDD 14.1).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-IDI08-22",
+  "source": "IDI-08",
+  "persona": "P-C29",
+  "time": "00:17:35",
+  "text": "Android 128 GB; Google sign-in.",
+  "codes": [
+   "C-20"
+  ],
+  "emotion": "neutral",
+  "implication": "Google sign-in again (BR-01).",
+  "cluster": "AF-13"
+ },
+ {
+  "id": "OBS-IDI09-01",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:01:30",
+  "text": "Spreadsheet of item, brand, price, date, condition, wears; stopped after three months because typing was the problem.",
+  "codes": [
+   "C-07",
+   "C-06"
+  ],
+  "emotion": "rueful",
+  "implication": "Entry effort kills tracking, even for enthusiasts (RK-2).",
+  "cluster": "AF-10"
+ },
+ {
+  "id": "OBS-IDI09-02",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:04:50",
+  "text": "Three white sneakers; bought the third because he forgot the first two.",
+  "codes": [
+   "C-02",
+   "C-01"
+  ],
+  "emotion": "amused",
+  "implication": "Duplicates occur even for a deliberate shopper (BR-02, BR-58).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-IDI09-03",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:07:00",
+  "text": "Notices flat soles and yellowed whites late, then buys at full price.",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "rushed",
+  "implication": "Condition spectrum gives lead time (BR-14).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-IDI09-04",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:08:25",
+  "text": "Plans drops three months ahead in a notes app.",
+  "codes": [
+   "C-11"
+  ],
+  "emotion": "planned",
+  "implication": "Wishlist and plan (BR-09).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-IDI09-05",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:10:05",
+  "text": "Sells a year-old unworn pair; wants price paid and condition in memory.",
+  "codes": [
+   "C-33",
+   "C-12"
+  ],
+  "emotion": "practical",
+  "implication": "Archive and price history (BR-02, BR-08).",
+  "cluster": "AF-30"
+ },
+ {
+  "id": "OBS-IDI09-06",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:11:35",
+  "text": "Wants cost-per-wear but will not log wears.",
+  "codes": [
+   "C-06",
+   "C-13"
+  ],
+  "emotion": "conflicted",
+  "implication": "Wear counts are deliberately not kept (BR-15); cost-per-wear is not available.",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-IDI09-07",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:12:55",
+  "text": "Logging for a month made him \"feel like a clerk\".",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "tired",
+  "implication": "Never prompting is correct (BR-15).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-IDI09-08",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:14:20",
+  "text": "Brands make too many of the same white sneaker; he would love them to know.",
+  "codes": [
+   "C-15"
+  ],
+  "emotion": "enthusiastic",
+  "implication": "Vendor value proposition resonates (BO-2).",
+  "cluster": "AF-23"
+ },
+ {
+  "id": "OBS-IDI09-09",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:15:35",
+  "text": "\"Three people own this brand in Pune\" would be identifying.",
+  "codes": [
+   "C-14",
+   "C-15"
+  ],
+  "emotion": "astute",
+  "implication": "Minimum group size and complementary suppression (BR-26).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI09-10",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:17:45",
+  "text": "Notes \"no AI training\" in the notice approvingly.",
+  "codes": [
+   "C-16"
+  ],
+  "emotion": "reassured",
+  "implication": "BR-28 wording (BR-21).",
+  "cluster": "AF-24"
+ },
+ {
+  "id": "OBS-IDI09-11",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:18:45",
+  "text": "Flagship Android; will use the laptop browser too.",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "neutral",
+  "implication": "PWA works on desktop (BR-13).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI09-12",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:20:20",
+  "text": "\"This is my spreadsheet without the typing.\"",
+  "codes": [
+   "C-01",
+   "C-06"
+  ],
+  "emotion": "delighted",
+  "implication": "Filters and attributes satisfy power users (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI09-13",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:21:50",
+  "text": "Likes the 0 to 100 condition number; soles at seventy mean replace.",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "pleased",
+  "implication": "Condition rating (BR-14).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-IDI09-14",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:23:20",
+  "text": "Photo for sneakers with a suggested category; receipt scan good for stores, not online.",
+  "codes": [
+   "C-08",
+   "C-09"
+  ],
+  "emotion": "positive",
+  "implication": "Photo and scan fit offline purchases (BR-05, BR-06).",
+  "cluster": "AF-11"
+ },
+ {
+  "id": "OBS-IDI09-15",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:24:55",
+  "text": "Wants when, where, how much, in currency; wishlist by month and budget.",
+  "codes": [
+   "C-29",
+   "C-11"
+  ],
+  "emotion": "clear",
+  "implication": "Purchases and multi-currency (BR-08, BR-12).",
+  "cluster": "AF-31"
+ },
+ {
+  "id": "OBS-IDI09-16",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:26:20",
+  "text": "Wants outfit suggestions to understand sneaker colours.",
+  "codes": [
+   "C-23",
+   "C-18"
+  ],
+  "emotion": "specific",
+  "implication": "Footwear colour scoring (FDD 14.2).",
+  "cluster": "AF-06"
+ },
+ {
+  "id": "OBS-IDI09-17",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:27:40",
+  "text": "\"A cream chino unlocks nine outfits with your sneakers\", not sneaker number nineteen.",
+  "codes": [
+   "C-25",
+   "C-02"
+  ],
+  "emotion": "enthusiastic",
+  "implication": "Unlock suggests gaps, not duplicates (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI09-18",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:29:15",
+  "text": "Build outfits around a new pair.",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "keen",
+  "implication": "Complete the look (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI09-19",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:30:30",
+  "text": "Archive statuses match what he does; a resale link would be loved.",
+  "codes": [
+   "C-33"
+  ],
+  "emotion": "positive",
+  "implication": "Resale link is out of scope (BRD 4.2).",
+  "cluster": "AF-30"
+ },
+ {
+  "id": "OBS-IDI09-20",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:32:55",
+  "text": "Wants an example vendor screen in the notice.",
+  "codes": [
+   "C-14",
+   "C-15"
+  ],
+  "emotion": "constructive",
+  "implication": "Show what vendors see in the pilot notice (BR-21).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI09-21",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:34:15",
+  "text": "Not interested in inspiration; follows creators already.",
+  "codes": [
+   "C-37"
+  ],
+  "emotion": "indifferent",
+  "implication": "Inspiration is not universal (BRD 4.2).",
+  "cluster": "AF-30"
+ },
+ {
+  "id": "OBS-IDI09-22",
+  "source": "IDI-09",
+  "persona": "P-C37",
+  "time": "00:35:15",
+  "text": "Would stop if daily tasks make it his spreadsheet again.",
+  "codes": [
+   "C-07",
+   "C-13"
+  ],
+  "emotion": "firm",
+  "implication": "Effort is the exit trigger (RK-2).",
+  "cluster": "AF-10"
+ },
+ {
+  "id": "OBS-IDI10-01",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:03:40",
+  "text": "Opens the winter trunk once a year and finds a forgotten sweater.",
+  "codes": [
+   "C-01",
+   "C-22"
+  ],
+  "emotion": "amused",
+  "implication": "Seasonal storage hides inventory (BR-02).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-IDI10-02",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:05:10",
+  "text": "Principal \"has to look simple\"; government functions raise tie doubts.",
+  "codes": [
+   "C-04",
+   "C-23"
+  ],
+  "emotion": "cautious",
+  "implication": "Occasion rules help even confident users (BR-11).",
+  "cluster": "AF-07"
+ },
+ {
+  "id": "OBS-IDI10-03",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:06:55",
+  "text": "His wife is \"the stylist\".",
+  "codes": [
+   "C-23",
+   "C-32"
+  ],
+  "emotion": "warm",
+  "implication": "Household division of dressing knowledge (BR-16 limits sharing).",
+  "cluster": "AF-06"
+ },
+ {
+  "id": "OBS-IDI10-04",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:08:25",
+  "text": "Buys with the tailor from a cloth shop twice a year.",
+  "codes": [
+   "C-31",
+   "C-21"
+  ],
+  "emotion": "routine",
+  "implication": "Stitched clothes are the norm for this group (BR-04).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-IDI10-05",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:09:55",
+  "text": "Cloth bill in a file; tailor slip not kept; suit warranty in the locker.",
+  "codes": [
+   "C-10",
+   "C-09"
+  ],
+  "emotion": "orderly",
+  "implication": "Receipts are partial (BR-08).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-IDI10-06",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:12:45",
+  "text": "Tells children never to share personal information; \"who checks?\"",
+  "codes": [
+   "C-14"
+  ],
+  "emotion": "cautious",
+  "implication": "Verifiable privacy claims (BR-25, BR-35).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI10-07",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:14:35",
+  "text": "Wants a simple Marathi page on what is shared and a way to remove everything.",
+  "codes": [
+   "C-26",
+   "C-30"
+  ],
+  "emotion": "firm",
+  "implication": "Plain notice and Leave the pilot (BR-21, BR-22).",
+  "cluster": "AF-25"
+ },
+ {
+  "id": "OBS-IDI10-08",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:15:55",
+  "text": "Do not collect age, school or anything extra.",
+  "codes": [
+   "C-27"
+  ],
+  "emotion": "protective",
+  "implication": "Data minimisation (BR-27).",
+  "cluster": "AF-25"
+ },
+ {
+  "id": "OBS-IDI10-09",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:17:15",
+  "text": "Android 64 GB; slow net at home; installs very few apps.",
+  "codes": [
+   "C-19",
+   "C-28"
+  ],
+  "emotion": "conservative",
+  "implication": "PWA and light pages (BR-13, NFR-2).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI10-10",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:18:35",
+  "text": "Expects a store app; would not know where to find a website again; daughter adds it to the home screen.",
+  "codes": [
+   "C-36"
+  ],
+  "emotion": "uncertain",
+  "implication": "Native app expectation; install guidance needed (AD-1).",
+  "cluster": "AF-29"
+ },
+ {
+  "id": "OBS-IDI10-11",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:20:20",
+  "text": "English labels; Marathi would be better.",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "hesitant",
+  "implication": "English-only (DL-01).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI10-12",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:21:50",
+  "text": "Photos with his daughter; manual for tailor-made; no receipt scan.",
+  "codes": [
+   "C-08",
+   "C-31"
+  ],
+  "emotion": "pragmatic",
+  "implication": "Assisted entry works (BR-05, BR-04).",
+  "cluster": "AF-11"
+ },
+ {
+  "id": "OBS-IDI10-13",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:25:15",
+  "text": "Suggestions would confirm his choices; \"that is also a use\".",
+  "codes": [
+   "C-18",
+   "C-04"
+  ],
+  "emotion": "reflective",
+  "implication": "Reasons add confidence, not only discovery (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI10-14",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:26:30",
+  "text": "Complete the look is for his wife, not him.",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "indifferent",
+  "implication": "Feature value differs by segment (BR-57).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI10-15",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:27:40",
+  "text": "Does not need to buy many things; unlock is fine.",
+  "codes": [
+   "C-25"
+  ],
+  "emotion": "neutral",
+  "implication": "Unlock is optional (BR-58).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-IDI10-16",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:28:45",
+  "text": "Collars go; would rate honestly.",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "agreeable",
+  "implication": "Condition rating (BR-14).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-IDI10-17",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:30:10",
+  "text": "Accepts if the leave button is clear and everything is deleted; \"no AI training is good\".",
+  "codes": [
+   "C-14",
+   "C-16"
+  ],
+  "emotion": "conditional",
+  "implication": "Leave the pilot, BR-28 (BR-22).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-IDI10-18",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:32:20",
+  "text": "Many teachers would not use it without Marathi or Hindi.",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "realistic",
+  "implication": "Language is the adoption gate in T2 (DL-01).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-IDI10-19",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:33:45",
+  "text": "\"Keep it simple, one screen, big letters.\"",
+  "codes": [
+   "C-19",
+   "C-07"
+  ],
+  "emotion": "plain",
+  "implication": "Simplicity and legibility (NFR-4).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-IDI10-20",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:34:50",
+  "text": "Would quit if asked for contacts or photos of everything; only the camera for clothes.",
+  "codes": [
+   "C-27",
+   "C-14"
+  ],
+  "emotion": "firm",
+  "implication": "Minimal permissions (BR-27).",
+  "cluster": "AF-25"
+ },
+ {
+  "id": "OBS-IDI10-21",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:11:15",
+  "text": "Spends four to six thousand a month, mostly stitching.",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "neutral",
+  "implication": "Spend includes labour, not only garments (BR-08).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-IDI10-22",
+  "source": "IDI-10",
+  "persona": "P-C46",
+  "time": "00:24:00",
+  "text": "Government function, winter: suit, tie, shoes reasoned as \"navy suit with light shirt and dark tie\".",
+  "codes": [
+   "C-18"
+  ],
+  "emotion": "familiar",
+  "implication": "Reasons match local expectations (BR-50).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-IDI11-01",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:03:40",
+  "text": "\"It is a rear-view mirror. It tells me what sold, not what people already have.\"",
+  "codes": [
+   "C-V1"
+  ],
+  "emotion": "frustrated",
+  "implication": "Ownership data is the missing signal (BO-2, BR-30).",
+  "cluster": "AFV-01"
+ },
+ {
+  "id": "OBS-IDI11-02",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:05:20",
+  "text": "A fourth navy shirt sells less; she sees the sale, not the saturation.",
+  "codes": [
+   "C-V1",
+   "C-V4"
+  ],
+  "emotion": "analytical",
+  "implication": "Gap report relies on ownership (BR-31).",
+  "cluster": "AFV-01"
+ },
+ {
+  "id": "OBS-IDI11-03",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:07:00",
+  "text": "Bought deep into olive overshirts; marked down forty percent in two months.",
+  "codes": [
+   "C-V2"
+  ],
+  "emotion": "rueful",
+  "implication": "Markdown cost is real and recent (BO-3).",
+  "cluster": "AFV-02"
+ },
+ {
+  "id": "OBS-IDI11-04",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:09:30",
+  "text": "Marketplaces give sales and returns; the customer is theirs; no cohorts or wishlists.",
+  "codes": [
+   "C-V3"
+  ],
+  "emotion": "constrained",
+  "implication": "Wishlist demand is unavailable elsewhere (BR-30, BR-31).",
+  "cluster": "AFV-03"
+ },
+ {
+  "id": "OBS-IDI11-05",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:11:30",
+  "text": "\"Colour family by fit is gold.\"",
+  "codes": [
+   "C-V4",
+   "C-V5"
+  ],
+  "emotion": "excited",
+  "implication": "Colour family and fit dimensions are valued (BR-30).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI11-06",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:12:40",
+  "text": "One filter at a time is a limitation, but she understands the privacy logic.",
+  "codes": [
+   "C-V5",
+   "C-V6"
+  ],
+  "emotion": "accepting",
+  "implication": "One-filter rule (BR-34).",
+  "cluster": "AFV-06"
+ },
+ {
+  "id": "OBS-IDI11-07",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:14:00",
+  "text": "\"Wishlist is what I never get. Demand signals before sale.\"",
+  "codes": [
+   "C-V4"
+  ],
+  "emotion": "eager",
+  "implication": "Wishlist trends (BR-30, BR-31).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI11-08",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:16:30",
+  "text": "A hundred users is thin; she would look at direction in a pilot and wants coverage per segment.",
+  "codes": [
+   "C-V6",
+   "C-V4"
+  ],
+  "emotion": "measured",
+  "implication": "Coverage reporting (BR-26, SC-01).",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI11-09",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:18:40",
+  "text": "\"Show me coverage and confidence, not just the number.\"",
+  "codes": [
+   "C-V6"
+  ],
+  "emotion": "firm",
+  "implication": "Add coverage indicators to vendor views (BR-33, FDD 11).",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI11-10",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:20:00",
+  "text": "If thirty percent of white sneakers are in worn bands she knows when replacement hits.",
+  "codes": [
+   "C-V8"
+  ],
+  "emotion": "excited",
+  "implication": "Condition spectrum as replacement signal (BR-14, BR-30).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI11-11",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:21:50",
+  "text": "Size curve \"is my life\"; season and price band also wanted.",
+  "codes": [
+   "C-V5"
+  ],
+  "emotion": "specific",
+  "implication": "Size, season and price filters (BR-34).",
+  "cluster": "AFV-06"
+ },
+ {
+  "id": "OBS-IDI11-12",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:23:30",
+  "text": "Her legal team would insist on aggregates, rounding and suppression.",
+  "codes": [
+   "C-V6"
+  ],
+  "emotion": "relieved",
+  "implication": "BR-25, BR-26 and suppression rules are selling points.",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI11-13",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:24:40",
+  "text": "Fine for a pilot; a paid product needs the legal review and a data processing agreement.",
+  "codes": [
+   "C-V6"
+  ],
+  "emotion": "candid",
+  "implication": "OI-3 matters before any commercial use.",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI11-14",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:26:20",
+  "text": "Would sign the pilot agreement; wants clarity on sharing reports with the founder and agency.",
+  "codes": [
+   "C-V6"
+  ],
+  "emotion": "cooperative",
+  "implication": "Clarify permitted uses in the agreement (BR-36).",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI11-15",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:28:35",
+  "text": "Would upload a feed to test whether people add the items; wants add counts.",
+  "codes": [
+   "C-V7"
+  ],
+  "emotion": "testing",
+  "implication": "Feed upload plus an add-count report (BR-32).",
+  "cluster": "AFV-07"
+ },
+ {
+  "id": "OBS-IDI11-16",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:30:20",
+  "text": "A high-wishlist, low-ownership colour would lift her buy by ten to fifteen percent.",
+  "codes": [
+   "C-V4",
+   "C-V1"
+  ],
+  "emotion": "decisive",
+  "implication": "The proof criterion is concrete (SC-06).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI11-17",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:32:15",
+  "text": "Would not pay now; would pay per brand per year after six months of reliable signal.",
+  "codes": [
+   "C-V4"
+  ],
+  "emotion": "pragmatic",
+  "implication": "Monetisation is a later question (BRD 4.2).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI11-18",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:33:45",
+  "text": "Users are early adopters in a few cities; \"if you do not say that, I will over-read.\"",
+  "codes": [
+   "C-V6"
+  ],
+  "emotion": "cautious",
+  "implication": "Publish sample limits with every report (RK-6, FDD 11).",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI11-19",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:35:05",
+  "text": "Wants a coverage page: cities, age bands, user count, what it is not.",
+  "codes": [
+   "C-V6",
+   "C-V5"
+  ],
+  "emotion": "specific",
+  "implication": "Coverage note in the report (BR-31).",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI11-20",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:36:40",
+  "text": "A monthly report is fine; real time is not needed.",
+  "codes": [
+   "C-V4"
+  ],
+  "emotion": "relaxed",
+  "implication": "Monthly report for the pilot (BR-31).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI11-21",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:09:10",
+  "text": "Marketplace seller dashboards, Google Trends and social listening are her sources.",
+  "codes": [
+   "C-V3",
+   "C-V1"
+  ],
+  "emotion": "dismissive",
+  "implication": "Existing sources lack ownership (BO-2).",
+  "cluster": "AFV-03"
+ },
+ {
+  "id": "OBS-IDI11-22",
+  "source": "IDI-11",
+  "persona": "P-V01",
+  "time": "00:21:30",
+  "text": "Size curve decisions drive buy depth.",
+  "codes": [
+   "C-V5",
+   "C-V1"
+  ],
+  "emotion": "focused",
+  "implication": "Size dimension is a priority (BR-34).",
+  "cluster": "AFV-06"
+ },
+ {
+  "id": "OBS-IDI12-01",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:03:50",
+  "text": "Decides by walking the floor and listening to the wholesaler, who \"pushes what he has\".",
+  "codes": [
+   "C-V1"
+  ],
+  "emotion": "candid",
+  "implication": "Independent demand evidence is missing (BO-2).",
+  "cluster": "AFV-01"
+ },
+ {
+  "id": "OBS-IDI12-02",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:05:40",
+  "text": "Billing software shows what sold, not what customers wanted and did not find.",
+  "codes": [
+   "C-V1",
+   "C-V4"
+  ],
+  "emotion": "wistful",
+  "implication": "Wishlist demand fills a blind spot (BR-31).",
+  "cluster": "AFV-01"
+ },
+ {
+  "id": "OBS-IDI12-03",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:07:20",
+  "text": "Pastel slim-fit shirts followed Delhi; Lucknow wanted regular fit and darker colours; stock stuck for a year on credit.",
+  "codes": [
+   "C-V2",
+   "C-V5"
+  ],
+  "emotion": "pained",
+  "implication": "Regional and fit cuts matter (BR-34, BO-3).",
+  "cluster": "AFV-02"
+ },
+ {
+  "id": "OBS-IDI12-04",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:09:45",
+  "text": "On marketplaces \"I do not even know his name\".",
+  "codes": [
+   "C-V3"
+  ],
+  "emotion": "resigned",
+  "implication": "Marketplace data gap (BR-30).",
+  "cluster": "AFV-03"
+ },
+ {
+  "id": "OBS-IDI12-05",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:11:30",
+  "text": "Colour chart is good; asks if it is for Lucknow.",
+  "codes": [
+   "C-V5",
+   "C-V4"
+  ],
+  "emotion": "interested",
+  "implication": "Region filter is key for small towns (BR-34).",
+  "cluster": "AFV-06"
+ },
+ {
+  "id": "OBS-IDI12-06",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:12:30",
+  "text": "National data does not tell him about Lucknow; \"North India, Tier 2\" would help.",
+  "codes": [
+   "C-V5"
+  ],
+  "emotion": "pragmatic",
+  "implication": "Offer coarser region groups where cities are thin (BR-26, BR-34).",
+  "cluster": "AFV-06"
+ },
+ {
+  "id": "OBS-IDI12-07",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:14:20",
+  "text": "Would stock a maroon bandhgala if wishlists show demand.",
+  "codes": [
+   "C-V4"
+  ],
+  "emotion": "convinced",
+  "implication": "Gap report for ethnic wear (BR-31).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI12-08",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:16:00",
+  "text": "Worn items mean customers return to buy in two months; useful before wedding season.",
+  "codes": [
+   "C-V8"
+  ],
+  "emotion": "interested",
+  "implication": "Condition bands as timing (BR-14).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI12-09",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:17:50",
+  "text": "Wholesale gives size sets; he needs more L and XL in some months; calendar is wedding and Diwali.",
+  "codes": [
+   "C-V5",
+   "C-V1"
+  ],
+  "emotion": "specific",
+  "implication": "Size and season filters (BR-34).",
+  "cluster": "AFV-06"
+ },
+ {
+  "id": "OBS-IDI12-10",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:19:40",
+  "text": "Does not want individuals; would start calling, which is bad.",
+  "codes": [
+   "C-V6"
+  ],
+  "emotion": "firm",
+  "implication": "Aggregates only (BR-25).",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI12-11",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:21:10",
+  "text": "Wants the agreement in Hindi or explained; will not share the report with his wholesaler once told it is limited.",
+  "codes": [
+   "C-V6"
+  ],
+  "emotion": "careful",
+  "implication": "Agreement clarity (BR-36).",
+  "cluster": "AFV-04"
+ },
+ {
+  "id": "OBS-IDI12-12",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:23:50",
+  "text": "No digital catalogue; a WhatsApp catalogue and billing software.",
+  "codes": [
+   "C-V7",
+   "C-V3"
+  ],
+  "emotion": "practical",
+  "implication": "Feed template must be simple (FDD 10.5, BR-32).",
+  "cluster": "AFV-07"
+ },
+ {
+  "id": "OBS-IDI12-13",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:25:55",
+  "text": "Seeing how many men added his items \"is marketing for me\".",
+  "codes": [
+   "C-V7"
+  ],
+  "emotion": "pleased",
+  "implication": "Add-count report (BR-32).",
+  "cluster": "AFV-07"
+ },
+ {
+  "id": "OBS-IDI12-14",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:27:20",
+  "text": "Dark straight-fit shirts on wishlists with low ownership would make him order a month early for a better wholesale price.",
+  "codes": [
+   "C-V4",
+   "C-V2"
+  ],
+  "emotion": "decisive",
+  "implication": "Concrete proof criterion (SC-06).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI12-15",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:29:15",
+  "text": "Trusts his eyes first; three months in the same direction as his shop would build trust.",
+  "codes": [
+   "C-V4",
+   "C-V6"
+  ],
+  "emotion": "measured",
+  "implication": "Pilot must run long enough (BRD 12).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI12-16",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:30:45",
+  "text": "Free for the pilot; later only if wholesalers discount it.",
+  "codes": [
+   "C-V4"
+  ],
+  "emotion": "cautious",
+  "implication": "Payment is not a pilot question (BRD 4.2).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI12-17",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:32:15",
+  "text": "\"If all are Bangalore, no use for me.\"",
+  "codes": [
+   "C-V5",
+   "C-V6"
+  ],
+  "emotion": "worried",
+  "implication": "Show user geography; recruit across tiers (RK-1, RK-6).",
+  "cluster": "AFV-06"
+ },
+ {
+  "id": "OBS-IDI12-18",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:33:25",
+  "text": "A monthly report on WhatsApp or PDF, in Hindi, short.",
+  "codes": [
+   "C-V4",
+   "C-V7"
+  ],
+  "emotion": "specific",
+  "implication": "Monthly report format; Hindi is a later need (BR-31, DL-01).",
+  "cluster": "AFV-05"
+ },
+ {
+  "id": "OBS-IDI12-19",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:09:00",
+  "text": "The wholesaler did not take stock back; credit was due.",
+  "codes": [
+   "C-V2"
+  ],
+  "emotion": "stressed",
+  "implication": "Dead stock has financial consequences (BO-3).",
+  "cluster": "AFV-02"
+ },
+ {
+  "id": "OBS-IDI12-20",
+  "source": "IDI-12",
+  "persona": "P-V02",
+  "time": "00:24:45",
+  "text": "His nephew can upload the feed; \"what do I get?\"",
+  "codes": [
+   "C-V7"
+  ],
+  "emotion": "transactional",
+  "implication": "Feed upload needs a clear return (BR-32).",
+  "cluster": "AFV-07"
+ },
+ {
+  "id": "OBS-PC03-01",
+  "source": "persona",
+  "persona": "P-C03",
+  "time": "",
+  "text": "Monsoon ruins what I planned to wear",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-PC03-02",
+  "source": "persona",
+  "persona": "P-C03",
+  "time": "",
+  "text": "I only decide the outfit while standing at the cupboard",
+  "codes": [
+   "C-03"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-04"
+ },
+ {
+  "id": "OBS-PC04-01",
+  "source": "persona",
+  "persona": "P-C04",
+  "time": "",
+  "text": "I bought two similar shirts in one sale and returned neither",
+  "codes": [
+   "C-02"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-PC04-02",
+  "source": "persona",
+  "persona": "P-C04",
+  "time": "",
+  "text": "Returns need the order screen, which I cannot find later",
+  "codes": [
+   "C-10"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-PC05-01",
+  "source": "persona",
+  "persona": "P-C05",
+  "time": "",
+  "text": "Free apps usually sell data and then call me",
+  "codes": [
+   "C-14"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-PC05-02",
+  "source": "persona",
+  "persona": "P-C05",
+  "time": "",
+  "text": "AI suggestions with no reason feel random",
+  "codes": [
+   "C-18"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-PC06-01",
+  "source": "persona",
+  "persona": "P-C06",
+  "time": "",
+  "text": "Hand-me-downs and market clothes have no brand or bill",
+  "codes": [
+   "C-31"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-PC06-02",
+  "source": "persona",
+  "persona": "P-C06",
+  "time": "",
+  "text": "My friends cannot join me because it is by invitation",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-PC07-01",
+  "source": "persona",
+  "persona": "P-C07",
+  "time": "",
+  "text": "Climate is humid, so choosing fabrics is guesswork",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-PC07-02",
+  "source": "persona",
+  "persona": "P-C07",
+  "time": "",
+  "text": "Festive clothes are used once or twice a year and forgotten",
+  "codes": [
+   "C-01"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-PC08-01",
+  "source": "persona",
+  "persona": "P-C08",
+  "time": "",
+  "text": "Entry takes too long, I give up after five items",
+  "codes": [
+   "C-07"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-10"
+ },
+ {
+  "id": "OBS-PC08-02",
+  "source": "persona",
+  "persona": "P-C08",
+  "time": "",
+  "text": "I only trust a suggestion if it explains itself",
+  "codes": [
+   "C-18"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-08"
+ },
+ {
+  "id": "OBS-PC09-01",
+  "source": "persona",
+  "persona": "P-C09",
+  "time": "",
+  "text": "Winter layering decisions are ad hoc",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-PC09-02",
+  "source": "persona",
+  "persona": "P-C09",
+  "time": "",
+  "text": "Wants to resell old shirts and has no place to list them",
+  "codes": [
+   "C-33"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-30"
+ },
+ {
+  "id": "OBS-PC12-01",
+  "source": "persona",
+  "persona": "P-C12",
+  "time": "",
+  "text": "No way to search or filter my wardrobe",
+  "codes": [
+   "C-01"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-PC12-02",
+  "source": "persona",
+  "persona": "P-C12",
+  "time": "",
+  "text": "Condition: shirts go from fine to shabby without warning",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-PC13-01",
+  "source": "persona",
+  "persona": "P-C13",
+  "time": "",
+  "text": "Bespoke items have no SKU or receipt in my systems",
+  "codes": [
+   "C-31"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-20"
+ },
+ {
+  "id": "OBS-PC13-02",
+  "source": "persona",
+  "persona": "P-C13",
+  "time": "",
+  "text": "I keep buying the same shirt cut in new colours",
+  "codes": [
+   "C-02"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-PC14-01",
+  "source": "persona",
+  "persona": "P-C14",
+  "time": "",
+  "text": "Hard to know which shirts are ironed and ready",
+  "codes": [
+   "C-34"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-21"
+ },
+ {
+  "id": "OBS-PC14-02",
+  "source": "persona",
+  "persona": "P-C14",
+  "time": "",
+  "text": "No time to plan beyond today",
+  "codes": [
+   "C-05"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-05"
+ },
+ {
+  "id": "OBS-PC15-01",
+  "source": "persona",
+  "persona": "P-C15",
+  "time": "",
+  "text": "Eid shopping done in a rush; I buy similar items again",
+  "codes": [
+   "C-02"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-PC15-02",
+  "source": "persona",
+  "persona": "P-C15",
+  "time": "",
+  "text": "Shoe warranties need a bill and I lose it",
+  "codes": [
+   "C-10"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-PC16-01",
+  "source": "persona",
+  "persona": "P-C16",
+  "time": "",
+  "text": "Winter layering is a puzzle",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-PC16-02",
+  "source": "persona",
+  "persona": "P-C16",
+  "time": "",
+  "text": "Last year's jacket is lost somewhere",
+  "codes": [
+   "C-01"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-PC17-01",
+  "source": "persona",
+  "persona": "P-C17",
+  "time": "",
+  "text": "Collars wear out and I notice late",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-PC17-02",
+  "source": "persona",
+  "persona": "P-C17",
+  "time": "",
+  "text": "Not sure I trust who sees data, even grouped",
+  "codes": [
+   "C-14"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-PC18-01",
+  "source": "persona",
+  "persona": "P-C18",
+  "time": "",
+  "text": "Receipts for expense claims live in WhatsApp",
+  "codes": [
+   "C-35"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-31"
+ },
+ {
+  "id": "OBS-PC18-02",
+  "source": "persona",
+  "persona": "P-C18",
+  "time": "",
+  "text": "Pongal and Diwali sales: I buy without checking",
+  "codes": [
+   "C-11"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-PC21-01",
+  "source": "persona",
+  "persona": "P-C21",
+  "time": "",
+  "text": "Dates and weddings need a different look and I improvise",
+  "codes": [
+   "C-04"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-07"
+ },
+ {
+  "id": "OBS-PC21-02",
+  "source": "persona",
+  "persona": "P-C21",
+  "time": "",
+  "text": "Impulse buys: I forget what I already have",
+  "codes": [
+   "C-02"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-PC22-01",
+  "source": "persona",
+  "persona": "P-C22",
+  "time": "",
+  "text": "Spouse chooses my clothes; without her I am lost",
+  "codes": [
+   "C-03"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-04"
+ },
+ {
+  "id": "OBS-PC22-02",
+  "source": "persona",
+  "persona": "P-C22",
+  "time": "",
+  "text": "Clothes wear out and I notice late",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-PC23-01",
+  "source": "persona",
+  "persona": "P-C23",
+  "time": "",
+  "text": "Monsoon wear is a separate wardrobe I forget to rotate",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-PC23-02",
+  "source": "persona",
+  "persona": "P-C23",
+  "time": "",
+  "text": "Onam outfits are bought late",
+  "codes": [
+   "C-21"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-PC24-01",
+  "source": "persona",
+  "persona": "P-C24",
+  "time": "",
+  "text": "Packing for trips: I overpack or forget",
+  "codes": [
+   "C-03"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-04"
+ },
+ {
+  "id": "OBS-PC24-02",
+  "source": "persona",
+  "persona": "P-C24",
+  "time": "",
+  "text": "Cannot tell which items to combine",
+  "codes": [
+   "C-23"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-06"
+ },
+ {
+  "id": "OBS-PC25-01",
+  "source": "persona",
+  "persona": "P-C25",
+  "time": "",
+  "text": "Not confident on colour combinations for formals",
+  "codes": [
+   "C-23"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-06"
+ },
+ {
+  "id": "OBS-PC25-02",
+  "source": "persona",
+  "persona": "P-C25",
+  "time": "",
+  "text": "Tamil would make it easy",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-PC26-01",
+  "source": "persona",
+  "persona": "P-C26",
+  "time": "",
+  "text": "Cupboard overflows; I buy again",
+  "codes": [
+   "C-01"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-PC26-02",
+  "source": "persona",
+  "persona": "P-C26",
+  "time": "",
+  "text": "Navratri: kediya and chaniya choli decisions for family",
+  "codes": [
+   "C-21"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-PC27-01",
+  "source": "persona",
+  "persona": "P-C27",
+  "time": "",
+  "text": "Borrowed clothes are not in my wardrobe and I forget returns",
+  "codes": [
+   "C-34"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-21"
+ },
+ {
+  "id": "OBS-PC27-02",
+  "source": "persona",
+  "persona": "P-C27",
+  "time": "",
+  "text": "Low storage means I skip apps",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-PC30-01",
+  "source": "persona",
+  "persona": "P-C30",
+  "time": "",
+  "text": "Tamil weddings: I repeat my shirt in photos",
+  "codes": [
+   "C-04"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-07"
+ },
+ {
+  "id": "OBS-PC30-02",
+  "source": "persona",
+  "persona": "P-C30",
+  "time": "",
+  "text": "Silk needs care and I forget what is clean",
+  "codes": [
+   "C-34"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-21"
+ },
+ {
+  "id": "OBS-PC31-01",
+  "source": "persona",
+  "persona": "P-C31",
+  "time": "",
+  "text": "Monsoon weddings: fabric clings and fades",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-PC31-02",
+  "source": "persona",
+  "persona": "P-C31",
+  "time": "",
+  "text": "Tailor bills are paper slips that I lose",
+  "codes": [
+   "C-10"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-PC32-01",
+  "source": "persona",
+  "persona": "P-C32",
+  "time": "",
+  "text": "Chikankari needs care and I forget what is clean",
+  "codes": [
+   "C-34"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-21"
+ },
+ {
+  "id": "OBS-PC32-02",
+  "source": "persona",
+  "persona": "P-C32",
+  "time": "",
+  "text": "Friends want to join; invitation blocks them",
+  "codes": [
+   "C-32"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-28"
+ },
+ {
+  "id": "OBS-PC33-01",
+  "source": "persona",
+  "persona": "P-C33",
+  "time": "",
+  "text": "Silk and cotton need different care and I mix them up",
+  "codes": [
+   "C-34"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-21"
+ },
+ {
+  "id": "OBS-PC33-02",
+  "source": "persona",
+  "persona": "P-C33",
+  "time": "",
+  "text": "Matching dhoti, angavastram and shirt",
+  "codes": [
+   "C-23"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-06"
+ },
+ {
+  "id": "OBS-PC34-01",
+  "source": "persona",
+  "persona": "P-C34",
+  "time": "",
+  "text": "Bihu and weddings: I do not repeat but I forget",
+  "codes": [
+   "C-01"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-PC34-02",
+  "source": "persona",
+  "persona": "P-C34",
+  "time": "",
+  "text": "Climate swings from rain to cold",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-PC35-01",
+  "source": "persona",
+  "persona": "P-C35",
+  "time": "",
+  "text": "Storage: the app must be light",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-PC35-02",
+  "source": "persona",
+  "persona": "P-C35",
+  "time": "",
+  "text": "Hindi would be ideal",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-PC36-01",
+  "source": "persona",
+  "persona": "P-C36",
+  "time": "",
+  "text": "Fabindia kurtas are many, I forget which colours I own",
+  "codes": [
+   "C-01"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-PC36-02",
+  "source": "persona",
+  "persona": "P-C36",
+  "time": "",
+  "text": "No view of how often I wear things",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-PC38-01",
+  "source": "persona",
+  "persona": "P-C38",
+  "time": "",
+  "text": "Cost per wear is invisible without data",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-PC38-02",
+  "source": "persona",
+  "persona": "P-C38",
+  "time": "",
+  "text": "Can I trust the pilot notice?",
+  "codes": [
+   "C-14"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-PC39-01",
+  "source": "persona",
+  "persona": "P-C39",
+  "time": "",
+  "text": "Outfit inspiration: I want to see creator looks",
+  "codes": [
+   "C-37"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-30"
+ },
+ {
+  "id": "OBS-PC39-02",
+  "source": "persona",
+  "persona": "P-C39",
+  "time": "",
+  "text": "Return windows lapse without alert",
+  "codes": [
+   "C-10"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-PC40-01",
+  "source": "persona",
+  "persona": "P-C40",
+  "time": "",
+  "text": "Duplicate sneakers in similar colours",
+  "codes": [
+   "C-02"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-02"
+ },
+ {
+  "id": "OBS-PC40-02",
+  "source": "persona",
+  "persona": "P-C40",
+  "time": "",
+  "text": "Condition guessing: replace when it is too late",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-PC41-01",
+  "source": "persona",
+  "persona": "P-C41",
+  "time": "",
+  "text": "Locked sharing violates my comfort",
+  "codes": [
+   "C-14"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-PC41-02",
+  "source": "persona",
+  "persona": "P-C41",
+  "time": "",
+  "text": "AI training worries me",
+  "codes": [
+   "C-16"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-24"
+ },
+ {
+  "id": "OBS-PC42-01",
+  "source": "persona",
+  "persona": "P-C42",
+  "time": "",
+  "text": "Condition: shirts fade and I notice late",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-PC42-02",
+  "source": "persona",
+  "persona": "P-C42",
+  "time": "",
+  "text": "Wishlist lives in screenshots",
+  "codes": [
+   "C-11"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-15"
+ },
+ {
+  "id": "OBS-PC43-01",
+  "source": "persona",
+  "persona": "P-C43",
+  "time": "",
+  "text": "Condition and paid price are lost when I resell",
+  "codes": [
+   "C-33"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-30"
+ },
+ {
+  "id": "OBS-PC43-02",
+  "source": "persona",
+  "persona": "P-C43",
+  "time": "",
+  "text": "I want to send outfits to my audience",
+  "codes": [
+   "C-37"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-30"
+ },
+ {
+  "id": "OBS-PC44-01",
+  "source": "persona",
+  "persona": "P-C44",
+  "time": "",
+  "text": "Foreign trips: prices in dollars and dirhams",
+  "codes": [
+   "C-29"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-31"
+ },
+ {
+  "id": "OBS-PC44-02",
+  "source": "persona",
+  "persona": "P-C44",
+  "time": "",
+  "text": "Gifts: I want to see what goes with the new shirt",
+  "codes": [
+   "C-24"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-16"
+ },
+ {
+  "id": "OBS-PC45-01",
+  "source": "persona",
+  "persona": "P-C45",
+  "time": "",
+  "text": "Gig outfits: I forget what I wore at which venue",
+  "codes": [
+   "C-13"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-26"
+ },
+ {
+  "id": "OBS-PC45-02",
+  "source": "persona",
+  "persona": "P-C45",
+  "time": "",
+  "text": "Condition of stage pieces",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-PC47-01",
+  "source": "persona",
+  "persona": "P-C47",
+  "time": "",
+  "text": "I do not trust apps with my data; it is part of my job",
+  "codes": [
+   "C-14"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-22"
+ },
+ {
+  "id": "OBS-PC47-02",
+  "source": "persona",
+  "persona": "P-C47",
+  "time": "",
+  "text": "No way to see worn-out items",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-PC48-01",
+  "source": "persona",
+  "persona": "P-C48",
+  "time": "",
+  "text": "Phone storage is full; I delete apps often",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-PC48-02",
+  "source": "persona",
+  "persona": "P-C48",
+  "time": "",
+  "text": "Monsoon wetness spoils clothes",
+  "codes": [
+   "C-22"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-19"
+ },
+ {
+  "id": "OBS-PC49-01",
+  "source": "persona",
+  "persona": "P-C49",
+  "time": "",
+  "text": "Gifts from my son come in other sizes and currencies",
+  "codes": [
+   "C-29"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-31"
+ },
+ {
+  "id": "OBS-PC49-02",
+  "source": "persona",
+  "persona": "P-C49",
+  "time": "",
+  "text": "Receipts for gifts are with the courier",
+  "codes": [
+   "C-09"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-PC50-01",
+  "source": "persona",
+  "persona": "P-C50",
+  "time": "",
+  "text": "Phone is old; apps run slow",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-PC50-02",
+  "source": "persona",
+  "persona": "P-C50",
+  "time": "",
+  "text": "Tamil would let me try it without my son",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-PC51-01",
+  "source": "persona",
+  "persona": "P-C51",
+  "time": "",
+  "text": "Clothes are scattered across rooms",
+  "codes": [
+   "C-01"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-01"
+ },
+ {
+  "id": "OBS-PC51-02",
+  "source": "persona",
+  "persona": "P-C51",
+  "time": "",
+  "text": "Marathi and Hindi",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-PC52-01",
+  "source": "persona",
+  "persona": "P-C52",
+  "time": "",
+  "text": "English is a barrier",
+  "codes": [
+   "C-30"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-27"
+ },
+ {
+  "id": "OBS-PC52-02",
+  "source": "persona",
+  "persona": "P-C52",
+  "time": "",
+  "text": "Low storage",
+  "codes": [
+   "C-19"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-12"
+ },
+ {
+  "id": "OBS-PC53-01",
+  "source": "persona",
+  "persona": "P-C53",
+  "time": "",
+  "text": "Kediya and chaniya choli sets for family confuse the cupboard",
+  "codes": [
+   "C-21"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-18"
+ },
+ {
+  "id": "OBS-PC53-02",
+  "source": "persona",
+  "persona": "P-C53",
+  "time": "",
+  "text": "Warranty slips lost",
+  "codes": [
+   "C-10"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-17"
+ },
+ {
+  "id": "OBS-PC54-01",
+  "source": "persona",
+  "persona": "P-C54",
+  "time": "",
+  "text": "Condition: worn-out shirts",
+  "codes": [
+   "C-12"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-03"
+ },
+ {
+  "id": "OBS-PC54-02",
+  "source": "persona",
+  "persona": "P-C54",
+  "time": "",
+  "text": "No clear view of purchases",
+  "codes": [
+   "C-06"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AF-14"
+ },
+ {
+  "id": "OBS-PV03-01",
+  "source": "persona",
+  "persona": "P-V03",
+  "time": "",
+  "text": "Retailers ask for colours late; lead times are long",
+  "codes": [
+   "C-V1"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AFV-01"
+ },
+ {
+  "id": "OBS-PV03-02",
+  "source": "persona",
+  "persona": "P-V03",
+  "time": "",
+  "text": "Unsold fabric stuck for seasons",
+  "codes": [
+   "C-V2"
+  ],
+  "emotion": "",
+  "implication": "From the persona profile (frustration).",
+  "cluster": "AFV-02"
+ }
+]

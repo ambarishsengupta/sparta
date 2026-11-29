@@ -15,6 +15,7 @@ The pack tests the Sparta pilot decisions (BRD v1.4, FDD, HLD architecture decis
 | [`deliverables/04-Affinity-Maps.pptx`](deliverables/04-Affinity-Maps.pptx) | The problem broken down (notes, clusters, themes, problem tree) and synthesised (23 insights, matrix, tensions) |
 | [`deliverables/05-Value-Proposition-Canvas.pptx`](deliverables/05-Value-Proposition-Canvas.pptx) | Consumer and vendor canvases, fit tables, fit gaps, value statements |
 | [`deliverables/06-Value-Chain.pptx`](deliverables/06-Value-Chain.pptx) | Indian apparel chain with information losses, Sparta's Porter value chain, leaks, conclusion |
+| [`deliverables/08-Six-Thinking-Hats.pptx`](deliverables/08-Six-Thinking-Hats.pptx) | Six Thinking Hats analysis of the pilot, with the Red, Yellow and Black table by topic (8 topics), each point citing interviews or personas; White facts, Green ideas, Blue verdict |
 | [`deliverables/07-RTM.md`](deliverables/07-RTM.md) | Requirement traceability matrix: 118 decisions, driver, fit, insights, personas, interviews, FRs, tensions, gaps |
 
 ## The trace spine

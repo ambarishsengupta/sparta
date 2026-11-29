@@ -1,0 +1,58 @@
+{
+ "question": "Should the Sparta pilot go ahead as specified in BRD v1.4 (consumer wardrobe app plus vendor insights, 3 months, India, English, invitation-only)?",
+ "rows": [
+  {"topic": "Wardrobe grid and adding items", "decisions": "BR-02 BR-03 BR-04 BR-05 BR-06 BR-07",
+   "red": [["Delight at seeing everything in a grid: \"like a gallery\"", "IDI-01 IDI-09"], ["Shame about duplicates (eleven blue shirts)", "IDI-03 IDI-01"], ["Typing a wardrobe feels like homework", "IDI-02 P-C08"]],
+   "yellow": [["Ends accidental duplicates; one view of what is owned", "IDI-01 IDI-05"], ["Seed catalogue and photo suggestion cut typing", "IDI-01 IDI-05"], ["Brand is optional, so stitched pieces fit", "IDI-02 IDI-07"]],
+   "black": [["Setup beyond about ten minutes ends the session (RK-2)", "IDI-05 IDI-09"], ["Photo upload is costly on weak phones and data", "IDI-02 IDI-10"], ["Barcode lookup is rarely useful: most pieces have none", "IDI-02 IDI-07"]]},
+  {"topic": "Outfit suggestions", "decisions": "BR-10 BR-11 BR-50 BR-53 BR-56",
+   "red": [["Relief when a reason explains the pairing", "IDI-05 IDI-06"], ["Fear of colour mistakes and being laughed at", "IDI-06 P-C25"], ["Irritation at being told rather than shown", "IDI-05 IDI-01"]],
+   "yellow": [["Reason lines teach the rules (\"neutral\")", "IDI-06 IDI-01"], ["Three answers in seconds beats a mood board", "IDI-03 IDI-05"], ["Swap and reject keep the user in charge", "IDI-01 IDI-05"]],
+   "black": [["Without festive and wedding rules, users uninstall", "IDI-04 IDI-07 IDI-08"], ["Rules are DRAFT until the style specialist signs them", "IDI-08 P-C29"], ["Experienced dressers (S6) only get confirmation", "IDI-10"]]},
+  {"topic": "Complete the look and Wardrobe unlock", "decisions": "BR-57 BR-58",
+   "red": [["Excitement at \"one piece unlocks six outfits\"", "IDI-01 IDI-08 IDI-09"], ["Suspicion if it pushes brands or more of the same", "IDI-03 IDI-04"]],
+   "yellow": [["Points to gaps, not duplicates; one-tap wishlist", "IDI-09 IDI-02"], ["Works for stitched buyers: attribute only", "IDI-07 IDI-06"]],
+   "black": [["Must not suggest another navy shirt", "IDI-03 IDI-09"], ["Little value for some mature users", "IDI-10 P-C47"], ["Unlock lists rest on H&M data that may not fit Indian men (RK-11)", "IDI-08 P-C36"]]},
+  {"topic": "Purchases, receipts and wishlist", "decisions": "BR-06 BR-08 BR-09 BR-12",
+   "red": [["Frustration at lost receipts and missed return windows", "IDI-03 IDI-02"], ["Calm from one list of plans and spend", "IDI-01 IDI-09"]],
+   "yellow": [["Dates and receipts support returns and warranty", "IDI-03 IDI-04"], ["Wishlist by month and budget; original currency", "IDI-09 IDI-03"]],
+   "black": [["Most receipts arrive by SMS, WhatsApp or email: import is out of scope", "IDI-01 IDI-03 IDI-02"], ["Paper scan has little reach in Tier 2", "IDI-02 IDI-04"], ["Tailor and market pieces have no bill", "IDI-06 IDI-07"]]},
+  {"topic": "Privacy, consent and sharing", "decisions": "BR-20 BR-21 BR-22 BR-25 BR-26 BR-28 DL-04",
+   "red": [["Wariness after loan-app and coupon spam calls", "IDI-04 IDI-01"], ["Relief at \"no AI training\" and a visible leave button", "IDI-03 IDI-05 IDI-10"], ["Unease that sharing is locked on", "IDI-04 P-C38 P-C41"]],
+   "yellow": [["Plain notice, group of 10 and no individual data build trust", "IDI-09 IDI-11"], ["Study framing makes locked sharing tolerable", "IDI-03 IDI-04 IDI-07"], ["Export and delete meet a near-universal wish", "IDI-03 IDI-10"]],
+   "black": [["\"Who verifies anonymous?\" claims must be provable", "IDI-04 IDI-10"], ["Mandatory sharing may deter privacy-first users (S5, S6)", "P-C41 P-C47 P-C50"], ["Shipped product needs an off switch (BR-23, OI-1)", "IDI-08 IDI-03"], ["No professional legal review in the pilot (RK-7)", "IDI-11"]]},
+  {"topic": "Language, access and reach", "decisions": "DL-01 BR-16 BR-13 AD-1",
+   "red": [["Feeling shut out by English-only text", "IDI-06 IDI-10 IDI-04"], ["Disappointment that friends and family cannot be invited", "IDI-02 IDI-07 IDI-08"]],
+   "yellow": [["A light web app fits full phones and slow data", "IDI-01 IDI-02 IDI-10"], ["Google sign-in removes password friction", "IDI-01 IDI-02 IDI-05"]],
+   "black": [["English-only excludes Tier 2 users and parents (DL-01)", "IDI-06 IDI-10 IDI-04"], ["Invitation-only slows peer spread and household use (BR-16)", "IDI-02 IDI-04 IDI-07"], ["Some expect a store app and cannot find a website again", "IDI-10 P-C46"]]},
+  {"topic": "Vendor dashboard, gap report and feed", "decisions": "BR-30 BR-31 BR-32 BR-34 BR-36 BO-2 BO-3",
+   "red": [["Frustration at planning from a rear-view mirror", "IDI-11 IDI-12"], ["Excitement at wishlist-against-ownership gaps", "IDI-11 IDI-12"], ["Worry about over-reading a thin sample", "IDI-11"]],
+   "yellow": [["Fills the blind spot marketplaces leave", "IDI-11 P-V03"], ["A better-timed buy could cut markdowns (10 to 15 percent buy change)", "IDI-11 IDI-12"], ["Condition bands give a replacement signal", "IDI-11 IDI-12"]],
+   "black": [["About 100 users is thin; city coverage may miss a vendor's region", "IDI-11 IDI-12"], ["One filter at a time limits size-by-colour cuts (BR-34)", "IDI-11"], ["Feed upload returns nothing without add counts", "IDI-12 IDI-11"], ["Paid use needs the legal review (OI-3)", "IDI-11"]]},
+  {"topic": "Engine, models and data licences", "decisions": "BR-52 BR-56 BR-59 BR-60 RK-10 RK-11",
+   "red": [["Distrust of AI that learns from personal data", "IDI-03 IDI-04 P-C05"]],
+   "yellow": [["Rules first, pre-trained models, no learning from participants", "IDI-03 IDI-09"], ["Every learned part has an off switch and a rules fallback", "IDI-05 IDI-09"]],
+   "black": [["H&M files are licensed for non-commercial research (RK-10, OI-5)", "IDI-11"], ["H&M buyers are mostly European and the catalogue is mostly womenswear (RK-11)", "IDI-08 P-C36"], ["Image model trained on tidy pictures may fail on phone photos (RK-8)", "IDI-02 IDI-10"]]}
+ ],
+ "green": [
+  ["Hindi and one regional language for the notice and the main screens first", "C-30", "DL-01 BR-21", "INS-17"],
+  ["Read-only share link so a spouse or sibling can see one outfit", "C-32", "BR-16", "INS-17"],
+  ["Add counts on vendor feed uploads", "C-V7", "BR-32", "INSV-05"],
+  ["A festival and wedding calendar that drives suggestions", "C-21", "BR-10 BR-11", "INS-12"],
+  ["Forward-to-Sparta address for SMS and email receipts", "C-35", "BR-06", "INS-11"],
+  ["Coverage page with every vendor report: cities, ages, users", "C-V6", "BR-26 BR-31", "INSV-04"],
+  ["Wear log for events only, never daily", "C-13", "BR-15", "INS-16"],
+  ["A Hindi-first short video on how to install the web app", "C-36", "BR-13", "INS-08"]
+ ],
+ "blue": {
+  "verdict": "Proceed with the pilot as specified, with five conditions. The evidence supports the core (wardrobe grid, explained suggestions, gap insights, privacy rules); the main risks are adoption effort, festive coverage, language, locked sharing and a thin vendor sample.",
+  "conditions": [
+   ["Keep setup under about ten minutes: seed catalogue first, short form, optional photo", "BR-03 BR-04 BR-05 RK-2"],
+   ["Get festive and wedding rules signed off by the style specialist before launch", "BR-40 BR-50 DL-14"],
+   ["Show vendors coverage and sample limits with every report", "BR-26 BR-31 RK-6"],
+   ["Put the leave button and no-AI-training promise first in the notice", "BR-20 BR-21 BR-22 BR-28"],
+   ["Plan Hindi and one regional language as the first post-pilot release", "DL-01"]
+  ],
+  "next": ["Run a short round of real interviews to replace the synthetic evidence", "Run a women and shared-wardrobe round before building CR-001", "Decide the default sharing state for the shipped product (OI-1)"]
+ }
+}

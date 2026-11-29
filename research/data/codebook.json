@@ -1,0 +1,536 @@
+[
+ {
+  "id": "C-01",
+  "label": "cant-see-what-i-own",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Cannot see or recall what is in the wardrobe",
+  "linked_decisions": [
+   "BR-02",
+   "BR-03",
+   "BO-4"
+  ]
+ },
+ {
+  "id": "C-02",
+  "label": "duplicate-buying",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Buys something similar to what is already owned",
+  "linked_decisions": [
+   "BR-02",
+   "BR-09",
+   "BR-58"
+  ]
+ },
+ {
+  "id": "C-03",
+  "label": "nothing-to-wear-paralysis",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Owns plenty but feels there is nothing to wear",
+  "linked_decisions": [
+   "BR-10",
+   "BR-11",
+   "BR-50"
+  ]
+ },
+ {
+  "id": "C-04",
+  "label": "occasion-dressing-stress",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Anxiety about being underdressed or overdressed for an occasion",
+  "linked_decisions": [
+   "BR-11",
+   "BR-50"
+  ]
+ },
+ {
+  "id": "C-05",
+  "label": "time-poor-mornings",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "No time to plan outfits in the morning",
+  "linked_decisions": [
+   "BR-11",
+   "BR-53"
+  ]
+ },
+ {
+  "id": "C-06",
+  "label": "budget-tracking",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Wants to know and control clothing spend",
+  "linked_decisions": [
+   "BR-08",
+   "BR-09",
+   "SC-04"
+  ]
+ },
+ {
+  "id": "C-07",
+  "label": "entry-fatigue",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Typing in a whole wardrobe is too much effort",
+  "linked_decisions": [
+   "BR-03",
+   "BR-04",
+   "BR-05",
+   "RK-2"
+  ]
+ },
+ {
+  "id": "C-08",
+  "label": "photo-preferred-entry",
+  "polarity": "behaviour",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Prefers adding items by photo over typing",
+  "linked_decisions": [
+   "BR-05",
+   "BR-51"
+  ]
+ },
+ {
+  "id": "C-09",
+  "label": "receipts-scattered",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Receipts live in SMS, WhatsApp, email, carry bags and paper",
+  "linked_decisions": [
+   "BR-06",
+   "BR-08"
+  ]
+ },
+ {
+  "id": "C-10",
+  "label": "warranty-returns-proof",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Needs proof of purchase for returns, exchanges or warranty",
+  "linked_decisions": [
+   "BR-08"
+  ]
+ },
+ {
+  "id": "C-11",
+  "label": "wishlist-planning",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Plans purchases for sales, festivals and salary days",
+  "linked_decisions": [
+   "BR-09"
+  ]
+ },
+ {
+  "id": "C-12",
+  "label": "condition-replacement",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Knows when items are worn out and need replacing",
+  "linked_decisions": [
+   "BR-14"
+  ]
+ },
+ {
+  "id": "C-13",
+  "label": "dislikes-nagging-logging",
+  "polarity": "attitude",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Does not want to log daily wear or be reminded",
+  "linked_decisions": [
+   "BR-15"
+  ]
+ },
+ {
+  "id": "C-14",
+  "label": "privacy-wary-sharing",
+  "polarity": "attitude",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Wary of data sharing and of spam calls after sharing",
+  "linked_decisions": [
+   "BR-20",
+   "BR-22",
+   "BR-25",
+   "RK-4"
+  ]
+ },
+ {
+  "id": "C-15",
+  "label": "ok-to-share-if-anonymous",
+  "polarity": "attitude",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Fine with sharing when it is grouped and anonymous",
+  "linked_decisions": [
+   "BR-20",
+   "BR-26",
+   "BR-33"
+  ]
+ },
+ {
+  "id": "C-16",
+  "label": "distrust-ai-training",
+  "polarity": "attitude",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Does not want personal data used to train AI",
+  "linked_decisions": [
+   "BR-28",
+   "BR-52"
+  ]
+ },
+ {
+  "id": "C-17",
+  "label": "wants-control-swap-reject",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Wants to accept, swap or reject suggestions",
+  "linked_decisions": [
+   "BR-53"
+  ]
+ },
+ {
+  "id": "C-18",
+  "label": "wants-why-explanation",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Wants a reason for each suggestion",
+  "linked_decisions": [
+   "BR-50"
+  ]
+ },
+ {
+  "id": "C-19",
+  "label": "phone-first-low-storage",
+  "polarity": "behaviour",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Uses a mid or low-end phone with little storage; avoids heavy apps",
+  "linked_decisions": [
+   "BR-13",
+   "AD-1"
+  ]
+ },
+ {
+  "id": "C-20",
+  "label": "google-sign-in-preferred",
+  "polarity": "behaviour",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Prefers one-tap Google sign-in to new passwords",
+  "linked_decisions": [
+   "BR-01"
+  ]
+ },
+ {
+  "id": "C-21",
+  "label": "ethnic-festive-wear",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Keeps kurtas, sherwanis and festive wear; wedding and festival dressing",
+  "linked_decisions": [
+   "BR-10",
+   "BR-11",
+   "BR-40"
+  ]
+ },
+ {
+  "id": "C-22",
+  "label": "season-monsoon-climate",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Climate and season (monsoon, winter, heat) drive what to wear",
+  "linked_decisions": [
+   "BR-11",
+   "BR-50"
+  ]
+ },
+ {
+  "id": "C-23",
+  "label": "colour-matching-doubt",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Unsure which colours and patterns go together",
+  "linked_decisions": [
+   "BR-50",
+   "BR-56"
+  ]
+ },
+ {
+  "id": "C-24",
+  "label": "complete-the-look",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Wants outfits built around one piece (a new shirt, a gift)",
+  "linked_decisions": [
+   "BR-57"
+  ]
+ },
+ {
+  "id": "C-25",
+  "label": "what-to-buy-next",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Wants to know what single purchase would unlock the most outfits",
+  "linked_decisions": [
+   "BR-58",
+   "BR-09"
+  ]
+ },
+ {
+  "id": "C-26",
+  "label": "data-export-delete",
+  "polarity": "need",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Wants to export and delete data at will",
+  "linked_decisions": [
+   "BR-24",
+   "BR-22",
+   "BR-45"
+  ]
+ },
+ {
+  "id": "C-27",
+  "label": "ask-minimal-personal-data",
+  "polarity": "attitude",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Does not want to be asked for personal details beyond need",
+  "linked_decisions": [
+   "BR-27",
+   "BR-16"
+  ]
+ },
+ {
+  "id": "C-28",
+  "label": "poor-connectivity-offline",
+  "polarity": "pain",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Patchy data or Wi-Fi; wants things to work offline",
+  "linked_decisions": [
+   "BR-13",
+   "NFR-2"
+  ]
+ },
+ {
+  "id": "C-29",
+  "label": "multi-currency-travel",
+  "polarity": "behaviour",
+  "side": "consumer",
+  "tension": false,
+  "definition": "Occasionally buys or travels outside India",
+  "linked_decisions": [
+   "BR-12"
+  ]
+ },
+ {
+  "id": "C-30",
+  "label": "regional-language",
+  "polarity": "tension",
+  "side": "consumer",
+  "tension": true,
+  "definition": "Thinks and reads more easily in Hindi or a regional language",
+  "linked_decisions": [
+   "DL-01"
+  ]
+ },
+ {
+  "id": "C-31",
+  "label": "tailor-made-unbranded-items",
+  "polarity": "tension",
+  "side": "consumer",
+  "tension": true,
+  "definition": "Owns tailor-made or unbranded items with no tag, brand or receipt",
+  "linked_decisions": [
+   "BR-40",
+   "BR-07"
+  ]
+ },
+ {
+  "id": "C-32",
+  "label": "wants-to-invite-friends",
+  "polarity": "tension",
+  "side": "consumer",
+  "tension": true,
+  "definition": "Wants to invite friends or family; invitation-only blocks this",
+  "linked_decisions": [
+   "BR-16"
+  ]
+ },
+ {
+  "id": "C-33",
+  "label": "resale-marketplace-wish",
+  "polarity": "tension",
+  "side": "consumer",
+  "tension": true,
+  "definition": "Wants to sell or pass on clothes through the app",
+  "linked_decisions": [
+   "BR-02"
+  ]
+ },
+ {
+  "id": "C-34",
+  "label": "laundry-ironing-availability",
+  "polarity": "tension",
+  "side": "consumer",
+  "tension": true,
+  "definition": "Cares about what is washed or ironed and ready to wear",
+  "linked_decisions": [
+   "BR-10"
+  ]
+ },
+ {
+  "id": "C-35",
+  "label": "email-receipt-import-wish",
+  "polarity": "tension",
+  "side": "consumer",
+  "tension": true,
+  "definition": "Wants receipts imported from SMS, WhatsApp or email automatically",
+  "linked_decisions": [
+   "BR-06"
+  ]
+ },
+ {
+  "id": "C-36",
+  "label": "wants-native-app",
+  "polarity": "tension",
+  "side": "consumer",
+  "tension": true,
+  "definition": "Expects a Play Store or App Store app",
+  "linked_decisions": [
+   "BR-13",
+   "AD-1"
+  ]
+ },
+ {
+  "id": "C-37",
+  "label": "influencer-inspiration-wish",
+  "polarity": "tension",
+  "side": "consumer",
+  "tension": true,
+  "definition": "Wants outfit inspiration from creators or photos",
+  "linked_decisions": [
+   "BRD",
+   "4.2"
+  ]
+ },
+ {
+  "id": "C-V1",
+  "label": "blind-range-planning",
+  "polarity": "pain",
+  "side": "vendor",
+  "tension": false,
+  "definition": "Plans ranges from past sales and gut feel",
+  "linked_decisions": [
+   "BO-2",
+   "BR-30"
+  ]
+ },
+ {
+  "id": "C-V2",
+  "label": "dead-stock-markdowns",
+  "polarity": "pain",
+  "side": "vendor",
+  "tension": false,
+  "definition": "Unsold stock leads to markdowns and write-offs",
+  "linked_decisions": [
+   "BR-31"
+  ]
+ },
+ {
+  "id": "C-V3",
+  "label": "marketplace-data-not-ours",
+  "polarity": "pain",
+  "side": "vendor",
+  "tension": false,
+  "definition": "Marketplaces own the customer and the data",
+  "linked_decisions": [
+   "BR-30",
+   "BR-32"
+  ]
+ },
+ {
+  "id": "C-V4",
+  "label": "want-gap-demand",
+  "polarity": "need",
+  "side": "vendor",
+  "tension": false,
+  "definition": "Wants to see gaps: wishlist demand against what customers own",
+  "linked_decisions": [
+   "BR-31",
+   "BO-3"
+  ]
+ },
+ {
+  "id": "C-V5",
+  "label": "regional-size-season-filters",
+  "polarity": "need",
+  "side": "vendor",
+  "tension": false,
+  "definition": "Needs cuts by size, season, price band and region",
+  "linked_decisions": [
+   "BR-34"
+  ]
+ },
+ {
+  "id": "C-V6",
+  "label": "trust-aggregates-only",
+  "polarity": "attitude",
+  "side": "vendor",
+  "tension": false,
+  "definition": "Accepts aggregates only; wary of individual-level data and legal exposure",
+  "linked_decisions": [
+   "BR-25",
+   "BR-26",
+   "BR-36"
+  ]
+ },
+ {
+  "id": "C-V7",
+  "label": "feed-upload-visibility",
+  "polarity": "need",
+  "side": "vendor",
+  "tension": false,
+  "definition": "Wants own catalogue visible to engaged users",
+  "linked_decisions": [
+   "BR-32"
+  ]
+ },
+ {
+  "id": "C-V8",
+  "label": "replacement-demand-signal",
+  "polarity": "need",
+  "side": "vendor",
+  "tension": false,
+  "definition": "Wants a signal for when customers replace garments",
+  "linked_decisions": [
+   "BR-14"
+  ]
+ }
+]

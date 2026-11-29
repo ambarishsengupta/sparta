@@ -72,3 +72,6 @@ workflow/evidence/Demo/screenshots/hm-*
 .env
 .env.*
 !.env.example
+
+# Research pack: spreadsheet exports and render checks (xlsx/csv are never committed)
+research/out/

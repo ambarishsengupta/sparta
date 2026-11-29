@@ -1,0 +1,781 @@
+[
+ {
+  "id": "P-C28",
+  "segment": "S4",
+  "name": "Hitesh Vora",
+  "age": 26,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Surat",
+  "tier": "T2",
+  "state": "Gujarat",
+  "languages": [
+   "Gujarati",
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Works in the family textile trading business",
+  "income_band_inr_month": "50-80k",
+  "household": "Joint family in Adajan",
+  "wardrobe": {
+   "approx_items": 55,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Textile market",
+    "tailor",
+    "Myntra",
+    "Ajio"
+   ],
+   "monthly_spend_inr": "4-7k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group data fine; I know what brands do with it"
+  },
+  "routine": "Wears shirts from his own market at work; changes to kurta for Navratri, Diwali and weddings; tailor-stitched from family cloth.",
+  "goals": [
+   "Never be underdressed at a Gujarati wedding",
+   "Know what each festival set pairs with",
+   "Know which cloth already became a kurta"
+  ],
+  "frustrations": [
+   {
+    "text": "Tailor-made pieces have no brand or bill, so apps skip them",
+    "code": "C-31"
+   },
+   {
+    "text": "Gujarati and Hindi would be easier to read",
+    "code": "C-30"
+   },
+   {
+    "text": "Wedding season: three events a week and I repeat outfits",
+    "code": "C-04"
+   }
+  ],
+  "behaviours": [
+   "Buys cloth, not garments",
+   "Asks tailor for matching dupatta-style stoles"
+  ],
+  "quote": "\"Most of my festive wardrobe is stitched, not bought.\"",
+  "concept_reaction": {
+   "likes": [
+    "Manual form with custom tags",
+    "Occasion-aware suggestions"
+   ],
+   "dislikes": [
+    "Brand as a required field"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-04",
+   "C-11",
+   "C-21",
+   "C-22",
+   "C-24",
+   "C-30",
+   "C-31",
+   "C-32"
+  ],
+  "interviewed": "IDI-07",
+  "synthetic": true
+ },
+ {
+  "id": "P-C29",
+  "segment": "S4",
+  "name": "Soumyadeep Ghosh",
+  "age": 30,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Kolkata",
+  "tier": "T1",
+  "state": "West Bengal",
+  "languages": [
+   "Bengali",
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Account manager at an ad agency",
+  "income_band_inr_month": "70k-1 lakh",
+  "household": "Lives with parents in Salt Lake",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "New Market",
+    "Myntra",
+    "Pantaloons",
+    "Durga Puja pop-ups"
+   ],
+   "monthly_spend_inr": "4-7k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group only; no spam"
+  },
+  "routine": "Dresses sharp for client pitches; Durga Puja is a month of new outfits; keeps a punjabi per day of Puja.",
+  "goals": [
+   "Plan Puja outfits across five days",
+   "Avoid repeating at pandals",
+   "Know what festive wear I already own"
+  ],
+  "frustrations": [
+   {
+    "text": "Five-day Puja outfits: I forget what I wore last year",
+    "code": "C-01"
+   },
+   {
+    "text": "Same punjabi colour in a group photo twice",
+    "code": "C-04"
+   },
+   {
+    "text": "Humidity: fabrics matter",
+    "code": "C-22"
+   }
+  ],
+  "behaviours": [
+   "Orders punjabis from boutiques weeks ahead",
+   "Compares outfits with friends in WhatsApp group"
+  ],
+  "quote": "\"Durga Puja is my fashion week. I plan five days.\"",
+  "concept_reaction": {
+   "likes": [
+    "Season and occasion rules",
+    "Wishlist for Puja"
+   ],
+   "dislikes": [
+    "No festive taxonomy?"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-04",
+   "C-11",
+   "C-21",
+   "C-22",
+   "C-24",
+   "C-37"
+  ],
+  "interviewed": "IDI-08",
+  "synthetic": true
+ },
+ {
+  "id": "P-C30",
+  "segment": "S4",
+  "name": "Arvind Krishnan",
+  "age": 33,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Chennai",
+  "tier": "T1",
+  "state": "Tamil Nadu",
+  "languages": [
+   "Tamil",
+   "English"
+  ],
+  "occupation": "Civil engineer",
+  "income_band_inr_month": "1-1.5 lakh",
+  "household": "Lives with parents and wife in Anna Nagar",
+  "wardrobe": {
+   "approx_items": 55,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Nalli",
+    "Pothys",
+    "Myntra",
+    "tailor"
+   ],
+   "monthly_spend_inr": "5-8k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "anonymous group data"
+  },
+  "routine": "Site visits in cotton; silk dhoti-shirt for weddings and pongal; marriage events are frequent.",
+  "goals": [
+   "Look right at family functions",
+   "Rotate silk shirts and dhotis",
+   "Keep festival outfits tidy"
+  ],
+  "frustrations": [
+   {
+    "text": "Tamil weddings: I repeat my shirt in photos",
+    "code": "C-04"
+   },
+   {
+    "text": "Silk needs care and I forget what is clean",
+    "code": "C-34"
+   },
+   {
+    "text": "Tamil would help my parents use it",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Keeps festive silk wrapped",
+   "Calls tailor for blouse-like alterations"
+  ],
+  "quote": "\"Silk shirts and dhotis need a plan, not a guess.\"",
+  "concept_reaction": {
+   "likes": [
+    "Festive categories"
+   ],
+   "dislikes": [
+    "English-only"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-04",
+   "C-21",
+   "C-22",
+   "C-30",
+   "C-31",
+   "C-34"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C31",
+  "segment": "S4",
+  "name": "Jayesh Thakkar",
+  "age": 29,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Mumbai",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "English",
+   "Gujarati",
+   "Hindi",
+   "Marathi"
+  ],
+  "occupation": "Chartered accountant",
+  "income_band_inr_month": "1.2-1.8 lakh",
+  "household": "Joint family in Ghatkopar",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Mumbai markets",
+    "brand stores",
+    "tailor"
+   ],
+   "monthly_spend_inr": "6-10k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "flagship, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "yes",
+   "condition": "group data OK; just not individual"
+  },
+  "routine": "Dresses formal for audits; Ganesh Chaturthi, Diwali and weddings keep him in kurtas.",
+  "goals": [
+   "Plan Ganpati, Diwali and wedding outfits",
+   "Know my festive wear inventory",
+   "Keep receipts organised"
+  ],
+  "frustrations": [
+   {
+    "text": "Monsoon weddings: fabric clings and fades",
+    "code": "C-22"
+   },
+   {
+    "text": "Tailor bills are paper slips that I lose",
+    "code": "C-10"
+   },
+   {
+    "text": "Receipts for audits and warranty",
+    "code": "C-09"
+   }
+  ],
+  "behaviours": [
+   "Visits same tailor",
+   "Keeps a festive trunk"
+  ],
+  "quote": "\"Receipts live in my wallet or WhatsApp. Never in one place.\"",
+  "concept_reaction": {
+   "likes": [
+    "Purchases with receipts"
+   ],
+   "dislikes": [
+    "Receipt import not available"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-04",
+   "C-09",
+   "C-10",
+   "C-21",
+   "C-22",
+   "C-35"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C32",
+  "segment": "S4",
+  "name": "Zaid Ansari",
+  "age": 27,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Lucknow",
+  "tier": "T2",
+  "state": "Uttar Pradesh",
+  "languages": [
+   "Hindi",
+   "Urdu",
+   "English"
+  ],
+  "occupation": "Owns a small readymade shop",
+  "income_band_inr_month": "50-80k",
+  "household": "Joint family in Aminabad",
+  "wardrobe": {
+   "approx_items": 50,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Own stock",
+    "Chowk market",
+    "Amazon"
+   ],
+   "monthly_spend_inr": "3-6k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if grouped, and I can leave"
+  },
+  "routine": "Wears chikankari kurtas for Eid and weddings; mixes shirts and jeans for the shop; sells to customers who ask opinions.",
+  "goals": [
+   "Dress for Eid and weddings",
+   "Know what is stitched and what is bought",
+   "Keep track of sizes for repeat orders"
+  ],
+  "frustrations": [
+   {
+    "text": "Chikankari needs care and I forget what is clean",
+    "code": "C-34"
+   },
+   {
+    "text": "Friends want to join; invitation blocks them",
+    "code": "C-32"
+   },
+   {
+    "text": "Urdu or Hindi text helps",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Tries stock before selling",
+   "Orders kurtas from karigars"
+  ],
+  "quote": "\"My customers ask me what to wear. I wish an app did that.\"",
+  "concept_reaction": {
+   "likes": [
+    "Occasion suggestions"
+   ],
+   "dislikes": [
+    "Invitation-only blocks my friends"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-04",
+   "C-21",
+   "C-30",
+   "C-31",
+   "C-32",
+   "C-34",
+   "C-37"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C33",
+  "segment": "S4",
+  "name": "Murali Govindan",
+  "age": 35,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Coimbatore",
+  "tier": "T2",
+  "state": "Tamil Nadu",
+  "languages": [
+   "Tamil",
+   "English"
+  ],
+  "occupation": "College lecturer",
+  "income_band_inr_month": "70k-1 lakh",
+  "household": "Lives with wife and parents in RS Puram",
+  "wardrobe": {
+   "approx_items": 45,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Pothys",
+    "Nalli",
+    "Myntra",
+    "tailors"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group only; no individual targeting"
+  },
+  "routine": "Wears shirts to college; silk dhoti for events; unsure of style at weddings.",
+  "goals": [
+   "Dress traditionally and professionally",
+   "Know which silk shirts match which dhoti",
+   "Not repeat at family weddings"
+  ],
+  "frustrations": [
+   {
+    "text": "Silk and cotton need different care and I mix them up",
+    "code": "C-34"
+   },
+   {
+    "text": "Matching dhoti, angavastram and shirt",
+    "code": "C-23"
+   },
+   {
+    "text": "Tailor stitches and I forget measurements",
+    "code": "C-31"
+   }
+  ],
+  "behaviours": [
+   "Visits temple weekly in traditional wear",
+   "Asks wife for opinion"
+  ],
+  "quote": "\"Traditional sets need a combo guide.\"",
+  "concept_reaction": {
+   "likes": [
+    "Complete the look",
+    "Season filter"
+   ],
+   "dislikes": [
+    "No traditional combos"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-21",
+   "C-23",
+   "C-24",
+   "C-30",
+   "C-31",
+   "C-34"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C34",
+  "segment": "S4",
+  "name": "Dhruba Bora",
+  "age": 31,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Guwahati",
+  "tier": "T2",
+  "state": "Assam",
+  "languages": [
+   "Assamese",
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Bank officer",
+  "income_band_inr_month": "60-90k",
+  "household": "Lives with parents",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Fancy Bazar",
+    "Pan Bazaar",
+    "Amazon"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group data only"
+  },
+  "routine": "Formals for work; mekhela-inspired jackets and kurtas for Bihu; weddings in the cold months.",
+  "goals": [
+   "Dress right for Bihu and weddings",
+   "Layer for the humid cold",
+   "Remember the family function calendar"
+  ],
+  "frustrations": [
+   {
+    "text": "Bihu and weddings: I do not repeat but I forget",
+    "code": "C-01"
+   },
+   {
+    "text": "Climate swings from rain to cold",
+    "code": "C-22"
+   },
+   {
+    "text": "Assamese would be a plus",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Buys at Fancy Bazar",
+   "Keeps a Bihu set aside"
+  ],
+  "quote": "\"Bihu is bigger than any sale. I plan months ahead.\"",
+  "concept_reaction": {
+   "likes": [
+    "Wishlist by month"
+   ],
+   "dislikes": [
+    "No local-language copy"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-04",
+   "C-11",
+   "C-21",
+   "C-22",
+   "C-30"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C35",
+  "segment": "S4",
+  "name": "Kapil Yadav",
+  "age": 28,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Indore",
+  "tier": "T2",
+  "state": "Madhya Pradesh",
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Clerk at a state government office",
+  "income_band_inr_month": "35-50k",
+  "household": "Joint family in Vijay Nagar",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Local shops",
+    "Meesho",
+    "Rajwada market"
+   ],
+   "monthly_spend_inr": "2-3k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "budget, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if I can leave and delete"
+  },
+  "routine": "Wears simple shirts for office; kurta-pyjama for festivals; weddings in family are frequent.",
+  "goals": [
+   "Look neat on a low budget",
+   "Ready for festive season",
+   "Not buy duplicates"
+  ],
+  "frustrations": [
+   {
+    "text": "Storage: the app must be light",
+    "code": "C-19"
+   },
+   {
+    "text": "Hindi would be ideal",
+    "code": "C-30"
+   },
+   {
+    "text": "Duplicates: I buy same-colour kurtas",
+    "code": "C-02"
+   }
+  ],
+  "behaviours": [
+   "Compares prices at shops",
+   "Gets clothes tailored when cheaper"
+  ],
+  "quote": "\"Light app, Hindi text, simple steps. That is all.\"",
+  "concept_reaction": {
+   "likes": [
+    "PWA with no install"
+   ],
+   "dislikes": [
+    "Heavy app",
+    "English-only"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-02",
+   "C-19",
+   "C-21",
+   "C-26",
+   "C-27",
+   "C-28",
+   "C-30"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C36",
+  "segment": "S4",
+  "name": "Prashant Menon",
+  "age": 34,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Bengaluru",
+  "tier": "T1",
+  "state": "Karnataka",
+  "languages": [
+   "English",
+   "Malayalam",
+   "Hindi"
+  ],
+  "occupation": "Engineering manager",
+  "income_band_inr_month": "2-3 lakh",
+  "household": "Lives with wife in Whitefield",
+  "wardrobe": {
+   "approx_items": 50,
+   "ethnic_pct": 30
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Fabindia",
+    "Raymond",
+    "tailors"
+   ],
+   "monthly_spend_inr": "8-14k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "iOS",
+   "phone": "recent iPhone, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "only grouped; leave anytime"
+  },
+  "routine": "Smart casuals at work; Fabindia kurtas for festivals; weddings in Kerala and Karnataka.",
+  "goals": [
+   "Mix ethnic and western pieces",
+   "Keep festive wear in rotation",
+   "Know cost per wear for expensive items"
+  ],
+  "frustrations": [
+   {
+    "text": "Fabindia kurtas are many, I forget which colours I own",
+    "code": "C-01"
+   },
+   {
+    "text": "No view of how often I wear things",
+    "code": "C-13"
+   },
+   {
+    "text": "Same-colour kurtas bought repeatedly",
+    "code": "C-02"
+   }
+  ],
+  "behaviours": [
+   "Buys kurtas for festivals",
+   "Tracks expenses in a spreadsheet"
+  ],
+  "quote": "\"I want to see what I own in every shade, kurtas included.\"",
+  "concept_reaction": {
+   "likes": [
+    "Full colour spectrum",
+    "Filters"
+   ],
+   "dislikes": [
+    "No wear counts"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-02",
+   "C-06",
+   "C-13",
+   "C-18",
+   "C-21",
+   "C-25"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ }
+]

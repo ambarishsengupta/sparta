@@ -1,0 +1,283 @@
+[
+ {
+  "id": "P-V01",
+  "segment": "SV",
+  "name": "Meera Iyer",
+  "age": 38,
+  "gender": "woman",
+  "city": "Bengaluru",
+  "tier": "T1",
+  "state": "Karnataka",
+  "languages": [
+   "English",
+   "Kannada",
+   "Tamil"
+  ],
+  "company": "Northline Menswear (fictional D2C brand)",
+  "company_type": "Direct-to-consumer menswear brand",
+  "role": "Head of Merchandising",
+  "annual_revenue_band": "INR 60-120 crore",
+  "channels": [
+   "Own website",
+   "Myntra",
+   "Ajio",
+   "3 exclusive outlets"
+  ],
+  "planning_cycle": "Two main ranges a year, with four monthly drops",
+  "current_data_sources": [
+   "Own sales",
+   "Marketplace seller dashboards",
+   "Google Trends",
+   "Social listening"
+  ],
+  "kpis": [
+   "Sell-through at 60 days",
+   "Markdown percentage",
+   "Return rate",
+   "Repeat purchase rate"
+  ],
+  "decision_process": "Merchandising head proposes a range; the founder and finance approve buy quantities.",
+  "objections": [
+   "Needs to see group sizes and confidence",
+   "Does not want to pay for a dashboard of only 100 users",
+   "Needs to know the data is not scraped"
+  ],
+  "routine": "Reviews weekly sell-through, plans next drop, argues with design about colour and fit counts.",
+  "goals": [
+   "Buy the right depth per size and colour",
+   "Cut markdowns",
+   "Spot gaps early"
+  ],
+  "frustrations": [
+   {
+    "text": "Marketplace data shows what sold, never what customers already own",
+    "code": "C-V3"
+   },
+   {
+    "text": "Range planning is last year plus gut feel",
+    "code": "C-V1"
+   },
+   {
+    "text": "Dead stock after misjudged colours",
+    "code": "C-V2"
+   }
+  ],
+  "behaviours": [
+   "Asks vendors for clean sample data first",
+   "Uses cohort analysis in spreadsheets"
+  ],
+  "quote": "\"I know what sold. I do not know what they already have in the cupboard.\"",
+  "concept_reaction": {
+   "likes": [
+    "Gap report with wishlist against ownership",
+    "Condition spectrum as replacement signal",
+    "Filters by size and season"
+   ],
+   "dislikes": [
+    "100 users is thin",
+    "Wants colour family by fit"
+   ],
+   "would_use": "yes"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "n/a",
+   "condition": "wants no individual data and no legal exposure"
+  },
+  "codes": [
+   "C-V1",
+   "C-V2",
+   "C-V3",
+   "C-V4",
+   "C-V5",
+   "C-V6",
+   "C-V8"
+  ],
+  "interviewed": "IDI-11",
+  "synthetic": true
+ },
+ {
+  "id": "P-V02",
+  "segment": "SV",
+  "name": "Anil Agarwal",
+  "age": 52,
+  "gender": "man",
+  "city": "Lucknow",
+  "tier": "T2",
+  "state": "Uttar Pradesh",
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "company": "Agarwal Brothers Fashion House (fictional family retailer)",
+  "company_type": "Multi-brand apparel retail chain, 3 outlets",
+  "role": "Owner and buyer",
+  "annual_revenue_band": "INR 8-15 crore",
+  "channels": [
+   "3 outlets in Lucknow",
+   "WhatsApp catalogue",
+   "Limited marketplace presence"
+  ],
+  "planning_cycle": "Buys for Diwali, wedding season and summer on credit from wholesalers",
+  "current_data_sources": [
+   "Billing software",
+   "Wholesaler recommendations",
+   "Staff intuition"
+  ],
+  "kpis": [
+   "Stock turn",
+   "Festival-season sell-through",
+   "Outstanding credit"
+  ],
+  "decision_process": "Owner decides alone after talking to the store managers and two wholesalers.",
+  "objections": [
+   "Does not trust unknown apps",
+   "Needs Hindi",
+   "Wants to know if this works for small towns"
+  ],
+  "routine": "Walks the floor, talks to customers, orders from wholesalers on phone.",
+  "goals": [
+   "Stock the right sizes before wedding season",
+   "Know which colours small-town men will buy",
+   "Reduce stock stuck from last season"
+  ],
+  "frustrations": [
+   {
+    "text": "Wholesalers push what they have, not what customers want",
+    "code": "C-V1"
+   },
+   {
+    "text": "Unsold stock from last wedding season",
+    "code": "C-V2"
+   },
+   {
+    "text": "Customers' wishes never reach me",
+    "code": "C-V4"
+   }
+  ],
+  "behaviours": [
+   "Asks customers what they could not find",
+   "Keeps handwritten ledgers for credit buyers"
+  ],
+  "quote": "\"Customers walk in and say they could not find a colour. I never see the lost sale.\"",
+  "concept_reaction": {
+   "likes": [
+    "Gap report in a monthly format",
+    "Region and size filters"
+   ],
+   "dislikes": [
+    "English-only",
+    "No small-town data"
+   ],
+   "would_use": "maybe"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "n/a",
+   "condition": "only aggregates; I do not want customer calls"
+  },
+  "codes": [
+   "C-V1",
+   "C-V2",
+   "C-V4",
+   "C-V5",
+   "C-V6",
+   "C-V7"
+  ],
+  "interviewed": "IDI-12",
+  "synthetic": true
+ },
+ {
+  "id": "P-V03",
+  "segment": "SV",
+  "name": "Rakesh Sheth",
+  "age": 46,
+  "gender": "man",
+  "city": "Surat",
+  "tier": "T2",
+  "state": "Gujarat",
+  "languages": [
+   "Gujarati",
+   "Hindi",
+   "English"
+  ],
+  "company": "Sheth Textiles and Garments (fictional manufacturer)",
+  "company_type": "Ethnic and menswear manufacturer with private label",
+  "role": "Sales and production head",
+  "annual_revenue_band": "INR 40-70 crore",
+  "channels": [
+   "B2B to retailers",
+   "Private label for two brands",
+   "Selected marketplaces"
+  ],
+  "planning_cycle": "Production planned 3-4 months ahead on order books",
+  "current_data_sources": [
+   "Order books",
+   "Retailer feedback",
+   "Trade shows"
+  ],
+  "kpis": [
+   "Order fill rate",
+   "Dead inventory",
+   "Minimum order size"
+  ],
+  "decision_process": "Sales head and owner decide fabrics and runs after retailer pre-orders.",
+  "objections": [
+   "Needs to know sample sizes and regions",
+   "Concerned that data could end up with competitors",
+   "Needs a clear agreement"
+  ],
+  "routine": "Visits retailers, checks looms, finalises fabrics and runs.",
+  "goals": [
+   "Know which colours and cuts retailers will want",
+   "Reduce fabric write-offs",
+   "Win private-label business with evidence"
+  ],
+  "frustrations": [
+   {
+    "text": "Retailers ask for colours late; lead times are long",
+    "code": "C-V1"
+   },
+   {
+    "text": "Unsold fabric stuck for seasons",
+    "code": "C-V2"
+   },
+   {
+    "text": "Marketplaces hide the customer",
+    "code": "C-V3"
+   }
+  ],
+  "behaviours": [
+   "Shows retailers swatch books",
+   "Relies on a few trusted retailers' feedback"
+  ],
+  "quote": "\"Fabric runs are decided months ahead. A demand signal would save me crores.\"",
+  "concept_reaction": {
+   "likes": [
+    "Replacement demand signal",
+    "Feed upload to reach users"
+   ],
+   "dislikes": [
+    "Wants B2B angle",
+    "Needs agreement text"
+   ],
+   "would_use": "yes"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "n/a",
+   "condition": "clear agreement on use and confidentiality"
+  },
+  "codes": [
+   "C-V1",
+   "C-V2",
+   "C-V3",
+   "C-V5",
+   "C-V6",
+   "C-V7",
+   "C-V8"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ }
+]

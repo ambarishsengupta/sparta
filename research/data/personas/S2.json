@@ -1,0 +1,781 @@
+[
+ {
+  "id": "P-C10",
+  "segment": "S2",
+  "name": "Rahul Deshpande",
+  "age": 31,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Mumbai",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "English",
+   "Hindi",
+   "Marathi"
+  ],
+  "occupation": "Management consultant",
+  "income_band_inr_month": "1.5-2.5 lakh",
+  "household": "Married, rents a flat in Powai",
+  "wardrobe": {
+   "approx_items": 60,
+   "ethnic_pct": 5
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Ajio",
+    "brand stores at Phoenix Mall",
+    "travel purchases"
+   ],
+   "monthly_spend_inr": "8-15k",
+   "payment": "UPI, credit card"
+  },
+  "tech": {
+   "os": "iOS",
+   "phone": "recent iPhone, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group data fine; I want a leave button and no AI training"
+  },
+  "routine": "Flies Monday to Thursday; packs by guessing; needs client-ready outfits in minutes.",
+  "goals": [
+   "Pack and dress without thinking",
+   "Stop re-buying navy shirts",
+   "Keep receipts for expense and returns"
+  ],
+  "frustrations": [
+   {
+    "text": "Mornings: I get ten seconds to pick something client-ready",
+    "code": "C-05"
+   },
+   {
+    "text": "I buy duplicate blue shirts every quarter",
+    "code": "C-02"
+   },
+   {
+    "text": "Receipts for returns are lost across email and SMS",
+    "code": "C-09"
+   }
+  ],
+  "behaviours": [
+   "Shops during travel in other currencies",
+   "Uses calendar to plan client meetings"
+  ],
+  "quote": "\"I need an answer in ten seconds, not a mood board.\"",
+  "concept_reaction": {
+   "likes": [
+    "Suggestions per occasion",
+    "Swap list when I disagree"
+   ],
+   "dislikes": [
+    "Anything that nags me"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-04",
+   "C-05",
+   "C-09",
+   "C-10",
+   "C-15",
+   "C-17",
+   "C-29"
+  ],
+  "interviewed": "IDI-03",
+  "synthetic": true
+ },
+ {
+  "id": "P-C11",
+  "segment": "S2",
+  "name": "Nitin Chauhan",
+  "age": 34,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Jaipur",
+  "tier": "T2",
+  "state": "Rajasthan",
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Bank branch officer",
+  "income_band_inr_month": "60-90k",
+  "household": "Joint family in Malviya Nagar",
+  "wardrobe": {
+   "approx_items": 30,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Brand stores",
+    "Johari Bazaar for festive",
+    "Amazon sales"
+   ],
+   "monthly_spend_inr": "4-6k",
+   "payment": "UPI, debit card"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "fundamentalist",
+   "share_with_brands": "no",
+   "condition": "I got spam calls after a loan app; no sharing with brands"
+  },
+  "routine": "Wears formals Monday to Friday; keeps a separate festive shelf; wife helps pick for weddings.",
+  "goals": [
+   "Quick formal-wear rotation",
+   "Plan for wedding season",
+   "Keep my data under my control"
+  ],
+  "frustrations": [
+   {
+    "text": "Data sharing worries me after loan-app spam calls",
+    "code": "C-14"
+   },
+   {
+    "text": "Wedding invites arrive with short notice",
+    "code": "C-04"
+   },
+   {
+    "text": "Tailor-stitched kurtas have no bill or brand",
+    "code": "C-31"
+   }
+  ],
+  "behaviours": [
+   "Asks spouse for colour opinion",
+   "Keeps bills in a drawer"
+  ],
+  "quote": "\"Anonymous or not, I want to know who sees what.\"",
+  "concept_reaction": {
+   "likes": [
+    "Plain-language pilot notice",
+    "Delete account button"
+   ],
+   "dislikes": [
+    "Locked sharing"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-04",
+   "C-10",
+   "C-14",
+   "C-16",
+   "C-21",
+   "C-26",
+   "C-31"
+  ],
+  "interviewed": "IDI-04",
+  "synthetic": true
+ },
+ {
+  "id": "P-C12",
+  "segment": "S2",
+  "name": "Ankit Gowda",
+  "age": 29,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Bengaluru",
+  "tier": "T1",
+  "state": "Karnataka",
+  "languages": [
+   "English",
+   "Kannada"
+  ],
+  "occupation": "Product manager at a SaaS firm",
+  "income_band_inr_month": "1.5-2 lakh",
+  "household": "Lives with partner in Indiranagar",
+  "wardrobe": {
+   "approx_items": 55,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Ajio",
+    "Nike store",
+    "Amazon"
+   ],
+   "monthly_spend_inr": "6-10k",
+   "payment": "UPI, credit card"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "flagship, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "yes",
+   "condition": "grouped is fine; show me what vendors see"
+  },
+  "routine": "Hybrid work; needs office, offsite and weekend outfits; uses Notion for everything.",
+  "goals": [
+   "A wardrobe I can search like Notion",
+   "Quick outfits for hybrid days",
+   "Know when shirts need replacing"
+  ],
+  "frustrations": [
+   {
+    "text": "No way to search or filter my wardrobe",
+    "code": "C-01"
+   },
+   {
+    "text": "Condition: shirts go from fine to shabby without warning",
+    "code": "C-12"
+   },
+   {
+    "text": "I skip apps that ask me to log daily wear",
+    "code": "C-13"
+   }
+  ],
+  "behaviours": [
+   "Tracks everything in Notion",
+   "Prefers web to apps"
+  ],
+  "quote": "\"I want filters. Colour, fit, brand, last bought.\"",
+  "concept_reaction": {
+   "likes": [
+    "Filters and condition spectrum",
+    "PWA with no install"
+   ],
+   "dislikes": [
+    "Daily wear logging"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-05",
+   "C-06",
+   "C-12",
+   "C-13",
+   "C-15",
+   "C-18",
+   "C-19",
+   "C-20"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C13",
+  "segment": "S2",
+  "name": "Siddharth Malhotra",
+  "age": 36,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Delhi NCR",
+  "tier": "T1",
+  "state": "Delhi / Haryana",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Regional sales director",
+  "income_band_inr_month": "2.5-4 lakh",
+  "household": "Family in Gurugram",
+  "wardrobe": {
+   "approx_items": 45,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Brand outlets",
+    "Ensemble tailor",
+    "travel shopping"
+   ],
+   "monthly_spend_inr": "15-25k",
+   "payment": "Credit card, UPI"
+  },
+  "tech": {
+   "os": "iOS",
+   "phone": "recent iPhone, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "only if it never reaches my employer"
+  },
+  "routine": "Dresses to impress buyers; buys few expensive pieces; wardrobe is half bespoke.",
+  "goals": [
+   "Never be underdressed with clients",
+   "Know what to buy that fits my wardrobe",
+   "Keep bespoke measurements and notes"
+  ],
+  "frustrations": [
+   {
+    "text": "Bespoke items have no SKU or receipt in my systems",
+    "code": "C-31"
+   },
+   {
+    "text": "I keep buying the same shirt cut in new colours",
+    "code": "C-02"
+   },
+   {
+    "text": "Complete outfits for client dinners take effort",
+    "code": "C-04"
+   }
+  ],
+  "behaviours": [
+   "Orders from tailor twice a year",
+   "Asks assistant to pick outfits when travelling"
+  ],
+  "quote": "\"Complete the look for a new jacket, that is useful.\"",
+  "concept_reaction": {
+   "likes": [
+    "Complete the look",
+    "Wardrobe unlock"
+   ],
+   "dislikes": [
+    "Needs photo entry for bespoke items"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-04",
+   "C-05",
+   "C-08",
+   "C-24",
+   "C-25",
+   "C-29",
+   "C-31"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C14",
+  "segment": "S2",
+  "name": "Pranav Kulkarni",
+  "age": 27,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Pune",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "English",
+   "Marathi",
+   "Hindi"
+  ],
+  "occupation": "Senior software engineer",
+  "income_band_inr_month": "1-1.5 lakh",
+  "household": "Lives with spouse",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 5
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Pantaloons",
+    "Amazon",
+    "local tailor"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "unconcerned",
+   "share_with_brands": "yes",
+   "condition": "group data fine"
+  },
+  "routine": "Remote two days a week; loves comfort; occasional client meetings.",
+  "goals": [
+   "Fewer decisions",
+   "Know what is clean and ready",
+   "Avoid duplicates"
+  ],
+  "frustrations": [
+   {
+    "text": "Hard to know which shirts are ironed and ready",
+    "code": "C-34"
+   },
+   {
+    "text": "No time to plan beyond today",
+    "code": "C-05"
+   },
+   {
+    "text": "Forgot what I bought online last month",
+    "code": "C-01"
+   }
+  ],
+  "behaviours": [
+   "Gets ironing done weekly",
+   "Photographs outfits for his spouse's approval"
+  ],
+  "quote": "\"Is this one ironed? That decides what I wear.\"",
+  "concept_reaction": {
+   "likes": [
+    "Simple wardrobe grid"
+   ],
+   "dislikes": [
+    "Heavy onboarding"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-01",
+   "C-05",
+   "C-08",
+   "C-15",
+   "C-19",
+   "C-34"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C15",
+  "segment": "S2",
+  "name": "Imran Qureshi",
+  "age": 33,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Hyderabad",
+  "tier": "T1",
+  "state": "Telangana",
+  "languages": [
+   "English",
+   "Hindi",
+   "Urdu"
+  ],
+  "occupation": "Pharma sales manager",
+  "income_band_inr_month": "70k-1 lakh",
+  "household": "Joint family in Tolichowki",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Shoppers Stop",
+    "Charminar Laad Bazaar",
+    "Amazon",
+    "tailor"
+   ],
+   "monthly_spend_inr": "5-8k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "only if it never reaches individual households"
+  },
+  "routine": "On the road in the city; meets doctors; needs to look reliable and smart.",
+  "goals": [
+   "Look consistent with doctors",
+   "Plan Eid and wedding outfits",
+   "Keep warranty proof for shoes"
+  ],
+  "frustrations": [
+   {
+    "text": "Eid shopping done in a rush; I buy similar items again",
+    "code": "C-02"
+   },
+   {
+    "text": "Shoe warranties need a bill and I lose it",
+    "code": "C-10"
+   },
+   {
+    "text": "Hindi and Urdu text would feel natural",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Buys shoes at Metro with warranty",
+   "Prefers Android with local-language keyboards"
+  ],
+  "quote": "\"Warranty on shoes needs the bill; where did I put it?\"",
+  "concept_reaction": {
+   "likes": [
+    "Receipts attached to purchases"
+   ],
+   "dislikes": [
+    "English-only copy"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-08",
+   "C-09",
+   "C-10",
+   "C-21",
+   "C-30"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C16",
+  "segment": "S2",
+  "name": "Harpreet Gill",
+  "age": 35,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Chandigarh",
+  "tier": "T2",
+  "state": "Chandigarh",
+  "languages": [
+   "English",
+   "Hindi",
+   "Punjabi"
+  ],
+  "occupation": "Chartered accountant in practice",
+  "income_band_inr_month": "1-2 lakh",
+  "household": "Joint family in Sector 35",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Brand stores",
+    "Sector 17",
+    "Ajio"
+   ],
+   "monthly_spend_inr": "6-9k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "flagship, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "yes",
+   "condition": "group data is fine for planning, no AI"
+  },
+  "routine": "Client meetings, family functions and a winter wardrobe with heavy layers.",
+  "goals": [
+   "Layer well in cold months",
+   "Know a jacket from last year still fits",
+   "Plan purchases for Lohri and weddings"
+  ],
+  "frustrations": [
+   {
+    "text": "Winter layering is a puzzle",
+    "code": "C-22"
+   },
+   {
+    "text": "Last year's jacket is lost somewhere",
+    "code": "C-01"
+   },
+   {
+    "text": "I do not want apps training AI on my wardrobe",
+    "code": "C-16"
+   }
+  ],
+  "behaviours": [
+   "Stores woollens in a trunk",
+   "Plans purchases before sales"
+  ],
+  "quote": "\"Winter is where I need help: which jacket goes with which.\"",
+  "concept_reaction": {
+   "likes": [
+    "Season-aware outfits"
+   ],
+   "dislikes": [
+    "AI use without a clear notice"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-11",
+   "C-16",
+   "C-17",
+   "C-22",
+   "C-25"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C17",
+  "segment": "S2",
+  "name": "Yash Bhandari",
+  "age": 38,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Nagpur",
+  "tier": "T2",
+  "state": "Maharashtra",
+  "languages": [
+   "English",
+   "Hindi",
+   "Marathi"
+  ],
+  "occupation": "Advocate",
+  "income_band_inr_month": "90k-1.5 lakh",
+  "household": "Joint family in Dharampeth",
+  "wardrobe": {
+   "approx_items": 30,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Brand stores",
+    "local tailor",
+    "Amazon"
+   ],
+   "monthly_spend_inr": "4-6k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "fundamentalist",
+   "share_with_brands": "no",
+   "condition": "client confidentiality: I will not share anything that can be traced"
+  },
+  "routine": "Wears court formals daily; weekend dressing is casual; keeps formal whites.",
+  "goals": [
+   "Always have clean court formals",
+   "Replace worn collars before they show",
+   "Never share anything about clients"
+  ],
+  "frustrations": [
+   {
+    "text": "Collars wear out and I notice late",
+    "code": "C-12"
+   },
+   {
+    "text": "Not sure I trust who sees data, even grouped",
+    "code": "C-14"
+   },
+   {
+    "text": "The app must work in the courthouse where signal is bad",
+    "code": "C-28"
+   }
+  ],
+  "behaviours": [
+   "Replaces shirts every year in March",
+   "Keeps two spare formal sets in office"
+  ],
+  "quote": "\"No sharing. Even grouped. That is my line.\"",
+  "concept_reaction": {
+   "likes": [
+    "Condition tracking",
+    "Leave the pilot"
+   ],
+   "dislikes": [
+    "Mandatory sharing during pilot"
+   ],
+   "would_use": "no"
+  },
+  "codes": [
+   "C-10",
+   "C-12",
+   "C-14",
+   "C-26",
+   "C-27",
+   "C-28"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C18",
+  "segment": "S2",
+  "name": "Dinesh Babu",
+  "age": 30,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Chennai",
+  "tier": "T1",
+  "state": "Tamil Nadu",
+  "languages": [
+   "English",
+   "Tamil"
+  ],
+  "occupation": "Internal auditor",
+  "income_band_inr_month": "70k-1 lakh",
+  "household": "Lives with wife",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Pothys for festive",
+    "Myntra",
+    "Nalli"
+   ],
+   "monthly_spend_inr": "4-6k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "anonymised, with a minimum group size"
+  },
+  "routine": "Audit travel; needs formals; mixes silk for temple visits and festivals.",
+  "goals": [
+   "Fast formals for client audits",
+   "Festive plan by month",
+   "Receipts organised for expense claims"
+  ],
+  "frustrations": [
+   {
+    "text": "Receipts for expense claims live in WhatsApp",
+    "code": "C-35"
+   },
+   {
+    "text": "Pongal and Diwali sales: I buy without checking",
+    "code": "C-11"
+   },
+   {
+    "text": "Reasons for each suggestion help me trust it",
+    "code": "C-18"
+   }
+  ],
+  "behaviours": [
+   "Forwards receipts to himself on WhatsApp",
+   "Plans festivals six weeks ahead"
+  ],
+  "quote": "\"Let the app read my WhatsApp receipts and I will use it daily.\"",
+  "concept_reaction": {
+   "likes": [
+    "Minimum group size explained",
+    "Wishlist by month"
+   ],
+   "dislikes": [
+    "Cannot import from WhatsApp"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-09",
+   "C-11",
+   "C-15",
+   "C-18",
+   "C-21",
+   "C-35"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ }
+]

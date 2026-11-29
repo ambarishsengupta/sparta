@@ -1,0 +1,772 @@
+[
+ {
+  "id": "P-C46",
+  "segment": "S6",
+  "name": "Prakash Wankhede",
+  "age": 47,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Nagpur",
+  "tier": "T2",
+  "state": "Maharashtra",
+  "languages": [
+   "Marathi",
+   "Hindi",
+   "English"
+  ],
+  "occupation": "School principal",
+  "income_band_inr_month": "1-1.4 lakh",
+  "household": "Lives with wife and two children in Dharampeth",
+  "wardrobe": {
+   "approx_items": 45,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Local tailor",
+    "Sitabuldi market",
+    "Raymond showroom",
+    "Amazon for kids"
+   ],
+   "monthly_spend_inr": "4-6k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 64 GB, WhatsApp-heavy"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if my children and I can leave and delete any time"
+  },
+  "routine": "Wears a safari-style shirt and trousers to school; keeps two formal suits for functions; his tailor holds his measurements.",
+  "goals": [
+   "Know what I own without rummaging",
+   "Plan for functions and weddings",
+   "Understand what happens to my data"
+  ],
+  "frustrations": [
+   {
+    "text": "Hindi and Marathi would be easier for staff and family to try the app",
+    "code": "C-30"
+   },
+   {
+    "text": "Tailor-stitched clothes have no brand or bill",
+    "code": "C-31"
+   },
+   {
+    "text": "Not sure who sees my data and whether my children are covered",
+    "code": "C-14"
+   }
+  ],
+  "behaviours": [
+   "Shops once a season with the tailor",
+   "Forwards photos on WhatsApp for family opinions"
+  ],
+  "quote": "\"My tailor knows my size. I only forget what is in the trunk.\"",
+  "concept_reaction": {
+   "likes": [
+    "Manual entry with custom tags",
+    "Plain-language notice"
+   ],
+   "dislikes": [
+    "English-only",
+    "Mandatory sharing"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-01",
+   "C-14",
+   "C-26",
+   "C-27",
+   "C-28",
+   "C-30",
+   "C-31",
+   "C-36"
+  ],
+  "interviewed": "IDI-10",
+  "synthetic": true
+ },
+ {
+  "id": "P-C47",
+  "segment": "S6",
+  "name": "Sanjay Bhatnagar",
+  "age": 45,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Delhi NCR",
+  "tier": "T1",
+  "state": "Delhi / Haryana",
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Senior government officer",
+  "income_band_inr_month": "1.3-1.8 lakh",
+  "household": "Official housing in Delhi; two children in college",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Connaught Place",
+    "Khadi Gram Udyog",
+    "brand stores",
+    "tailor"
+   ],
+   "monthly_spend_inr": "4-7k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "fundamentalist",
+   "share_with_brands": "no",
+   "condition": "official position: no data sharing for me"
+  },
+  "routine": "Wears formal safari suits and kurta; cautious about devices and data; family helps with phone.",
+  "goals": [
+   "Never be underdressed",
+   "Track garments that need repairs",
+   "Protect personal data"
+  ],
+  "frustrations": [
+   {
+    "text": "I do not trust apps with my data; it is part of my job",
+    "code": "C-14"
+   },
+   {
+    "text": "No way to see worn-out items",
+    "code": "C-12"
+   },
+   {
+    "text": "Large font would help me",
+    "code": "C-28"
+   }
+  ],
+  "behaviours": [
+   "Uses only trusted apps",
+   "Gets help from his daughter"
+  ],
+  "quote": "\"Data protection is not a feature, it is the baseline.\"",
+  "concept_reaction": {
+   "likes": [
+    "Leave the pilot"
+   ],
+   "dislikes": [
+    "Locked sharing"
+   ],
+   "would_use": "no"
+  },
+  "codes": [
+   "C-12",
+   "C-14",
+   "C-16",
+   "C-26",
+   "C-27",
+   "C-28",
+   "C-36"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C48",
+  "segment": "S6",
+  "name": "Mahesh Pawar",
+  "age": 52,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Mumbai",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "Marathi",
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Clerk at the port trust",
+  "income_band_inr_month": "55-70k",
+  "household": "Chawl in Dadar; wife and two children",
+  "wardrobe": {
+   "approx_items": 45,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Dadar market",
+    "local tailor",
+    "Hindmata"
+   ],
+   "monthly_spend_inr": "1.5-3k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "budget, 32 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if it cannot reach my employer"
+  },
+  "routine": "Wears a simple shirt-trouser; saves two sets for weddings; tailor stitches uniforms.",
+  "goals": [
+   "Keep clothes neat on a small budget",
+   "Not buy what I already have",
+   "Use Marathi where possible"
+  ],
+  "frustrations": [
+   {
+    "text": "Phone storage is full; I delete apps often",
+    "code": "C-19"
+   },
+   {
+    "text": "Monsoon wetness spoils clothes",
+    "code": "C-22"
+   },
+   {
+    "text": "Marathi support missing",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Gets trousers altered",
+   "Keeps clothes in a steel trunk"
+  ],
+  "quote": "\"Marathi madhye asel tar sopa hoil.\"",
+  "concept_reaction": {
+   "likes": [
+    "PWA with no install"
+   ],
+   "dislikes": [
+    "English-only",
+    "Storage"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-01",
+   "C-19",
+   "C-22",
+   "C-28",
+   "C-30",
+   "C-31"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C49",
+  "segment": "S6",
+  "name": "Tapan Mukherjee",
+  "age": 49,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Kolkata",
+  "tier": "T1",
+  "state": "West Bengal",
+  "languages": [
+   "Bengali",
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Insurance branch manager",
+  "income_band_inr_month": "90k-1.2 lakh",
+  "household": "Lives in Behala; son abroad",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "College Street",
+    "New Market",
+    "local boutique"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if it is explained in plain words"
+  },
+  "routine": "Wears shirts and trousers; dhuti-punjabi for Puja; son sends clothes from abroad.",
+  "goals": [
+   "Handle Puja and weddings",
+   "Know what size gifts fit",
+   "Keep receipts for gifts and returns"
+  ],
+  "frustrations": [
+   {
+    "text": "Gifts from my son come in other sizes and currencies",
+    "code": "C-29"
+   },
+   {
+    "text": "Receipts for gifts are with the courier",
+    "code": "C-09"
+   },
+   {
+    "text": "Bengali interface would help",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Visits same shop yearly",
+   "Keeps a gift drawer"
+  ],
+  "quote": "\"My son sends shirts from abroad and I do not know what to do with them.\"",
+  "concept_reaction": {
+   "likes": [
+    "Purchases and receipts"
+   ],
+   "dislikes": [
+    "English-only"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-09",
+   "C-10",
+   "C-21",
+   "C-29",
+   "C-30",
+   "C-36"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C50",
+  "segment": "S6",
+  "name": "Gopalakrishnan R",
+  "age": 55,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Chennai",
+  "tier": "T1",
+  "state": "Tamil Nadu",
+  "languages": [
+   "Tamil",
+   "English"
+  ],
+  "occupation": "Retired bank manager",
+  "income_band_inr_month": "Pension 50-65k",
+  "household": "Lives with wife in Mylapore",
+  "wardrobe": {
+   "approx_items": 55,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Nalli",
+    "Pothys",
+    "local tailor"
+   ],
+   "monthly_spend_inr": "2-3k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "older phone, 32 GB"
+  },
+  "privacy": {
+   "westin": "fundamentalist",
+   "share_with_brands": "no",
+   "condition": "I never share personal data with companies"
+  },
+  "routine": "Wears veshti-shirt at home, trousers outside; Pongal and temple visits.",
+  "goals": [
+   "Keep festive silk safe",
+   "Know what to replace",
+   "Use Tamil"
+  ],
+  "frustrations": [
+   {
+    "text": "Phone is old; apps run slow",
+    "code": "C-19"
+   },
+   {
+    "text": "Tamil would let me try it without my son",
+    "code": "C-30"
+   },
+   {
+    "text": "Silk ages without notice",
+    "code": "C-12"
+   }
+  ],
+  "behaviours": [
+   "Asks son to install apps",
+   "Prefers cash"
+  ],
+  "quote": "\"Tamil and a simple screen. Then I will ask my son to install.\"",
+  "concept_reaction": {
+   "likes": [
+    "Condition rating"
+   ],
+   "dislikes": [
+    "English-only",
+    "Install"
+   ],
+   "would_use": "no"
+  },
+  "codes": [
+   "C-12",
+   "C-14",
+   "C-19",
+   "C-27",
+   "C-30",
+   "C-36"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C51",
+  "segment": "S6",
+  "name": "Dilip Chaudhary",
+  "age": 44,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Pune",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "Marathi",
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Runs a small hardware shop",
+  "income_band_inr_month": "80k-1.2 lakh",
+  "household": "Family in Kothrud",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Tulsi Baug",
+    "Laxmi Road",
+    "tailor",
+    "Amazon"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group only"
+  },
+  "routine": "Wears simple shirts for the shop; kurta for Ganesh festival; family weddings.",
+  "goals": [
+   "Keep clothes organised",
+   "Know what to buy for weddings",
+   "Know cost"
+  ],
+  "frustrations": [
+   {
+    "text": "Clothes are scattered across rooms",
+    "code": "C-01"
+   },
+   {
+    "text": "Marathi and Hindi",
+    "code": "C-30"
+   },
+   {
+    "text": "Receipts from tailors are slips",
+    "code": "C-10"
+   }
+  ],
+  "behaviours": [
+   "Keeps wedding clothes in a special cupboard",
+   "Buys at festivals"
+  ],
+  "quote": "\"Everything is in three cupboards. I forget half.\"",
+  "concept_reaction": {
+   "likes": [
+    "Wardrobe grid"
+   ],
+   "dislikes": [
+    "Heavy typing"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-01",
+   "C-07",
+   "C-10",
+   "C-21",
+   "C-30",
+   "C-31"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C52",
+  "segment": "S6",
+  "name": "Om Prakash Sharma",
+  "age": 50,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Jaipur",
+  "tier": "T2",
+  "state": "Rajasthan",
+  "languages": [
+   "Hindi"
+  ],
+  "occupation": "Government clerk",
+  "income_band_inr_month": "50-70k",
+  "household": "Joint family in Vaishali Nagar",
+  "wardrobe": {
+   "approx_items": 50,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Johari Bazaar",
+    "local tailor"
+   ],
+   "monthly_spend_inr": "2-3k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "budget, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if I can quit"
+  },
+  "routine": "Wears shirt-pant for office; dhoti-kurta for functions; tailor is family friend.",
+  "goals": [
+   "Keep a tidy list of clothes",
+   "Plan for weddings",
+   "Use Hindi"
+  ],
+  "frustrations": [
+   {
+    "text": "English is a barrier",
+    "code": "C-30"
+   },
+   {
+    "text": "Low storage",
+    "code": "C-19"
+   },
+   {
+    "text": "Tailor-made clothes have no bill",
+    "code": "C-31"
+   }
+  ],
+  "behaviours": [
+   "Visits the same tailor",
+   "Uses WhatsApp for everything"
+  ],
+  "quote": "\"Hindi mein ho to main roz use karoon.\"",
+  "concept_reaction": {
+   "likes": [
+    "Manual form"
+   ],
+   "dislikes": [
+    "English-only"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-19",
+   "C-21",
+   "C-28",
+   "C-30",
+   "C-31",
+   "C-36"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C53",
+  "segment": "S6",
+  "name": "Bhavesh Rana",
+  "age": 46,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Ahmedabad",
+  "tier": "T1",
+  "state": "Gujarat",
+  "languages": [
+   "Gujarati",
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Textile trader",
+  "income_band_inr_month": "1.5-2.5 lakh",
+  "household": "Joint family in Maninagar",
+  "wardrobe": {
+   "approx_items": 45,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Ratanpol",
+    "Law Garden",
+    "brand stores"
+   ],
+   "monthly_spend_inr": "4-7k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group only"
+  },
+  "routine": "Wears shirts and kediya for Navratri; family weddings; tailors for key pieces.",
+  "goals": [
+   "Dress right for Navratri and weddings",
+   "Know which kediya fits",
+   "Track warranty for watches"
+  ],
+  "frustrations": [
+   {
+    "text": "Kediya and chaniya choli sets for family confuse the cupboard",
+    "code": "C-21"
+   },
+   {
+    "text": "Warranty slips lost",
+    "code": "C-10"
+   },
+   {
+    "text": "Gujarati would help",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Keeps Navratri sets in a trunk",
+   "Takes photos for family"
+  ],
+  "quote": "\"Navratri set kahan hai, mujhe yaad nahi.\"",
+  "concept_reaction": {
+   "likes": [
+    "Photo entry"
+   ],
+   "dislikes": [
+    "English-only"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-08",
+   "C-10",
+   "C-21",
+   "C-30",
+   "C-31"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C54",
+  "segment": "S6",
+  "name": "Bijay Mohanty",
+  "age": 46,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Bhubaneswar",
+  "tier": "T2",
+  "state": "Odisha",
+  "languages": [
+   "Odia",
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Engineer at a power utility",
+  "income_band_inr_month": "1-1.3 lakh",
+  "household": "Lives with wife and daughter in Patia",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Unit 1 market",
+    "Pantaloons",
+    "tailor"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group only"
+  },
+  "routine": "Wears formal shirts; Rath Yatra and wedding season in traditional wear; tailor stitches office pants.",
+  "goals": [
+   "Know what needs replacing",
+   "Plan for Rath Yatra and weddings",
+   "Use Odia text"
+  ],
+  "frustrations": [
+   {
+    "text": "Condition: worn-out shirts",
+    "code": "C-12"
+   },
+   {
+    "text": "No clear view of purchases",
+    "code": "C-06"
+   },
+   {
+    "text": "Odia would help family use it",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Replaces shirts yearly",
+   "Keeps receipts in a folder"
+  ],
+  "quote": "\"I replace shirts every year; I want to know which.\"",
+  "concept_reaction": {
+   "likes": [
+    "Condition rating"
+   ],
+   "dislikes": [
+    "No Odia"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-06",
+   "C-12",
+   "C-21",
+   "C-26",
+   "C-30",
+   "C-36"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ }
+]

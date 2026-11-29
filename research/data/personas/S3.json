@@ -1,0 +1,770 @@
+[
+ {
+  "id": "P-C19",
+  "segment": "S3",
+  "name": "Varun Reddy",
+  "age": 28,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Hyderabad",
+  "tier": "T1",
+  "state": "Telangana",
+  "languages": [
+   "English",
+   "Telugu",
+   "Hindi"
+  ],
+  "occupation": "Mechanical engineer at an auto-parts firm",
+  "income_band_inr_month": "60-90k",
+  "household": "Lives with parents in Kukatpally",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Max",
+    "Pantaloons",
+    "Amazon sales"
+   ],
+   "monthly_spend_inr": "4-6k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "yes",
+   "condition": "grouped is fine, nothing to hide"
+  },
+  "routine": "Dresses on autopilot; buys on sales; never sure which shirt goes with which trouser.",
+  "goals": [
+   "Match colours without asking his sister",
+   "Stop buying and still having nothing",
+   "Know which clothes he wears least"
+  ],
+  "frustrations": [
+   {
+    "text": "I own forty shirts and wear six",
+    "code": "C-03"
+   },
+   {
+    "text": "Colours: I never know if brown and olive go",
+    "code": "C-23"
+   },
+   {
+    "text": "I forget what I bought in sales",
+    "code": "C-01"
+   }
+  ],
+  "behaviours": [
+   "Asks sister to approve outfits",
+   "Dresses by the \"same combo\" rule"
+  ],
+  "quote": "\"I own a lot, I wear a little. I just need a few good combos.\"",
+  "concept_reaction": {
+   "likes": [
+    "Outfit suggestions with reasons",
+    "Swap list"
+   ],
+   "dislikes": [
+    "Too many steps to add items"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-03",
+   "C-07",
+   "C-17",
+   "C-18",
+   "C-23",
+   "C-24"
+  ],
+  "interviewed": "IDI-05",
+  "synthetic": true
+ },
+ {
+  "id": "P-C20",
+  "segment": "S3",
+  "name": "Manish Dixit",
+  "age": 34,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Lucknow",
+  "tier": "T2",
+  "state": "Uttar Pradesh",
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "occupation": "School teacher",
+  "income_band_inr_month": "40-60k",
+  "household": "Joint family in Aliganj",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Hazratganj",
+    "Aminabad",
+    "Amazon festival sales",
+    "tailor"
+   ],
+   "monthly_spend_inr": "2-4k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "budget, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if grouped, anonymous and I can quit"
+  },
+  "routine": "Wears a school-appropriate shirt-trouser and keeps festive pieces aside; asks his wife's opinion.",
+  "goals": [
+   "Look neat without overspending",
+   "Remember what colours go",
+   "Use Hindi where possible"
+  ],
+  "frustrations": [
+   {
+    "text": "Having many shirts but none that fit the occasion",
+    "code": "C-04"
+   },
+   {
+    "text": "Hindi labels would let me use the app myself",
+    "code": "C-30"
+   },
+   {
+    "text": "Not sure which colour trousers match the shirt",
+    "code": "C-23"
+   }
+  ],
+  "behaviours": [
+   "Gets uniforms stitched at the tailor",
+   "Asks wife for colour opinion"
+  ],
+  "quote": "\"Samajh nahi aata kaunsa rang kiske saath. I need it explained.\"",
+  "concept_reaction": {
+   "likes": [
+    "Reasons for each look"
+   ],
+   "dislikes": [
+    "English-only text"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-03",
+   "C-04",
+   "C-18",
+   "C-19",
+   "C-23",
+   "C-30",
+   "C-31"
+  ],
+  "interviewed": "IDI-06",
+  "synthetic": true
+ },
+ {
+  "id": "P-C21",
+  "segment": "S3",
+  "name": "Gaurav Sethi",
+  "age": 26,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Delhi NCR",
+  "tier": "T1",
+  "state": "Delhi / Haryana",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Data analyst",
+  "income_band_inr_month": "70k-1 lakh",
+  "household": "Lives with roommates in Noida",
+  "wardrobe": {
+   "approx_items": 30,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Ajio",
+    "H&M",
+    "Zara"
+   ],
+   "monthly_spend_inr": "4-6k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "yes",
+   "condition": "group data fine; no AI training"
+  },
+  "routine": "Wears jeans and tees; panics before date nights and weddings.",
+  "goals": [
+   "Be confident for events",
+   "Understand my own style",
+   "Stop impulse buying"
+  ],
+  "frustrations": [
+   {
+    "text": "Dates and weddings need a different look and I improvise",
+    "code": "C-04"
+   },
+   {
+    "text": "Impulse buys: I forget what I already have",
+    "code": "C-02"
+   },
+   {
+    "text": "Never sure if patterns clash",
+    "code": "C-23"
+   }
+  ],
+  "behaviours": [
+   "Shops after bad days",
+   "Screenshots lookbooks"
+  ],
+  "quote": "\"Without a plan I just buy more of what I know.\"",
+  "concept_reaction": {
+   "likes": [
+    "Complete the look"
+   ],
+   "dislikes": [
+    "Needs fast wardrobe setup"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-04",
+   "C-08",
+   "C-16",
+   "C-23",
+   "C-24",
+   "C-37"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C22",
+  "segment": "S3",
+  "name": "Abhishek Kamath",
+  "age": 32,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Bengaluru",
+  "tier": "T1",
+  "state": "Karnataka",
+  "languages": [
+   "English",
+   "Kannada"
+  ],
+  "occupation": "QA lead at an IT firm",
+  "income_band_inr_month": "1-1.5 lakh",
+  "household": "Lives with spouse in HSR Layout",
+  "wardrobe": {
+   "approx_items": 45,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Ajio",
+    "Amazon",
+    "Decathlon"
+   ],
+   "monthly_spend_inr": "4-6k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "iOS",
+   "phone": "recent iPhone, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "privacy matters, but groups are fine"
+  },
+  "routine": "Wears tees to the office; keeps a few shirts for reviews; relies on spouse for colour sense.",
+  "goals": [
+   "Get a few reliable combinations",
+   "Know which clothes are worn out",
+   "Keep it quick"
+  ],
+  "frustrations": [
+   {
+    "text": "Spouse chooses my clothes; without her I am lost",
+    "code": "C-03"
+   },
+   {
+    "text": "Clothes wear out and I notice late",
+    "code": "C-12"
+   },
+   {
+    "text": "I do not know which colours work",
+    "code": "C-23"
+   }
+  ],
+  "behaviours": [
+   "Washes twice weekly",
+   "Buys the same brand repeatedly"
+  ],
+  "quote": "\"If it explains why, I can learn the pattern myself.\"",
+  "concept_reaction": {
+   "likes": [
+    "Explanation line",
+    "Condition spectrum"
+   ],
+   "dislikes": [
+    "Daily logging"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-03",
+   "C-12",
+   "C-13",
+   "C-15",
+   "C-18",
+   "C-23"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C23",
+  "segment": "S3",
+  "name": "Jithin Mathew",
+  "age": 29,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Kochi",
+  "tier": "T2",
+  "state": "Kerala",
+  "languages": [
+   "English",
+   "Malayalam"
+  ],
+  "occupation": "Hotel operations executive",
+  "income_band_inr_month": "40-60k",
+  "household": "Lives with parents in Edappally",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Lulu Mall",
+    "Myntra",
+    "local shops"
+   ],
+   "monthly_spend_inr": "3-4k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group data fine if I can leave"
+  },
+  "routine": "Uniform at work; dresses up for church and Onam; monsoon months mean quick-dry clothes.",
+  "goals": [
+   "Feel ready for church and Onam",
+   "Handle monsoon humidity with the right fabrics",
+   "Avoid duplicates"
+  ],
+  "frustrations": [
+   {
+    "text": "Monsoon wear is a separate wardrobe I forget to rotate",
+    "code": "C-22"
+   },
+   {
+    "text": "Onam outfits are bought late",
+    "code": "C-21"
+   },
+   {
+    "text": "Slow net in the hotel",
+    "code": "C-28"
+   }
+  ],
+  "behaviours": [
+   "Keeps monsoon clothes in a separate rack",
+   "Buys mundu and shirts at Onam"
+  ],
+  "quote": "\"Monsoon changes everything, I wish it knew.\"",
+  "concept_reaction": {
+   "likes": [
+    "Season filter"
+   ],
+   "dislikes": [
+    "Slow loading"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-03",
+   "C-11",
+   "C-19",
+   "C-21",
+   "C-22",
+   "C-28"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C24",
+  "segment": "S3",
+  "name": "Parth Joshi",
+  "age": 25,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Pune",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "English",
+   "Hindi",
+   "Marathi"
+  ],
+  "occupation": "Business analyst",
+  "income_band_inr_month": "60-80k",
+  "household": "Shares a flat in Viman Nagar",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 5
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Westside",
+    "Pantaloons"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "unconcerned",
+   "share_with_brands": "yes",
+   "condition": "happy to share grouped data"
+  },
+  "routine": "Office casuals; plans weekend trips; never knows what to wear for hill stations.",
+  "goals": [
+   "Pack quickly for trips",
+   "Know what combos work",
+   "Avoid repeating outfits at the office"
+  ],
+  "frustrations": [
+   {
+    "text": "Packing for trips: I overpack or forget",
+    "code": "C-03"
+   },
+   {
+    "text": "Cannot tell which items to combine",
+    "code": "C-23"
+   },
+   {
+    "text": "Would like to build outfits around one jacket",
+    "code": "C-24"
+   }
+  ],
+  "behaviours": [
+   "Uses Notes for packing lists",
+   "Buys on impulse before trips"
+  ],
+  "quote": "\"Pick a jacket and show me what goes with it.\"",
+  "concept_reaction": {
+   "likes": [
+    "Complete the look"
+   ],
+   "dislikes": [
+    "Needs more than one photo?"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-03",
+   "C-08",
+   "C-15",
+   "C-22",
+   "C-23",
+   "C-24"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C25",
+  "segment": "S3",
+  "name": "Saravanan P",
+  "age": 37,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Coimbatore",
+  "tier": "T2",
+  "state": "Tamil Nadu",
+  "languages": [
+   "Tamil",
+   "English"
+  ],
+  "occupation": "Supervisor at a textile mill",
+  "income_band_inr_month": "35-50k",
+  "household": "Joint family",
+  "wardrobe": {
+   "approx_items": 45,
+   "ethnic_pct": 20
+  },
+  "shopping": {
+   "channels": [
+    "Local shops",
+    "Pothys",
+    "Textile market"
+   ],
+   "monthly_spend_inr": "2-3k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "budget, 64 GB"
+  },
+  "privacy": {
+   "westin": "fundamentalist",
+   "share_with_brands": "no",
+   "condition": "I do not want my data used in other ways"
+  },
+  "routine": "Wears simple shirts and veshti for temple; textile eye for fabric but not for combos.",
+  "goals": [
+   "Match colours in formal wear",
+   "Keep clothes clean and ironed",
+   "Stay private"
+  ],
+  "frustrations": [
+   {
+    "text": "Not confident on colour combinations for formals",
+    "code": "C-23"
+   },
+   {
+    "text": "Tamil would make it easy",
+    "code": "C-30"
+   },
+   {
+    "text": "Never sure who sees my data",
+    "code": "C-14"
+   }
+  ],
+  "behaviours": [
+   "Buys cloth and stitches",
+   "Irons clothes weekly"
+  ],
+  "quote": "\"I know fabrics well, but not what goes with what.\"",
+  "concept_reaction": {
+   "likes": [
+    "Explanation line"
+   ],
+   "dislikes": [
+    "English-only",
+    "Data sharing"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-14",
+   "C-21",
+   "C-23",
+   "C-30",
+   "C-31",
+   "C-34"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C26",
+  "segment": "S3",
+  "name": "Kunal Vyas",
+  "age": 30,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Ahmedabad",
+  "tier": "T1",
+  "state": "Gujarat",
+  "languages": [
+   "Gujarati",
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Accountant at a mid-size firm",
+  "income_band_inr_month": "50-70k",
+  "household": "Joint family in Navrangpura",
+  "wardrobe": {
+   "approx_items": 40,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Pantaloons",
+    "local stores",
+    "Amazon sales"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if anonymous"
+  },
+  "routine": "Wears conservative formals; changes to a kurta for Navratri; relies on family for opinions.",
+  "goals": [
+   "Match formals",
+   "Get a good Navratri outfit",
+   "Control spending"
+  ],
+  "frustrations": [
+   {
+    "text": "Cupboard overflows; I buy again",
+    "code": "C-01"
+   },
+   {
+    "text": "Navratri: kediya and chaniya choli decisions for family",
+    "code": "C-21"
+   },
+   {
+    "text": "Not clear how to use more than basic features",
+    "code": "C-07"
+   }
+  ],
+  "behaviours": [
+   "Keeps a Navratri shelf",
+   "Calls tailor for fittings"
+  ],
+  "quote": "\"Mera cupboard bhara hai, par samajh nahi aata kya pehnu.\"",
+  "concept_reaction": {
+   "likes": [
+    "Wardrobe grid"
+   ],
+   "dislikes": [
+    "Slow setup"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-01",
+   "C-06",
+   "C-07",
+   "C-15",
+   "C-21",
+   "C-30"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C27",
+  "segment": "S3",
+  "name": "Lokesh Soni",
+  "age": 27,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Jaipur",
+  "tier": "T2",
+  "state": "Rajasthan",
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Call-centre team lead",
+  "income_band_inr_month": "30-45k",
+  "household": "Lives with parents in Mansarovar",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Johari Bazaar",
+    "Myntra",
+    "Meesho"
+   ],
+   "monthly_spend_inr": "2-3k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "budget, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group only"
+  },
+  "routine": "Wears casual shirts to work; one party outfit; borrows from cousins for weddings.",
+  "goals": [
+   "Look good in few clothes",
+   "Be ready for wedding season",
+   "Keep track of borrowed items"
+  ],
+  "frustrations": [
+   {
+    "text": "Borrowed clothes are not in my wardrobe and I forget returns",
+    "code": "C-34"
+   },
+   {
+    "text": "Low storage means I skip apps",
+    "code": "C-19"
+   },
+   {
+    "text": "Wedding invites: I improvise",
+    "code": "C-04"
+   }
+  ],
+  "behaviours": [
+   "Borrows from cousins",
+   "Uses Meesho for basics"
+  ],
+  "quote": "\"Borrowed shirts, own shirts, all mixed up.\"",
+  "concept_reaction": {
+   "likes": [
+    "Simple wardrobe grid"
+   ],
+   "dislikes": [
+    "Heavy app"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-03",
+   "C-04",
+   "C-19",
+   "C-21",
+   "C-28",
+   "C-34"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ }
+]

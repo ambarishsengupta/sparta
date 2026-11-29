@@ -1,0 +1,784 @@
+[
+ {
+  "id": "P-C01",
+  "segment": "S1",
+  "name": "Vikram Hegde",
+  "age": 20,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Bengaluru",
+  "tier": "T1",
+  "state": "Karnataka",
+  "languages": [
+   "English",
+   "Hindi",
+   "Kannada"
+  ],
+  "occupation": "Third-year engineering student",
+  "income_band_inr_month": "under 10k (pocket money plus tuition)",
+  "household": "Lives in a PG with two roommates; parents in Mysuru",
+  "wardrobe": {
+   "approx_items": 38,
+   "ethnic_pct": 5
+  },
+  "shopping": {
+   "channels": [
+    "Myntra sale days",
+    "Decathlon",
+    "Brigade Road shops"
+   ],
+   "monthly_spend_inr": "1.5-3k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 64 GB, always full"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "fine if it is grouped and no one calls me"
+  },
+  "routine": "Wears the same four tees and two jeans on rotation; raids roommates for anything formal before placements.",
+  "goals": [
+   "See all my clothes in one place",
+   "Stop buying near-identical black tees",
+   "Dress right for placement interviews"
+  ],
+  "frustrations": [
+   {
+    "text": "Cannot remember what I already own when a sale starts",
+    "code": "C-02"
+   },
+   {
+    "text": "Typing every item into an app sounds like homework",
+    "code": "C-07"
+   },
+   {
+    "text": "Phone storage is full, so I avoid new apps",
+    "code": "C-19"
+   }
+  ],
+  "behaviours": [
+   "Screenshots sale items to a Notes folder",
+   "Signs in everywhere with Google"
+  ],
+  "quote": "\"I buy a black tee every sale and then find three at home.\"",
+  "concept_reaction": {
+   "likes": [
+    "Seed catalogue so the wardrobe is not empty",
+    "Complete the look for the one good shirt"
+   ],
+   "dislikes": [
+    "Another app taking storage"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-02",
+   "C-06",
+   "C-07",
+   "C-08",
+   "C-11",
+   "C-19",
+   "C-20",
+   "C-24"
+  ],
+  "interviewed": "IDI-01",
+  "synthetic": true
+ },
+ {
+  "id": "P-C02",
+  "segment": "S1",
+  "name": "Mohit Patidar",
+  "age": 22,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Indore",
+  "tier": "T2",
+  "state": "Madhya Pradesh",
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "occupation": "B.Com final-year student, works weekends at a mobile shop",
+  "income_band_inr_month": "10-15k",
+  "household": "Joint family; parents run a kirana store",
+  "wardrobe": {
+   "approx_items": 30,
+   "ethnic_pct": 10
+  },
+  "shopping": {
+   "channels": [
+    "local market",
+    "Meesho",
+    "Ajio on discounts"
+   ],
+   "monthly_spend_inr": "1-2k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "budget, 32 GB, patchy mobile data"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "only if my number is never shared"
+  },
+  "routine": "Folds clothes into a shelf; picks the \"good shirt\" for college events and mixes the rest by habit.",
+  "goals": [
+   "Look put together for interviews",
+   "Spend within a small budget",
+   "Not be embarrassed at cousins' weddings"
+  ],
+  "frustrations": [
+   {
+    "text": "Photo upload is slow on my phone and data",
+    "code": "C-28"
+   },
+   {
+    "text": "Most of my clothes have no bill; the local shop gives none",
+    "code": "C-09"
+   },
+   {
+    "text": "Hindi would be easier than English for me",
+    "code": "C-30"
+   }
+  ],
+  "behaviours": [
+   "Compares prices across Meesho and Ajio",
+   "Asks seniors what to wear"
+  ],
+  "quote": "\"Phone storage is full and net is slow, so anything heavy I just skip.\"",
+  "concept_reaction": {
+   "likes": [
+    "Wardrobe grid is clear"
+   ],
+   "dislikes": [
+    "Slow photo upload on my data plan",
+    "English-only text"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-06",
+   "C-07",
+   "C-09",
+   "C-11",
+   "C-19",
+   "C-27",
+   "C-28",
+   "C-30",
+   "C-31"
+  ],
+  "interviewed": "IDI-02",
+  "synthetic": true
+ },
+ {
+  "id": "P-C03",
+  "segment": "S1",
+  "name": "Rishabh Mehra",
+  "age": 19,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Mumbai",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "English",
+   "Hindi",
+   "Marathi"
+  ],
+  "occupation": "First-year commerce student",
+  "income_band_inr_month": "under 10k",
+  "household": "Family flat in Borivali; commutes by local train",
+  "wardrobe": {
+   "approx_items": 42,
+   "ethnic_pct": 5
+  },
+  "shopping": {
+   "channels": [
+    "Westside",
+    "Zudio",
+    "Fashion Street"
+   ],
+   "monthly_spend_inr": "2-3k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "unconcerned",
+   "share_with_brands": "yes",
+   "condition": "I do not mind, everyone has my data already"
+  },
+  "routine": "Dresses for the train and for college; keeps one \"nice\" outfit unwashed for dates and events.",
+  "goals": [
+   "Have an outfit ready without thinking",
+   "Track pocket-money spend",
+   "Look current"
+  ],
+  "frustrations": [
+   {
+    "text": "Monsoon ruins what I planned to wear",
+    "code": "C-22"
+   },
+   {
+    "text": "I only decide the outfit while standing at the cupboard",
+    "code": "C-03"
+   },
+   {
+    "text": "Forget what I wore last week to the same group",
+    "code": "C-13"
+   }
+  ],
+  "behaviours": [
+   "Follows reel creators for ideas",
+   "Re-wears the same two outfits for weeks"
+  ],
+  "quote": "\"Rains decide my outfit half the time.\"",
+  "concept_reaction": {
+   "likes": [
+    "Season-aware suggestions",
+    "Reasons for each outfit"
+   ],
+   "dislikes": [
+    "Being asked to log what I wore"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-03",
+   "C-06",
+   "C-13",
+   "C-15",
+   "C-18",
+   "C-22",
+   "C-37"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C04",
+  "segment": "S1",
+  "name": "Sai Teja Reddy",
+  "age": 23,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Hyderabad",
+  "tier": "T1",
+  "state": "Telangana",
+  "languages": [
+   "English",
+   "Telugu",
+   "Hindi"
+  ],
+  "occupation": "Junior software developer, first job",
+  "income_band_inr_month": "40-60k",
+  "household": "Shares a flat with two colleagues",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Ajio",
+    "Amazon",
+    "mall stores on salary week"
+   ],
+   "monthly_spend_inr": "3-5k",
+   "payment": "UPI, credit card"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "flagship, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group data only; no individual targeting"
+  },
+  "routine": "Office-casual three days, hoodie the rest; buys in bulk when salary lands and then forgets what he bought.",
+  "goals": [
+   "Dress better for the office without effort",
+   "Know what to buy next",
+   "Avoid returns"
+  ],
+  "frustrations": [
+   {
+    "text": "I bought two similar shirts in one sale and returned neither",
+    "code": "C-02"
+   },
+   {
+    "text": "Returns need the order screen, which I cannot find later",
+    "code": "C-10"
+   },
+   {
+    "text": "Colours: I never know if olive and brown work",
+    "code": "C-23"
+   }
+  ],
+  "behaviours": [
+   "Uses a Notes list for things to buy",
+   "Takes order screenshots"
+  ],
+  "quote": "\"Show me what single shirt fills the gap.\"",
+  "concept_reaction": {
+   "likes": [
+    "Wardrobe unlock suggestions",
+    "Wishlist with month budget"
+   ],
+   "dislikes": [
+    "Locked sharing without a leave option"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-09",
+   "C-10",
+   "C-11",
+   "C-20",
+   "C-23",
+   "C-25"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C05",
+  "segment": "S1",
+  "name": "Arjun Selvam",
+  "age": 21,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Chennai",
+  "tier": "T1",
+  "state": "Tamil Nadu",
+  "languages": [
+   "English",
+   "Tamil"
+  ],
+  "occupation": "Final-year design student",
+  "income_band_inr_month": "under 10k",
+  "household": "Lives with parents in Adyar",
+  "wardrobe": {
+   "approx_items": 30,
+   "ethnic_pct": 10
+  },
+  "shopping": {
+   "channels": [
+    "Pondy Bazaar",
+    "Zudio",
+    "Instagram brands"
+   ],
+   "monthly_spend_inr": "1.5-3k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "iOS",
+   "phone": "older iPhone, 128 GB"
+  },
+  "privacy": {
+   "westin": "fundamentalist",
+   "share_with_brands": "no",
+   "condition": "I do not want brands looking at my wardrobe even grouped"
+  },
+  "routine": "Curates a deliberate look; thrifts and alters; thinks about outfits as colour stories.",
+  "goals": [
+   "See colour balance across the wardrobe",
+   "Plan purchases around thrift runs",
+   "Keep control of my data"
+  ],
+  "frustrations": [
+   {
+    "text": "Free apps usually sell data and then call me",
+    "code": "C-14"
+   },
+   {
+    "text": "AI suggestions with no reason feel random",
+    "code": "C-18"
+   },
+   {
+    "text": "Cannot tag thrifted unbranded pieces properly",
+    "code": "C-31"
+   }
+  ],
+  "behaviours": [
+   "Maintains a Pinterest board",
+   "Deletes apps that ask for contacts"
+  ],
+  "quote": "\"If it trains an AI on my wardrobe, I am out.\"",
+  "concept_reaction": {
+   "likes": [
+    "Explanation line on each outfit",
+    "Leave the pilot button"
+   ],
+   "dislikes": [
+    "Locked sharing"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-14",
+   "C-16",
+   "C-18",
+   "C-23",
+   "C-26",
+   "C-31",
+   "C-37"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C06",
+  "segment": "S1",
+  "name": "Ayush Tiwari",
+  "age": 19,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Lucknow",
+  "tier": "T2",
+  "state": "Uttar Pradesh",
+  "languages": [
+   "Hindi",
+   "English"
+  ],
+  "occupation": "Second-year B.Sc. student",
+  "income_band_inr_month": "under 10k",
+  "household": "Lives with parents; elder brother hands down clothes",
+  "wardrobe": {
+   "approx_items": 30,
+   "ethnic_pct": 25
+  },
+  "shopping": {
+   "channels": [
+    "Hazratganj",
+    "Aminabad market",
+    "Flipkart"
+   ],
+   "monthly_spend_inr": "1-2k",
+   "payment": "UPI, cash"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "budget, 32 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if it is optional and I can leave"
+  },
+  "routine": "Wears elder brother's hand-me-downs and a few fresh buys; saves the kurta for functions.",
+  "goals": [
+   "Know which shirts still fit",
+   "Plan for cousin's wedding",
+   "Spend less"
+  ],
+  "frustrations": [
+   {
+    "text": "Hand-me-downs and market clothes have no brand or bill",
+    "code": "C-31"
+   },
+   {
+    "text": "My friends cannot join me because it is by invitation",
+    "code": "C-32"
+   },
+   {
+    "text": "The app should work when the net drops",
+    "code": "C-28"
+   }
+  ],
+  "behaviours": [
+   "Borrows from friends before weddings",
+   "Washes on Sundays only"
+  ],
+  "quote": "\"Half my cupboard has no tags, how will an app know?\"",
+  "concept_reaction": {
+   "likes": [
+    "Manual form for untagged items"
+   ],
+   "dislikes": [
+    "Invitation wall for friends"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-06",
+   "C-19",
+   "C-21",
+   "C-28",
+   "C-31",
+   "C-32",
+   "C-34"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C07",
+  "segment": "S1",
+  "name": "Bikram Das",
+  "age": 22,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Guwahati",
+  "tier": "T2",
+  "state": "Assam",
+  "languages": [
+   "English",
+   "Assamese",
+   "Hindi"
+  ],
+  "occupation": "MBA aspirant, tutors part-time",
+  "income_band_inr_month": "10-15k",
+  "household": "Family home in Beltola",
+  "wardrobe": {
+   "approx_items": 34,
+   "ethnic_pct": 15
+  },
+  "shopping": {
+   "channels": [
+    "Pan Bazaar",
+    "Fancy Bazar",
+    "Ajio",
+    "Flipkart"
+   ],
+   "monthly_spend_inr": "1-2k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "anonymous only"
+  },
+  "routine": "Mixes college wear with ethnic pieces for Bihu; thinks about interview outfits for coaching institutes.",
+  "goals": [
+   "Look sharp for interview season",
+   "Not buy duplicates",
+   "Have a Bihu outfit planned"
+  ],
+  "frustrations": [
+   {
+    "text": "Climate is humid, so choosing fabrics is guesswork",
+    "code": "C-22"
+   },
+   {
+    "text": "Festive clothes are used once or twice a year and forgotten",
+    "code": "C-01"
+   },
+   {
+    "text": "Online sizes are inconsistent so returns are common",
+    "code": "C-10"
+   }
+  ],
+  "behaviours": [
+   "Orders two sizes and returns one",
+   "Keeps bills in a plastic folder"
+  ],
+  "quote": "\"I forget the festive stuff until the day before.\"",
+  "concept_reaction": {
+   "likes": [
+    "Season filter",
+    "Wishlist by month"
+   ],
+   "dislikes": [
+    "Too many fields on item form"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-01",
+   "C-07",
+   "C-10",
+   "C-11",
+   "C-21",
+   "C-22"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C08",
+  "segment": "S1",
+  "name": "Subham Panda",
+  "age": 24,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Bhubaneswar",
+  "tier": "T2",
+  "state": "Odisha",
+  "languages": [
+   "English",
+   "Odia",
+   "Hindi"
+  ],
+  "occupation": "Management intern at a bank",
+  "income_band_inr_month": "20-30k",
+  "household": "Shares a rented flat",
+  "wardrobe": {
+   "approx_items": 30,
+   "ethnic_pct": 10
+  },
+  "shopping": {
+   "channels": [
+    "Ajio",
+    "Myntra",
+    "Unit 4 mall"
+   ],
+   "monthly_spend_inr": "2-3k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "yes",
+   "condition": "grouped data fine; tell me who sees it"
+  },
+  "routine": "Wears formal shirts and chinos to the office; treats weekends as laundry and re-wear days.",
+  "goals": [
+   "Build a small formal wardrobe on a stipend",
+   "Not overspend",
+   "Get a reason for outfit choices"
+  ],
+  "frustrations": [
+   {
+    "text": "Entry takes too long, I give up after five items",
+    "code": "C-07"
+   },
+   {
+    "text": "I only trust a suggestion if it explains itself",
+    "code": "C-18"
+   },
+   {
+    "text": "No place to keep the receipt of a gift shirt",
+    "code": "C-09"
+   }
+  ],
+  "behaviours": [
+   "Compares three apps before buying",
+   "Keeps SMS receipts unread"
+  ],
+  "quote": "\"If setup is long I will not do it twice.\"",
+  "concept_reaction": {
+   "likes": [
+    "Photo plus receipt scan",
+    "Clear reasons"
+   ],
+   "dislikes": [
+    "Setup length"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-06",
+   "C-07",
+   "C-08",
+   "C-09",
+   "C-15",
+   "C-18"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C09",
+  "segment": "S1",
+  "name": "Tanmay Arora",
+  "age": 20,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Delhi NCR",
+  "tier": "T1",
+  "state": "Delhi / Haryana",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Second-year B.A. student at DU",
+  "income_band_inr_month": "under 10k",
+  "household": "Parents' flat in Rohini; commutes by Metro",
+  "wardrobe": {
+   "approx_items": 35,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Sarojini Nagar",
+    "Lajpat Nagar",
+    "Myntra"
+   ],
+   "monthly_spend_inr": "2-3k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 64 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "I want to export and delete it myself"
+  },
+  "routine": "Thrifts for variety and sells old clothes to friends; winters need layering decisions.",
+  "goals": [
+   "Not run out of good outfits across fests",
+   "Keep track of thrift finds",
+   "Sell what I do not wear"
+  ],
+  "frustrations": [
+   {
+    "text": "Winter layering decisions are ad hoc",
+    "code": "C-22"
+   },
+   {
+    "text": "Wants to resell old shirts and has no place to list them",
+    "code": "C-33"
+   },
+   {
+    "text": "Data export and delete should be one tap",
+    "code": "C-26"
+   }
+  ],
+  "behaviours": [
+   "Sells on Instagram to friends",
+   "Screenshots outfit ideas"
+  ],
+  "quote": "\"Let me list what I want to sell from my own wardrobe.\"",
+  "concept_reaction": {
+   "likes": [
+    "Archive as sold or donated",
+    "Export all my data"
+   ],
+   "dislikes": [
+    "No resale in app"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-13",
+   "C-20",
+   "C-22",
+   "C-26",
+   "C-33",
+   "C-37"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ }
+]

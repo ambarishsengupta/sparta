@@ -1,0 +1,1465 @@
+[
+ {
+  "id": "BO-1",
+  "statement": "Build a real wardrobe, purchase and wishlist dataset, with users informed and consenting, through organic app use.",
+  "source_doc": "BRD",
+  "source_section": "3",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: course and pilot objective set by the product owner (BRD section 3; ANCP D1 charter).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "BO-2",
+  "statement": "Prove that this dataset produces vendor insights that are useful (see section 11).",
+  "source_doc": "BRD",
+  "source_section": "3",
+  "priority": "",
+  "frs": [],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BO-3",
+  "statement": "Sign up at least one vendor during the pilot as proof of commercial interest.",
+  "source_doc": "BRD",
+  "source_section": "3",
+  "priority": "",
+  "frs": [],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BO-4",
+  "statement": "Provide a free, useful consumer product that people keep using.",
+  "source_doc": "BRD",
+  "source_section": "3",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BO-5",
+  "statement": "Create a clean base (data model, consent records, open-source code) that later AI features and a native app can build on.",
+  "source_doc": "BRD",
+  "source_section": "3",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: course and pilot objective set by the product owner (BRD section 3).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "BO-6",
+  "statement": "Offer outfit recommendations from an engine that is built and tested before the pilot on public data and style rules, and measure whether users accept its suggestions.",
+  "source_doc": "BRD",
+  "source_section": "3",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-01",
+  "statement": "Users can sign up and sign in with email or Google, and declare they are 18 or over. Apple sign-in is planned after the pilot.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-1",
+   "FR-2"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-02",
+  "statement": "Users can see and organise their whole wardrobe: browse, filter by any attribute and sort by the main ones, custom tags and collections, favourites, a user-set \"never worn\" flag, and archive status (sold, donated, discarded or lost).",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-10",
+   "FR-11",
+   "FR-12",
+   "FR-13",
+   "FR-14",
+   "FR-15",
+   "FR-16",
+   "FR-17",
+   "FR-27"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-03",
+  "statement": "Users can add items from a seed catalogue of popular items, so a new user is not facing an empty wardrobe.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-7",
+   "FR-21"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-04",
+  "statement": "Users can add items that are not in the catalogue by manual entry.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-22",
+   "FR-29"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-05",
+  "statement": "Users can add an item by photo upload, with automatic background removal.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-23"
+  ],
+  "driver": "User",
+  "note": "Partially supports: photo entry is liked, but low-storage budget phones and poor light make it slow for some (C-19, C-28).",
+  "fit": "Partially supports"
+ },
+ {
+  "id": "BR-06",
+  "statement": "Users can add purchases from a receipt scan, with OCR extracting items, price, date and store.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-25",
+   "FR-40",
+   "FR-41",
+   "FR-42",
+   "FR-43",
+   "FR-44",
+   "FR-45"
+  ],
+  "driver": "User",
+  "note": "Partially supports: receipt scan is welcomed, but most receipts arrive as SMS, WhatsApp or email, which are out of scope (C-09, C-35).",
+  "fit": "Partially supports"
+ },
+ {
+  "id": "BR-07",
+  "statement": "Users can look up an item by barcode or catalogue search.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Could",
+  "frs": [
+   "FR-26"
+  ],
+  "driver": "User",
+  "note": "Partially supports: barcode lookup is rarely used because most Indian clothing has no scannable barcode on the tag users keep (C-31).",
+  "fit": "Partially supports"
+ },
+ {
+  "id": "BR-08",
+  "statement": "Users can record when, where and for how much they bought an item, and attach receipts.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-30",
+   "FR-31",
+   "FR-32",
+   "FR-44"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-09",
+  "statement": "Users can keep a wishlist and plan future purchases.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-34",
+   "FR-35",
+   "FR-36"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-10",
+  "statement": "Users can build, save and plan outfits from items they own.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-50",
+   "FR-51",
+   "FR-55"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-11",
+  "statement": "Users receive up to three outfit suggestions for an occasion and season, made from their own wardrobe by the recommendation engine (section 7.5).",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-6",
+   "FR-52",
+   "FR-53",
+   "FR-54"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-12",
+  "statement": "Prices display in the original currency, with display conversion where available.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-6",
+   "FR-33"
+  ],
+  "driver": "Mixed",
+  "note": "Partially supports: only a few users travel or shop in another currency (C-29); INR display covers most.",
+  "fit": "Partially supports"
+ },
+ {
+  "id": "BR-13",
+  "statement": "The app is usable on a phone browser and installable as a PWA.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-14",
+  "statement": "Users can rate each item's condition themselves on a 0 to 100 scale (0 = brand new, 100 = falling apart). Vendors see condition as a spectrum of bands, not raw scores.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-14",
+   "FR-18",
+   "FR-19",
+   "FR-20",
+   "FR-76",
+   "FR-84"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-15",
+  "statement": "Logging \"what I wore today\" is available but completely optional. The app never prompts, reminds or rewards it, and no wear counts are kept or aggregated, because a log is not a reliable measure of wear.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Could",
+  "frs": [
+   "FR-56",
+   "FR-57",
+   "FR-84"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-16",
+  "statement": "The pilot is open by invitation only. Sign-up works only for invited email addresses, and the app can be used only by users who declare a country on the supported list (initially India) at onboarding.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-8",
+   "FR-9"
+  ],
+  "driver": "Constraint",
+  "note": "Constraint: no legal expert on the team, so the pilot is invitation-only (BRD section 8 Legal expertise; BR-16). Research adds a tension: C-32 (men want to invite friends).",
+  "fit": "Tension (accepted)"
+ },
+ {
+  "id": "BR-17",
+  "statement": "At sign-up users accept the Terms of Use and the Privacy Policy. Acceptance is recorded with the version and time.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-68"
+  ],
+  "driver": "Constraint",
+  "note": "Constraint: terms and privacy acceptance is a legal-pack requirement (legal/TERMS-OF-USE.md, legal/PRIVACY-POLICY.md; BRD section 9).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "BR-20",
+  "statement": "Pilot: on first login each user sees a pop-up explaining that the pilot is a free 3-month study and that anonymised, aggregated data from all participants is shared with vendors. The user must accept it to use the app. The wording follows the Privacy Policy (legal/PRIVACY-POLICY.md).",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-3",
+   "FR-4",
+   "FR-60"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-21",
+  "statement": "Pilot: the pop-up states plainly who runs the pilot, what is shared with vendors and what they can and cannot see, that no data is used to train AI models, the pilot length (3 months) and how to leave, and links to the Privacy Policy, which sets out in full what is collected and how long data is kept. The acceptance is recorded with a timestamp and the notice version.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-3",
+   "FR-5",
+   "FR-65",
+   "FR-67"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-22",
+  "statement": "Pilot: the sharing setting is visible in settings but greyed out and locked on, with an info tooltip explaining that the pilot is a study that needs anonymised data from its participants and that the shipped product will let users disable sharing. A prominent Leave the pilot button deletes the user's account and data at any time, with no reason needed and no penalty.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-61",
+   "FR-63",
+   "FR-66"
+  ],
+  "driver": "Mixed",
+  "note": "Tension: some participants dislike sharing being locked on during the pilot (C-14, C-16). Accepted because the pilot is a study that needs everyone's anonymised data (BRD 7.2; DL-04). Leave the pilot is the exit.",
+  "fit": "Tension (accepted)"
+ },
+ {
+  "id": "BR-23",
+  "statement": "Shipped product: users can disable sharing of anonymised data in settings. The default state (on or off) is decided before launch; see open item OI-1.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-24",
+  "statement": "Users can export their data and delete their account and data at any time, in both the pilot and the shipped product.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-62",
+   "FR-63",
+   "FR-64",
+   "FR-66",
+   "FR-69"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-25",
+  "statement": "Vendors never see individual users, wardrobes, receipts or purchase records.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-71",
+   "FR-83"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-26",
+  "statement": "Vendor outputs show a segment only when at least 10 contributing users are in it during the pilot, and at least 50 in the shipped product.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-80",
+   "FR-82",
+   "FR-87"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-27",
+  "statement": "The system collects only the personal data it needs, and keeps images and receipts out of any shared dataset.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-46",
+   "FR-83"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-28",
+  "statement": "The pilot does not use participant data to train AI or machine-learning models. Any new purpose needs a new notice and a new acceptance.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-5"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-29",
+  "statement": "Receipt scanning keeps only store, date, currency and item lines. Card numbers, emails, phone numbers and loyalty numbers are masked, address lines are dropped, raw scan text is never stored, and reading results are deleted after 7 days.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-47"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-30",
+  "statement": "A vendor can sign in to a read-only aggregate dashboard showing the ownership mix by category, colour family, fit and brand, plus purchase and wishlist trends over time.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-70",
+   "FR-71",
+   "FR-72",
+   "FR-73",
+   "FR-74"
+  ],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-31",
+  "statement": "A vendor can see gaps (segments with high wishlist demand and low ownership) and receive a gap and demand insights report. A monthly report is acceptable for the pilot.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-75",
+   "FR-78",
+   "FR-79",
+   "FR-81"
+  ],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-32",
+  "statement": "A vendor can upload a product feed so their items appear in the catalogue.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-90",
+   "FR-91",
+   "FR-92",
+   "FR-93"
+  ],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-33",
+  "statement": "Vendor data views respect the minimum group size and use only data from pilot participants who accepted the notice (BR-20) or, in the shipped product, users who have sharing on (BR-23).",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-80",
+   "FR-83"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-34",
+  "statement": "Vendor views can be filtered by size, season, price band or region, one filter at a time, where group sizes allow.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-77",
+   "FR-85"
+  ],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-35",
+  "statement": "Vendor queries are logged and rate limited, to detect and prevent attempts to single out a participant.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-88"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-36",
+  "statement": "A vendor must accept the Vendor Pilot Agreement (legal/VENDOR-PILOT-AGREEMENT.md) before first use. Acceptance is recorded.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-95",
+   "FR-94"
+  ],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-40",
+  "statement": "All wardrobe data uses one fixed taxonomy (category, colour, fit, material, brand, size) so aggregates are consistent.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-22",
+   "FR-28",
+   "FR-29",
+   "FR-29a",
+   "FR-87",
+   "FR-102"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-41",
+  "statement": "The seed catalogue is built from public storefront data under the data-sourcing rules in section 9.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-24",
+   "FR-100",
+   "FR-101",
+   "FR-103",
+   "FR-104"
+  ],
+  "driver": "Constraint",
+  "note": "Constraint: seed catalogue follows the data-sourcing rules (BRD section 9; legal/DATA-SOURCING-POLICY.md).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "BR-42",
+  "statement": "The system runs within a free or very low-cost hosting budget (see section 8).",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: free or under about USD 20 a month hosting (BRD section 8 Budget; DL-12).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "BR-43",
+  "statement": "The codebase is open source under GPL-3.0, with no secrets or personal data in the repository.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: GPL-3.0 open-source release chosen by the product owner (BRD 4.1; LICENSE).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "BR-44",
+  "statement": "The pilot records usage events needed to measure the success criteria in section 11.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-86"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-45",
+  "statement": "When the pilot ends, participants are told in advance in the app and by email and can export their data. The team then either closes the pilot and, within 30 days, deletes all participants' data, including usage events, and the vendor query log, or asks each participant to accept a new notice and deletes the data of everyone who does not. This follows the Privacy Policy, section 7.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-69"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-50",
+  "statement": "The engine recommends outfits only from the user's own active items. Every suggestion fits the chosen occasion and season and has the required pieces (top, bottom, footwear). Colour, pattern, layering and footwear matching are scored so that the best-matched outfits come first. Each suggestion states in one line why it was chosen.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-52",
+   "FR-59"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-51",
+  "statement": "When a user adds an item by photo, the app suggests a category and sub-type from the picture. It is only a suggestion: the user confirms or changes it, and the app works the same way when no suggestion is made.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-23a"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-52",
+  "statement": "The engine and its image model are built and tested before the pilot opens, using public data and photos owned by the team. No participant data is used to train, tune or personalise any machine-learning model during the pilot (BR-28). The team may still adjust the style rules and ranking weights by hand after reading overall accept and reject counts.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-58"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-53",
+  "statement": "Users stay in control: they can accept, swap or reject any suggestion, and the same wardrobe, occasion and date always give the same suggestions.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-53",
+   "FR-58"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-54",
+  "statement": "The quality of the engine is checked before the pilot opens (section 11) and measured during it from the suggestion accept and reject events (BR-44).",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-55",
+  "statement": "The engine runs within the free hosting budget (BR-42): suggestions are ranked in the user's browser, and the image model runs in the existing worker.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-59"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-56",
+  "statement": "The engine has a learned layer built offline from public data: a garment model trained on H&M photographs, a look embedding from the same model, a pairing prior from H&M purchases, and a list of common combinations from H&M purchases for Wardrobe unlock. The learned layer only orders outfits that already pass the hard rules (occasion, season, required pieces); it never admits one. Each of the four learned parts (garment model version 2, look embedding in swap order, pairing prior, H&M unlock list) has its own switch (FDD FR-59c), and with all four off the engine works from the rules alone and Wardrobe unlock uses a fallback list written by the style specialist.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-59c"
+  ],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-57",
+  "statement": "Complete the look. From any item in the wardrobe, the user can ask for outfits built around that item and receives up to three, with the same rules, reasons and accept, swap and reject choices as BR-50 and BR-53.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-59a"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-58",
+  "statement": "Wardrobe unlock. The app shows up to three items (a sub-type and a colour family, from a fixed list of common menswear combinations written by the style specialist, or drawn from H&M purchases if that list is switched on) that would create the most new valid outfits from the user's wardrobe, and lets the user add any of them to the wishlist in one tap. It uses attributes only: no product photograph, price or store. A wishlist entry made this way is marked as coming from Wardrobe unlock and is left out of every vendor wishlist figure and gap score (BR-30, BR-31), so the app's own suggestions do not create vendor demand signals; such entries are counted in an analytics event (BR-44).",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Should",
+  "frs": [
+   "FR-59b"
+  ],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "BR-59",
+  "statement": "H&M photographs, purchase lines, customer IDs and article IDs are used only offline, on team machines, to train and test models. They are not committed, not stored in the database, storage or worker image, not shown to users or vendors, and not redistributed. Only trained model files and small aggregated tables with no row about a person or an article go into the product, and only after the data-licence check in OI-5.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [
+   "FR-59b"
+  ],
+  "driver": "Constraint",
+  "note": "Constraint: H&M competition rules allow non-commercial research use only (BRD section 9 Engine training data; OI-5).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "BR-60",
+  "statement": "Each learned part must earn its place before the pilot opens: the pairing prior must beat chance on a time-based holdout of H&M purchases with an overall AUC of at least 0.60 (FDD section 14.4), and the H&M-trained garment model must do at least as well as the Fashion-MNIST one on photos of team-owned garments (the test in FDD section 14.4). A part that does not is switched off or dropped.",
+  "source_doc": "BRD",
+  "source_section": "7",
+  "priority": "Must",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: pre-launch quality gate set by the team (BRD section 11; FDD 14.4).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "DL-01",
+  "statement": "Men only, adults only, English only; the pilot is by invitation in supported countries (initially India); a wider or global launch comes after a professional review",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "Tension: English-only is a barrier for Tier 2 users who think in Hindi or a regional language (C-30). Accepted: BRD 4.2 and 8 (English only).",
+  "fit": "Tension (accepted)"
+ },
+ {
+  "id": "DL-02",
+  "statement": "Web app (PWA) first",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "DL-03",
+  "statement": "Pilot: acceptance of the first-login anonymised-data notice is required to use the app; sharing can be turned off after the 3-month pilot",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "DL-04",
+  "statement": "Pilot: sharing setting shown greyed out and locked on, with explanatory tooltip; leaving is by deleting the account",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "Tension: locked-on sharing raises privacy objections (C-14). Accepted: see BR-22.",
+  "fit": "Tension (accepted)"
+ },
+ {
+  "id": "DL-05",
+  "statement": "Shipped product: users can disable sharing; default state still open (OI-1)",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: decision of the product owner recorded in the BRD decisions log (BRD section 14).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "DL-06",
+  "statement": "Aggregation only; minimum group of 10 in the pilot and 50 in the shipped product",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "DL-07",
+  "statement": "Seed catalogue from public storefront data, plus user-added items",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: decision of the product owner recorded in the BRD decisions log (BRD section 14).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "DL-08",
+  "statement": "Vendor pilot receives dashboard, gap report and feed upload",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "DL-09",
+  "statement": "Outfit recommendations from a recommendation engine: team-curated style rules decide what is allowed, a ranking step orders it, and an image model trained on public Fashion-MNIST data helps with photo items",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "DL-10",
+  "statement": "The engine is built before the pilot on public data; no participant data trains, tunes or personalises any machine-learning model in the pilot",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "DL-11",
+  "statement": "Engine models may also be trained offline on the H&M photographs and purchase history; a Complete the look function and a Wardrobe unlock function are added; the H&M-trained parts ship only after the data-licence check (OI-5)",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: decision of the product owner recorded in the BRD decisions log (BRD section 14).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "DL-12",
+  "statement": "Free or under about $20 a month hosting",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: decision of the product owner recorded in the BRD decisions log (BRD section 14).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "DL-13",
+  "statement": "Technology choices delegated to the architecture documents; C. Prashanth is the SA",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: decision of the product owner recorded in the BRD decisions log (BRD section 14).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "DL-14",
+  "statement": "Arpan Shah is the style specialist (taxonomy and outfit rules)",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: decision of the product owner recorded in the BRD decisions log (BRD section 14).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "DL-15",
+  "statement": "No hard numeric targets; about 100 users and 1 vendor is the aim",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: decision of the product owner recorded in the BRD decisions log (BRD section 14).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "DL-16",
+  "statement": "The pilot is framed as an academic study; a Leave the pilot button deletes the account and data",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "DL-17",
+  "statement": "No participant data is used to train AI or machine-learning models in the pilot",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "DL-18",
+  "statement": "A professional legal review is out of scope for the pilot and required before any public or commercial launch",
+  "source_doc": "BRD",
+  "source_section": "14 (decisions log)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: decision of the product owner recorded in the BRD decisions log (BRD section 14).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "SC-01",
+  "statement": "Reach: Registered, consenting pilot users (About 100 (more is better))",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: measurement target defined by the pilot design (BRD section 11); not a user need.",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "SC-02",
+  "statement": "Data: Items per active user; share of items with complete taxonomy fields (Enough to fill vendor segments of 10 or more users; most items complete)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: measurement target defined by the pilot design (BRD section 11); not a user need.",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "SC-03",
+  "statement": "Consent: Users who accepted the pilot notice (All active pilot users)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: measurement target defined by the pilot design (BRD section 11); not a user need.",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "SC-04",
+  "statement": "Engagement: Weekly active share of pilot users (Tracked from launch; target set after the first month)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "SC-05",
+  "statement": "Vendor: Vendors who sign up (At least 1)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "SC-06",
+  "statement": "Proof: A vendor reviews the dashboard or report and says whether it would change a range or stock decision (Documented feedback)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "Vendor",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "SC-07",
+  "statement": "Quality: Segments shown meet the minimum group size, with no individual data exposed (100%)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: measurement target defined by the pilot design (BRD section 11); not a user need.",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "SC-08",
+  "statement": "Recommendations: Share of outfit suggestions that users accept (accepted / accepted + rejected) (Tracked from launch; target set after the first month)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "SC-09",
+  "statement": "Photo suggestion: Share of photo-added items where the user keeps the suggested category (Tracked from launch; target set after the first month)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "SC-10",
+  "statement": "Engine quality before launch: Garment model accuracy on the 10,000 Fashion-MNIST test pictures (version 1) and on held-out H&M photographs and team-owned garments (version 2); pairing prior AUC on a time-based holdout of H&M purchases; share of sample suggestions the style specialist judges acceptable (FDD section 14.4) (About 90% or more on the Fashion-MNIST test pictures; version 2 at least as good as version 1 on team photos; pairing AUC of 0.60 or more; about 80% or more judged acceptable)",
+  "source_doc": "BRD",
+  "source_section": "11 (success criteria)",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: measurement target defined by the pilot design (BRD section 11); not a user need.",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "RK-1",
+  "statement": "Not enough users or vendors in 3 months. Mitigation: Recruit early; keep onboarding to a few minutes; the seed catalogue means users can start at once.",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "RK-2",
+  "statement": "Users find manual entry too much effort. Mitigation: Seed catalogue, photo and receipt entry, and quick add from the catalogue.",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "RK-3",
+  "statement": "Scraping or commercial-use concerns. Mitigation: Follow the rules in section 9; a professional legal review confirms the position before any public, commercial or wider launch, including any paid vendor tier (OI-3).",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: legal risk owned by the team (BRD section 13; OI-3 professional review).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "RK-4",
+  "statement": "Privacy or consent failure with real users. Making acceptance a condition of the pilot weakens the claim that consent is freely given. Mitigation: The pilot is framed as a study; clear notice with recorded acceptance; Leave the pilot deletes everything; adults and invited users only; minimal data; aggregation only; no personal data in the repository; privacy risk assessment (legal/PRIVACY-RISK-ASSESSMENT.md).",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: consent risk owned by the team (BRD section 13; legal/PRIVACY-RISK-ASSESSMENT.md). Research informs the wording through C-14, C-15, C-16 but does not set the risk.",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "RK-5",
+  "statement": "Free tiers or the team's capacity limit the build. Mitigation: Keep scope fixed to section 4; defer native apps and AI; review the plan weekly.",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: delivery risk from team size and free tiers (BRD section 8 and 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "RK-6",
+  "statement": "Small pilot makes aggregates thin. Mitigation: Minimum group size of 10; report coverage clearly; do not over-claim.",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: small-sample statistics (BRD section 13; BR-26 minimum group size).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "RK-7",
+  "statement": "No professional legal review during the pilot. Mitigation: Invitation-only, adults only, supported countries only; the legal pack and review log; incident plan; a professional review is required before any public or commercial launch (OI-3).",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: no professional legal review during the pilot (BRD section 8 and 13; OI-3).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "RK-8",
+  "statement": "The image model is trained on small, greyscale, studio-style product pictures and may do poorly on phone photos of real clothes (for example white, folded or patterned items). Mitigation: The result is only a suggestion, shown above a confidence threshold; tested on team-owned photos before launch; switched off if results are poor (LLD 7.7); the app works without it.",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "RK-9",
+  "statement": "Fashion-MNIST holds no information about which clothes go together, so outfit quality rests on the style rules until there is data to learn from, and suggestions may feel generic. Mitigation: The style specialist owns the rules and weights and reviews sample suggestions before launch; acceptance and rejection are measured; learning from participant data waits for a new notice (OI-4).",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "User",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "RK-10",
+  "statement": "The H&M files are released under competition rules for non-commercial research and education, and the photographs are H&M's. Training models on them for a pilot that also offers vendor insights may fall outside those rules. Mitigation: Offline use only, nothing redistributed (BR-59); only model weights and small aggregate tables ship; a switch for every learned part and a Fashion-MNIST and rules-only fallback (BR-56); the check in OI-5 before the H&M-trained parts ship. The version 2 training photographs include articles from the Divided and Sport departments, which are partly womenswear, so some H&M photographs of women's garments are used for training (FDD 14.3).",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: licence risk on the H&M files (BRD section 9 and 13; OI-5).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "RK-11",
+  "statement": "Same-day purchases are not a style judgement, and H&M customers are mostly European and the catalogue is mostly womenswear, so the pairing prior may mislead for Indian men's wardrobes. Mitigation: The prior is one part of six with a weight of 0.15 when switched on, and is absent from the base weights used when it is off (FDD 14.2), only reorders allowed outfits, uses menswear articles only, must beat chance on a holdout (BR-60), and is reviewed by the style specialist on sample wardrobes (FDD 14.4).",
+  "source_doc": "BRD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: statistical risk in the pairing prior (BRD section 13; FDD 14.2, 14.4).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-1",
+  "statement": "Next.js PWA on Vercel (instead of: React Native or Flutter). Reason: One codebase, no app-store step, fits the 3-person team and web-first decision.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "AD-2",
+  "statement": "Supabase for database, auth, storage and RLS (instead of: Own FastAPI plus Postgres). Reason: Removes an API layer; RLS gives data-layer privacy; free tier fits.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-3",
+  "statement": "Python worker, self-hosted in Docker, pulling jobs from the database (instead of: Browser-side models; paid APIs; Hugging Face or Render hosting). Reason: Open-source and free, enough memory for PaddleOCR and background removal, no inbound exposure, portable to any host, and the base for later ML. Browser-side is the last fallback.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-4",
+  "statement": "Aggregation as SQL in Postgres with pg_cron (instead of: Python batch job; separate warehouse). Reason: Keeps raw data in the database and is simple at pilot scale.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-5",
+  "statement": "Receipt OCR with PaddleOCR and rule-based line parsing (SA decision) (instead of: Tesseract; cloud document APIs). Reason: Better accuracy than Tesseract on receipts, open source and consistent with GPL-3.0. Needs more memory, which drives the worker host choice. The user always confirms the draft (FR-42).",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-6",
+  "statement": "Outfit rules and ranking run in the web app from a shared rules file (instead of: Server-side service). Reason: No server needed, no wardrobe data leaves the browser, easy to review by the style specialist, and a clean seam for a later ML service.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "AD-7",
+  "statement": "Collector on GitHub Actions (instead of: Always-on scraper). Reason: Free for public repositories; scheduled and auditable.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-8",
+  "statement": "Source images are not stored (links only) (instead of: Cache images). Reason: Matches the data-sourcing rules in BRD section 9.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-9",
+  "statement": "Garment model: a small convolutional network trained on Fashion-MNIST, exported to ONNX and run on CPU in the existing worker (instead of: A pretrained image model fine-tuned on team photos (better on real photos, but larger, needs a licence check and more worker memory); a cloud vision API (paid, sends photos to a third party); running the model in the browser). Reason: Uses the public data the team already holds, adds little memory and no new service or recipient, and keeps photos on the worker host. Revisit with a pretrained model if accuracy on team photos is below the bar in FDD 14.4.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-10",
+  "statement": "The recommendation engine is built before the pilot and does not learn from participants (instead of: Personalising from accepted and rejected suggestions; training on pilot data). Reason: Keeps the promise that no participant data trains any model (BR-28, BR-52), keeps results repeatable (FR-58), and avoids a new notice. Learning from participants is open item OI-4.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Mixed",
+  "note": "",
+  "fit": "Supports"
+ },
+ {
+  "id": "AD-11",
+  "statement": "Garment model version 2: a small convolutional network trained from scratch on H&M product photographs (twenty types, 96 by 96 colour), with a 64-number look embedding, exported to ONNX and run in the existing worker. Version 1 stays as the licence-safe fallback. (instead of: Pretrained ImageNet network fine-tuned on team photos (stronger, but larger and needs a licence check); keep Fashion-MNIST only). Reason: Real colour photographs of garments, finer types than ten, and an embedding that says how alike two garments look, at under 1 MB of weights and with no new service. Used only if it passes the team-photo test in LLD 7.8.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "AD-12",
+  "statement": "Pairing prior: a static JSON file of garment-type and colour-family pair scores built offline from H&M purchase lines, used as one part of the browser ranking (instead of: Learn a compatibility model from H&M photographs and baskets; a ranking service). Reason: Small, inspectable by the style specialist, deterministic, free to run, and cannot admit an outfit the rules reject. A heavier model would add risk without evidence that same-day purchases measure style.",
+  "source_doc": "HLD",
+  "source_section": "13",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: architecture choice made by the SA for cost, privacy and team-size reasons (HLD section 13).",
+  "fit": "Constraint (no user evidence needed)"
+ },
+ {
+  "id": "CR1-D1",
+  "statement": "What the app asks the person: One question at onboarding and in Settings: \"Which clothes do you keep here?\" with the answers Menswear, Womenswear, Both. Stored as profiles.wardrobe. It is not a gender field and the app never asks for gender.",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D2",
+  "statement": "Taxonomy: Categories stay. Each sub-type gets an audience tag (men, women, both). About 35 to 45 new sub-types (draft list in WO-0132), including a new category for one-piece garments.",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D3",
+  "statement": "One-piece garments: A dress, jumpsuit or saree fills the Top and Bottom slots together, the way a suit fills Layer and Bottom today.",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D4",
+  "statement": "Outfit rules: A second rule set for womenswear, same structure as today's, selected by the wardrobe type. With \"Both\", the person picks the rule set on the outfit screen (remembered).",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D5",
+  "statement": "Who owns the women's rules: A womenswear style specialist named by the owner (item X-STYLE-W). Until then every value is a draft, as the men's values still are.",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D6",
+  "statement": "Sizes: Add women's numeric sizes (UK, EU, US, IN). Do not add bra sizes or other underwear sizes in the pilot.",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D7",
+  "statement": "Models: Fashion-MNIST already has a Dress class (mapped to \"no suggestion\" today): map it. The H&M-trained parts (garment model version 2, pairing table, unlock list) are extended to womenswear but stay off until the H&M approval is on record (X-HMOK), as now.",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D8",
+  "statement": "Indian womenswear: Saree, salwar kameez, kurta set, lehenga and dupatta are in the taxonomy and the rules, with no learned support (neither dataset has them).",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D9",
+  "statement": "Vendor figures: audience (menswear, womenswear) becomes a dimension and a filter. The minimum group size and rounding do not change.",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ },
+ {
+  "id": "CR1-D10",
+  "statement": "Not in this change: Children's wear, maternity, lingerie suggestions, jewellery beyond the existing accessory slot, size conversion between systems, any change to who may join the pilot other than D1.",
+  "source_doc": "CR-001",
+  "source_section": "2",
+  "priority": "",
+  "frs": [],
+  "driver": "Constraint",
+  "note": "Constraint: owner-approved change request X-CR1 (2026-11-20, workflow/STATE.md). The research sample is men only, as in BRD v1.4 (owner decision for this pack, 2026-11-29), so there is no persona evidence for it. Listed under \"Out of sample\" in the RTM.",
+  "fit": "Out of sample"
+ }
+]

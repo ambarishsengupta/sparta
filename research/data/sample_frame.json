@@ -1,0 +1,9 @@
+{
+ "note": "Tiers follow the 7th Central Pay Commission HRA city classification: X cities are Tier 1 (T1), Y cities are Tier 2 (T2). Synthetic sample: fictional composite personas.",
+ "consumer_quota": {"T1": {"Bengaluru": 6, "Mumbai": 5, "Delhi NCR": 5, "Hyderabad": 4, "Chennai": 4, "Pune": 4, "Kolkata": 2, "Ahmedabad": 2},
+                    "T2": {"Jaipur": 3, "Lucknow": 3, "Indore": 2, "Chandigarh": 2, "Kochi": 2, "Coimbatore": 2, "Bhubaneswar": 2, "Nagpur": 2, "Guwahati": 2, "Surat": 2}},
+ "vendor_quota": {"Bengaluru": 1, "Lucknow": 1, "Surat": 1},
+ "segment_tier_split": {"S1": [5, 4], "S2": [6, 3], "S3": [5, 4], "S4": [4, 5], "S5": [6, 3], "S6": [6, 3]},
+ "state": {"Bengaluru": "Karnataka", "Mumbai": "Maharashtra", "Delhi NCR": "Delhi / Haryana", "Hyderabad": "Telangana", "Chennai": "Tamil Nadu", "Pune": "Maharashtra", "Kolkata": "West Bengal", "Ahmedabad": "Gujarat", "Jaipur": "Rajasthan", "Lucknow": "Uttar Pradesh", "Indore": "Madhya Pradesh", "Chandigarh": "Chandigarh", "Kochi": "Kerala", "Coimbatore": "Tamil Nadu", "Bhubaneswar": "Odisha", "Nagpur": "Maharashtra", "Guwahati": "Assam", "Surat": "Gujarat"},
+ "tier": {"Bengaluru": "T1", "Mumbai": "T1", "Delhi NCR": "T1", "Hyderabad": "T1", "Chennai": "T1", "Pune": "T1", "Kolkata": "T1", "Ahmedabad": "T1", "Jaipur": "T2", "Lucknow": "T2", "Indore": "T2", "Chandigarh": "T2", "Kochi": "T2", "Coimbatore": "T2", "Bhubaneswar": "T2", "Nagpur": "T2", "Guwahati": "T2", "Surat": "T2"}
+}

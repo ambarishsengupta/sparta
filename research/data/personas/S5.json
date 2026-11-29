@@ -1,0 +1,774 @@
+[
+ {
+  "id": "P-C37",
+  "segment": "S5",
+  "name": "Aditya Bhosale",
+  "age": 26,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Pune",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "English",
+   "Hindi",
+   "Marathi"
+  ],
+  "occupation": "Product designer",
+  "income_band_inr_month": "1-1.5 lakh",
+  "household": "Lives with roommates in Koregaon Park",
+  "wardrobe": {
+   "approx_items": 15,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Nike and Adidas stores",
+    "sneaker resale",
+    "Myntra",
+    "thrift"
+   ],
+   "monthly_spend_inr": "8-15k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "flagship, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group data fine; show me what vendors see"
+  },
+  "routine": "Treats outfits as design; tracks sneakers and drops; sells old pairs on resale groups.",
+  "goals": [
+   "See what single piece unlocks the most outfits",
+   "Track condition of sneakers",
+   "Sell what he does not wear"
+  ],
+  "frustrations": [
+   {
+    "text": "Sneakers pile up; I forget which colourways I own",
+    "code": "C-02"
+   },
+   {
+    "text": "Resale: I want to mark items sold and see price",
+    "code": "C-33"
+   },
+   {
+    "text": "Condition: soles wear out unseen",
+    "code": "C-12"
+   }
+  ],
+  "behaviours": [
+   "Follows drop calendars",
+   "Keeps a spreadsheet of sneakers"
+  ],
+  "quote": "\"Which one piece would give me the most new outfits? That is the question.\"",
+  "concept_reaction": {
+   "likes": [
+    "Wardrobe unlock",
+    "Condition spectrum"
+   ],
+   "dislikes": [
+    "No resale link"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-06",
+   "C-11",
+   "C-12",
+   "C-25",
+   "C-33",
+   "C-37"
+  ],
+  "interviewed": "IDI-09",
+  "synthetic": true
+ },
+ {
+  "id": "P-C38",
+  "segment": "S5",
+  "name": "Neel Kapadia",
+  "age": 27,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Bengaluru",
+  "tier": "T1",
+  "state": "Karnataka",
+  "languages": [
+   "English"
+  ],
+  "occupation": "Startup growth lead",
+  "income_band_inr_month": "1.5-2.5 lakh",
+  "household": "Lives with partner",
+  "wardrobe": {
+   "approx_items": 10,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Ajio",
+    "Zara",
+    "thrifted finds"
+   ],
+   "monthly_spend_inr": "8-12k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "iOS",
+   "phone": "recent iPhone, 256 GB"
+  },
+  "privacy": {
+   "westin": "fundamentalist",
+   "share_with_brands": "no",
+   "condition": "I read privacy policies; no AI training and no brand sharing"
+  },
+  "routine": "Tracks his spending carefully; likes deliberate wardrobe; reads policies before signing up.",
+  "goals": [
+   "Budget by month",
+   "Know cost per wear",
+   "Stay in control of my data"
+  ],
+  "frustrations": [
+   {
+    "text": "Cost per wear is invisible without data",
+    "code": "C-06"
+   },
+   {
+    "text": "Can I trust the pilot notice?",
+    "code": "C-14"
+   },
+   {
+    "text": "Wear logging seems useful but I hate being nagged",
+    "code": "C-13"
+   }
+  ],
+  "behaviours": [
+   "Exports data from every app",
+   "Reads Terms"
+  ],
+  "quote": "\"Show me the notice, tell me who sees what, then I will decide.\"",
+  "concept_reaction": {
+   "likes": [
+    "Plain-language notice",
+    "Export and delete"
+   ],
+   "dislikes": [
+    "Locked-on sharing"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-06",
+   "C-11",
+   "C-13",
+   "C-14",
+   "C-16",
+   "C-26",
+   "C-27"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C39",
+  "segment": "S5",
+  "name": "Rohan D'Souza",
+  "age": 28,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Mumbai",
+  "tier": "T1",
+  "state": "Maharashtra",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Copywriter at an agency",
+  "income_band_inr_month": "80k-1.2 lakh",
+  "household": "Lives with a flatmate in Bandra",
+  "wardrobe": {
+   "approx_items": 10,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Zara",
+    "Myntra",
+    "Colaba stalls",
+    "thrift"
+   ],
+   "monthly_spend_inr": "6-10k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "yes",
+   "condition": "grouped is fine"
+  },
+  "routine": "Dresses with a point of view; plans outfits for shoots and events; follows creators.",
+  "goals": [
+   "Experiment without repeating",
+   "See outfit ideas",
+   "Track purchases and returns"
+  ],
+  "frustrations": [
+   {
+    "text": "Outfit inspiration: I want to see creator looks",
+    "code": "C-37"
+   },
+   {
+    "text": "Return windows lapse without alert",
+    "code": "C-10"
+   },
+   {
+    "text": "Wishlist items sell out",
+    "code": "C-11"
+   }
+  ],
+  "behaviours": [
+   "Follows fashion creators",
+   "Screenshots outfits"
+  ],
+  "quote": "\"Let me paste an inspiration photo and find it in my wardrobe.\"",
+  "concept_reaction": {
+   "likes": [
+    "Wishlist and planning"
+   ],
+   "dislikes": [
+    "No inspiration feature"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-10",
+   "C-11",
+   "C-15",
+   "C-24",
+   "C-25",
+   "C-37"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C40",
+  "segment": "S5",
+  "name": "Kabir Khanna",
+  "age": 25,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Delhi NCR",
+  "tier": "T1",
+  "state": "Delhi / Haryana",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Consultant at a big-four firm",
+  "income_band_inr_month": "1.2-1.8 lakh",
+  "household": "Lives in Gurugram",
+  "wardrobe": {
+   "approx_items": 15,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Nike",
+    "Zara",
+    "Myntra",
+    "brand outlets"
+   ],
+   "monthly_spend_inr": "8-12k",
+   "payment": "Cards, UPI"
+  },
+  "tech": {
+   "os": "iOS",
+   "phone": "recent iPhone, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group data only"
+  },
+  "routine": "Wears branded sneakers and tailored chinos; budgeted; sells used shoes.",
+  "goals": [
+   "Know when sneakers need replacing",
+   "Archive sold and donated",
+   "Avoid duplicates"
+  ],
+  "frustrations": [
+   {
+    "text": "Duplicate sneakers in similar colours",
+    "code": "C-02"
+   },
+   {
+    "text": "Condition guessing: replace when it is too late",
+    "code": "C-12"
+   },
+   {
+    "text": "Resale value drops when I wait",
+    "code": "C-33"
+   }
+  ],
+  "behaviours": [
+   "Sells pairs after six months",
+   "Compares prices across apps"
+  ],
+  "quote": "\"A condition score would tell me when to sell.\"",
+  "concept_reaction": {
+   "likes": [
+    "Condition rating",
+    "Archive status"
+   ],
+   "dislikes": [
+    "No resale price hint"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-06",
+   "C-12",
+   "C-15",
+   "C-25",
+   "C-33"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C41",
+  "segment": "S5",
+  "name": "Tejas Hiremath",
+  "age": 24,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Bengaluru",
+  "tier": "T1",
+  "state": "Karnataka",
+  "languages": [
+   "English"
+  ],
+  "occupation": "Data scientist, 2 years in",
+  "income_band_inr_month": "1-1.5 lakh",
+  "household": "Lives with roommates",
+  "wardrobe": {
+   "approx_items": 5,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Myntra",
+    "Ajio",
+    "Decathlon",
+    "thrift on Instagram"
+   ],
+   "monthly_spend_inr": "4-8k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "flagship, 256 GB"
+  },
+  "privacy": {
+   "westin": "fundamentalist",
+   "share_with_brands": "no",
+   "condition": "I know how data is used; no sharing, no AI training"
+  },
+  "routine": "Builds spreadsheets for everything; shops deliberately; wary of data collection.",
+  "goals": [
+   "Quantify the wardrobe",
+   "Prefer anonymised sharing",
+   "Delete freely"
+  ],
+  "frustrations": [
+   {
+    "text": "Locked sharing violates my comfort",
+    "code": "C-14"
+   },
+   {
+    "text": "AI training worries me",
+    "code": "C-16"
+   },
+   {
+    "text": "Wants a data export in a usable format",
+    "code": "C-26"
+   }
+  ],
+  "behaviours": [
+   "Uses Brave and ad blockers",
+   "Exports data from services"
+  ],
+  "quote": "\"I will use it if I can leave in one tap. Show the leave button first.\"",
+  "concept_reaction": {
+   "likes": [
+    "Leave the pilot button",
+    "Export"
+   ],
+   "dislikes": [
+    "Locked sharing"
+   ],
+   "would_use": "maybe"
+  },
+  "codes": [
+   "C-06",
+   "C-14",
+   "C-16",
+   "C-20",
+   "C-26",
+   "C-27"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C42",
+  "segment": "S5",
+  "name": "Faisal Mirza",
+  "age": 30,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Hyderabad",
+  "tier": "T1",
+  "state": "Telangana",
+  "languages": [
+   "English",
+   "Hindi",
+   "Urdu"
+  ],
+  "occupation": "Marketing manager",
+  "income_band_inr_month": "1.2-1.8 lakh",
+  "household": "Lives with spouse in Banjara Hills",
+  "wardrobe": {
+   "approx_items": 20,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Zara",
+    "brand stores",
+    "Myntra",
+    "Laad Bazaar for Eid"
+   ],
+   "monthly_spend_inr": "8-14k",
+   "payment": "Cards, UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "flagship, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if group data and a leave button"
+  },
+  "routine": "Dresses for brand events; keeps Eid kurtas; compares watches and shoes.",
+  "goals": [
+   "Keep wardrobe fresh",
+   "Understand what to buy next",
+   "Control spend"
+  ],
+  "frustrations": [
+   {
+    "text": "Condition: shirts fade and I notice late",
+    "code": "C-12"
+   },
+   {
+    "text": "Wishlist lives in screenshots",
+    "code": "C-11"
+   },
+   {
+    "text": "Missing the one piece that completes a look",
+    "code": "C-25"
+   }
+  ],
+  "behaviours": [
+   "Screenshots wishlist items",
+   "Plans purchases around Eid"
+  ],
+  "quote": "\"Tell me the missing piece and let me add it to my wishlist in one tap.\"",
+  "concept_reaction": {
+   "likes": [
+    "Wardrobe unlock to wishlist"
+   ],
+   "dislikes": [
+    "Too many taps"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-06",
+   "C-11",
+   "C-12",
+   "C-21",
+   "C-24",
+   "C-25"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C43",
+  "segment": "S5",
+  "name": "Akhil Varghese",
+  "age": 27,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Kochi",
+  "tier": "T2",
+  "state": "Kerala",
+  "languages": [
+   "English",
+   "Malayalam"
+  ],
+  "occupation": "Content creator and part-time reseller",
+  "income_band_inr_month": "40-70k",
+  "household": "Lives with parents in Kakkanad",
+  "wardrobe": {
+   "approx_items": 10,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Resale groups",
+    "thrift",
+    "Myntra",
+    "Lulu"
+   ],
+   "monthly_spend_inr": "4-8k",
+   "payment": "UPI"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "group data fine"
+  },
+  "routine": "Buys pre-loved clothes, restyles, resells; follows creators.",
+  "goals": [
+   "Track pieces for resale",
+   "Know condition and price paid",
+   "Plan stock before festivals"
+  ],
+  "frustrations": [
+   {
+    "text": "Condition and paid price are lost when I resell",
+    "code": "C-33"
+   },
+   {
+    "text": "I want to send outfits to my audience",
+    "code": "C-37"
+   },
+   {
+    "text": "Unbranded pieces have no tags",
+    "code": "C-31"
+   }
+  ],
+  "behaviours": [
+   "Maintains a resale list",
+   "Shoots lookbooks"
+  ],
+  "quote": "\"I would use it as my inventory, honestly.\"",
+  "concept_reaction": {
+   "likes": [
+    "Condition rating",
+    "Archive sold"
+   ],
+   "dislikes": [
+    "No resale"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-06",
+   "C-12",
+   "C-31",
+   "C-32",
+   "C-33",
+   "C-37"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C44",
+  "segment": "S5",
+  "name": "Chirag Patel",
+  "age": 29,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Surat",
+  "tier": "T2",
+  "state": "Gujarat",
+  "languages": [
+   "Gujarati",
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Works in the family diamond business",
+  "income_band_inr_month": "1.5-3 lakh",
+  "household": "Joint family in Vesu",
+  "wardrobe": {
+   "approx_items": 25,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Brand stores",
+    "Zara",
+    "Mumbai shopping trips"
+   ],
+   "monthly_spend_inr": "10-20k",
+   "payment": "Cards, UPI"
+  },
+  "tech": {
+   "os": "iOS",
+   "phone": "recent iPhone, 256 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "only group data"
+  },
+  "routine": "Buys premium pieces; travels to Mumbai and abroad; plans purchases by season.",
+  "goals": [
+   "Plan purchases by season",
+   "Know cost and wear",
+   "Avoid duplicates"
+  ],
+  "frustrations": [
+   {
+    "text": "Foreign trips: prices in dollars and dirhams",
+    "code": "C-29"
+   },
+   {
+    "text": "Gifts: I want to see what goes with the new shirt",
+    "code": "C-24"
+   },
+   {
+    "text": "Duplicates in premium shirts",
+    "code": "C-02"
+   }
+  ],
+  "behaviours": [
+   "Shops abroad twice a year",
+   "Keeps receipts in a folder"
+  ],
+  "quote": "\"Show me the price in rupees and the original currency.\"",
+  "concept_reaction": {
+   "likes": [
+    "Multi-currency purchases"
+   ],
+   "dislikes": [
+    "Limited currencies?"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-02",
+   "C-06",
+   "C-10",
+   "C-24",
+   "C-25",
+   "C-29"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ },
+ {
+  "id": "P-C45",
+  "segment": "S5",
+  "name": "Jaspreet Sandhu",
+  "age": 31,
+  "gender": "man",
+  "wardrobe_type": "menswear",
+  "city": "Chandigarh",
+  "tier": "T2",
+  "state": "Chandigarh",
+  "languages": [
+   "Punjabi",
+   "English",
+   "Hindi"
+  ],
+  "occupation": "Musician and teacher",
+  "income_band_inr_month": "50-80k",
+  "household": "Lives with family in Sector 22",
+  "wardrobe": {
+   "approx_items": 20,
+   "ethnic_pct": 0
+  },
+  "shopping": {
+   "channels": [
+    "Sector 17",
+    "Myntra",
+    "tailors"
+   ],
+   "monthly_spend_inr": "4-8k",
+   "payment": "UPI, cards"
+  },
+  "tech": {
+   "os": "Android",
+   "phone": "mid-range, 128 GB"
+  },
+  "privacy": {
+   "westin": "pragmatist",
+   "share_with_brands": "conditional",
+   "condition": "if grouped and I can leave"
+  },
+  "routine": "Stage outfits and teaching casuals; plans around gigs; keeps pieces for years.",
+  "goals": [
+   "Plan stage outfits",
+   "Rotate pieces",
+   "Track gig-wear"
+  ],
+  "frustrations": [
+   {
+    "text": "Gig outfits: I forget what I wore at which venue",
+    "code": "C-13"
+   },
+   {
+    "text": "Condition of stage pieces",
+    "code": "C-12"
+   },
+   {
+    "text": "Plan purchases around festival gigs",
+    "code": "C-11"
+   }
+  ],
+  "behaviours": [
+   "Photographs outfits at gigs",
+   "Keeps old pieces"
+  ],
+  "quote": "\"I would log gigs, but only if it never reminds me.\"",
+  "concept_reaction": {
+   "likes": [
+    "Optional wear log"
+   ],
+   "dislikes": [
+    "Nagging reminders"
+   ],
+   "would_use": "yes"
+  },
+  "codes": [
+   "C-11",
+   "C-12",
+   "C-13",
+   "C-17",
+   "C-25",
+   "C-37"
+  ],
+  "interviewed": null,
+  "synthetic": true
+ }
+]

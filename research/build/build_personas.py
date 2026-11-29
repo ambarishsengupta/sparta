@@ -1,6 +1,6 @@
 """Deck 01 (personas) and out/personas.xlsx."""
-import sys, glob, json, collections
-sys.path.insert(0, str(__import__('pathlib').Path(__file__).parent))
+import sys, glob, json, collections, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from theme import *
 
 SEG = {s['id']: s for s in load('segments.json')}

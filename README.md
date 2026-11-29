@@ -207,6 +207,7 @@ There is no application code yet. The planned code layout (web app, worker, rule
 | [ANCP D3 EDA](submissions/D3/) | EDA notebook, HTML export and two-page insight summary |
 | [Low-fidelity prototype](prototype/sparta_prototype.html) | One HTML page, opened locally in a browser. It shows a clickable data-workflow diagram, four wireframe screens (pilot notice, wardrobe, outfit suggestions running the FDD 14.1 rules, vendor gaps) and the D2 data figures. The wardrobe and vendor numbers are made-up examples, and the ranking weights are placeholders until FOI-9 is closed |
 | [Recommendation engine data](data/recommendation-engine/) | Source, licence and checksums of the Fashion-MNIST files (the files themselves are git-ignored) |
+| [Design research pack](research/README.md) | Synthetic personas, interviews, empathy and affinity maps, value proposition canvas, value chain and a traceability matrix from the research to the decisions |
 
 ## Out of scope for the pilot
 

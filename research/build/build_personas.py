@@ -64,7 +64,7 @@ def vendor_card(s, p, x, y, w, h):
          [('Objections: ', {'bold': True}), ('; '.join(p['objections']), {})],
          [('On Sparta: ', {'bold': True, 'color': col}), (f"would use: {p['concept_reaction']['would_use']}. Likes: {'; '.join(p['concept_reaction']['likes'])}. Dislikes: {'; '.join(p['concept_reaction']['dislikes'])}.", {})],
          [(' '.join(p['codes']), {'size': 6.5, 'color': MUTED})]]
-    rich(s, x + 0.12, y + 1.45, w - 0.24, h - 1.5, B, size=8.5, gap=2)
+    rich(s, x + 0.12, y + 1.5, w - 0.24, h - 1.55, B, size=9, gap=2)
 
 
 def segment_summary(s, sg, ps):

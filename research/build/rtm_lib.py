@@ -36,6 +36,9 @@ def compute():
     for a in vc.get('activities', []):
         for d in a.get('decisions', []):
             items[d]['VC'].add(a['id'])
+    for lk in vc.get('leaks', []):
+        for d in lk['decisions'].split():
+            items[d]['VC'].add('leak:' + lk['where'])
     rows = []
     for did, d in dec.items():
         cited = [i for i in ins.values() if did in i['decisions']]
@@ -67,3 +70,29 @@ if __name__ == '__main__':
     bad = [r['id'] for r in rows if not evidence_ok(r)]
     print('rows', len(rows), 'gaps', bad)
     print(collections.Counter(r['driver'] for r in rows))
+
+
+GROUPS = ['Consumer features', 'Privacy and consent', 'Vendor', 'Engine', 'Platform', 'Out of sample (CR-001)']
+
+
+def group_of(i):
+    k, n = i.split('-')[0], i.split('-')[1]
+    if k == 'CR1':
+        return GROUPS[5]
+    n = int(n) if n.isdigit() else 0
+    if k == 'BR':
+        if n in (33, 35) or 20 <= n <= 29:
+            return GROUPS[1]
+        if 30 <= n <= 36:
+            return GROUPS[2]
+        if n >= 50:
+            return GROUPS[3]
+        if n in (1, 12, 13, 16, 17) or 40 <= n <= 45:
+            return GROUPS[4]
+        return GROUPS[0]
+    table = {'BO': {1: 4, 2: 2, 3: 2, 4: 0, 5: 4, 6: 3},
+             'DL': {1: 4, 2: 4, 3: 1, 4: 1, 5: 4, 6: 1, 7: 4, 8: 2, 9: 3, 10: 3, 11: 4, 12: 4, 13: 4, 14: 4, 15: 4, 16: 1, 17: 3, 18: 4},
+             'AD': {1: 4, 2: 4, 3: 4, 4: 4, 5: 4, 6: 3, 7: 4, 8: 4, 9: 3, 10: 3, 11: 3, 12: 3},
+             'SC': {1: 4, 2: 4, 3: 1, 4: 0, 5: 2, 6: 2, 7: 1, 8: 3, 9: 3, 10: 3},
+             'RK': {1: 0, 2: 0, 3: 1, 4: 1, 5: 4, 6: 2, 7: 1, 8: 3, 9: 3, 10: 3, 11: 3}}
+    return GROUPS[table[k][n]]

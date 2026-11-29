@@ -625,3 +625,22 @@ Push after each phase to `claude/intelligent-cannon-n081ve`. One pull request co
 | 5 | Decks are PPTX (matching the template), logs and RTM are Markdown, and Excel goes to the git-ignored `out/` folder (the repository lint forbids xlsx) | Also export each deck to PDF in `out/` |
 | 6 | Everything lives in `research/` | `submissions/HOLA/` if this is a course submission folder |
 | 7 | Every artefact carries the synthetic-research disclosure, and nothing is backdated | Not optional: presenting simulated interviews as real fieldwork would misrepresent the research |
+
+---
+
+## 14. Amendments made during implementation (2026-11-29)
+
+Owner decisions: **no women in the sample** (the current project state is menswear, BRD v1.4); **10 consumer + 2 vendor interviews**; **everything under `research/`**; start implementing.
+
+| Plan | Implemented |
+| --- | --- |
+| S6 womenswear and shared-wardrobe segment (9 personas) | S6 is now "Mature (40+) practical, tailor-first dresser", all men. Codes C-27 and C-28 were replaced (C-27 ask-minimal-personal-data, C-28 poor-connectivity-offline) |
+| CR-001 decisions get persona evidence | The ten CR1 rows are driver *Constraint*, fit *Out of sample*, with a note. They are listed in RTM section 6 |
+| IDI-10 is a woman professional | IDI-10 is P-C46, a 47-year-old principal in Nagpur (T2). Interview tiers: 5 consumer T1, 5 consumer T2, 1 vendor T1, 1 vendor T2 |
+| IDI logs of 1,800 words or more | 1,400 words or more (the logs run 1,490 to 2,260). At least 20 coded observations each |
+| Insights cite at least 2 clusters | At least 1 cluster, and the clusters cited carry at least 3 notes |
+| Vendor codes appear in 3 or more personas | In at least 2 of the 3 vendor personas |
+| Affinity clusters 24 to 30 | 38 (31 consumer, 7 vendor), because the codebook has 45 codes |
+| Empathy bullets 5 to 6 per zone | 5 per zone |
+| Observation to cluster assignment by hand | By the note's primary (first) code: `build/assign_clusters.py` |
+| `build/seed_*.py` generators for personas | Persona JSON is the source of truth; the one-off generators were not committed |

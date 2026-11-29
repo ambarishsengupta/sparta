@@ -1,0 +1,1457 @@
+{
+ "canvases": [
+  {
+   "id": "VPC-C",
+   "title": "Consumer value proposition canvas",
+   "side": "consumer",
+   "blocks": {
+    "jobs": [
+     {
+      "id": "CJ-1",
+      "short": "Know what I own",
+      "text": "Know what I own without rummaging through cupboards and trunks",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-01"
+      ],
+      "decisions": [
+       "BR-02",
+       "BO-4"
+      ]
+     },
+     {
+      "id": "CJ-2",
+      "short": "Look right for each occasion",
+      "text": "Look right for work, interviews, weddings and festivals",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-03",
+       "INS-12"
+      ],
+      "decisions": [
+       "BR-10",
+       "BR-11"
+      ]
+     },
+     {
+      "id": "CJ-3",
+      "short": "Choose an outfit fast",
+      "text": "Choose an outfit in seconds on a busy morning or while packing",
+      "segments": [
+       "S2",
+       "S3"
+      ],
+      "insights": [
+       "INS-04"
+      ],
+      "decisions": [
+       "BR-11",
+       "BR-50",
+       "BR-53"
+      ]
+     },
+     {
+      "id": "CJ-4",
+      "short": "Plan what to buy and when",
+      "text": "Plan purchases around sales, salary days and festivals",
+      "segments": [
+       "S1",
+       "S4",
+       "S5"
+      ],
+      "insights": [
+       "INS-09"
+      ],
+      "decisions": [
+       "BR-09"
+      ]
+     },
+     {
+      "id": "CJ-5",
+      "short": "Keep proof of purchase",
+      "text": "Keep proof for returns, exchanges and warranty",
+      "segments": [
+       "S2",
+       "S4",
+       "S6"
+      ],
+      "insights": [
+       "INS-11"
+      ],
+      "decisions": [
+       "BR-08",
+       "BR-06"
+      ]
+     },
+     {
+      "id": "CJ-6",
+      "short": "Keep stitched and festive pieces in order",
+      "text": "Keep stitched, unbranded and festive pieces organised",
+      "segments": [
+       "S4",
+       "S6"
+      ],
+      "insights": [
+       "INS-12",
+       "INS-13"
+      ],
+      "decisions": [
+       "BR-04",
+       "BR-40"
+      ]
+     }
+    ],
+    "pains": [
+     {
+      "id": "CP-1",
+      "short": "Duplicate buys; cannot see the wardrobe",
+      "text": "Buys near-copies because there is no single view of the wardrobe",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-01"
+      ],
+      "decisions": [
+       "BR-02"
+      ]
+     },
+     {
+      "id": "CP-2",
+      "short": "Full cupboard, nothing to wear",
+      "text": "Owns plenty but rotates a few safe combinations",
+      "segments": [
+       "S2",
+       "S3"
+      ],
+      "insights": [
+       "INS-03"
+      ],
+      "decisions": [
+       "BR-10"
+      ]
+     },
+     {
+      "id": "CP-3",
+      "short": "Fear of colour and occasion mistakes",
+      "text": "Fears laughter or a repeat outfit in group photos",
+      "segments": [
+       "S3",
+       "S4",
+       "S2"
+      ],
+      "insights": [
+       "INS-03",
+       "INS-12"
+      ],
+      "decisions": [
+       "BR-11"
+      ]
+     },
+     {
+      "id": "CP-4",
+      "short": "Typing is homework; weak phone and data",
+      "text": "Typing a wardrobe is too much; storage and data are limited",
+      "segments": [
+       "S1",
+       "S3",
+       "S6"
+      ],
+      "insights": [
+       "INS-07",
+       "INS-08"
+      ],
+      "decisions": [
+       "BR-03",
+       "BR-13"
+      ]
+     },
+     {
+      "id": "CP-5",
+      "short": "Receipts and plans are scattered",
+      "text": "Receipts, wishlists and plans sit in SMS, WhatsApp, carts and paper",
+      "segments": [
+       "S1",
+       "S2",
+       "S4"
+      ],
+      "insights": [
+       "INS-09",
+       "INS-11"
+      ],
+      "decisions": [
+       "BR-08",
+       "BR-09"
+      ]
+     },
+     {
+      "id": "CP-6",
+      "short": "Wear is noticed late",
+      "text": "Collars, soles and silk age unnoticed",
+      "segments": [
+       "S2",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-02"
+      ],
+      "decisions": [
+       "BR-14"
+      ]
+     },
+     {
+      "id": "CP-7",
+      "short": "Distrust: spam, AI use, locked sharing",
+      "text": "Past spam and unclear AI use make sharing feel risky",
+      "segments": [
+       "S2",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-14",
+       "INS-15"
+      ],
+      "decisions": [
+       "BR-22",
+       "BR-28"
+      ]
+     },
+     {
+      "id": "CP-8",
+      "short": "English-only and invitation-only exclude family",
+      "text": "Hindi and regional text, and one-person accounts, shut out family and friends",
+      "segments": [
+       "S1",
+       "S3",
+       "S4",
+       "S6"
+      ],
+      "insights": [
+       "INS-17"
+      ],
+      "decisions": [
+       "DL-01",
+       "BR-16"
+      ]
+     }
+    ],
+    "gains": [
+     {
+      "id": "CG-1",
+      "short": "See everything at a glance",
+      "text": "See everything owned in one searchable grid",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-01"
+      ],
+      "decisions": [
+       "BR-02"
+      ]
+     },
+     {
+      "id": "CG-2",
+      "short": "A safe outfit, explained, in seconds",
+      "text": "Get up to three explained outfits for an occasion",
+      "segments": [
+       "S2",
+       "S3",
+       "S1"
+      ],
+      "insights": [
+       "INS-04",
+       "INS-05"
+      ],
+      "decisions": [
+       "BR-11",
+       "BR-50"
+      ]
+     },
+     {
+      "id": "CG-3",
+      "short": "Buy the one piece that fits",
+      "text": "Know the single purchase that unlocks most outfits",
+      "segments": [
+       "S1",
+       "S3",
+       "S5"
+      ],
+      "insights": [
+       "INS-10"
+      ],
+      "decisions": [
+       "BR-58",
+       "BR-57"
+      ]
+     },
+     {
+      "id": "CG-4",
+      "short": "Festive days planned, no repeats",
+      "text": "Plan festival and wedding days without repeats",
+      "segments": [
+       "S4"
+      ],
+      "insights": [
+       "INS-12"
+      ],
+      "decisions": [
+       "BR-10",
+       "BR-40"
+      ]
+     },
+     {
+      "id": "CG-5",
+      "short": "Stay in control: swap, reject, leave",
+      "text": "Accept, swap or reject; leave and delete at will",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-06",
+       "INS-14"
+      ],
+      "decisions": [
+       "BR-53",
+       "BR-22",
+       "BR-24"
+      ]
+     },
+     {
+      "id": "CG-6",
+      "short": "Lead time on replacement",
+      "text": "Know when something is wearing out",
+      "segments": [
+       "S5",
+       "S2",
+       "S6"
+      ],
+      "insights": [
+       "INS-02"
+      ],
+      "decisions": [
+       "BR-14"
+      ]
+     }
+    ],
+    "services": [
+     {
+      "id": "PS-1",
+      "short": "Wardrobe grid with filters, colour family, tags",
+      "text": "Wardrobe grid, filters, colour family, custom tags and collections",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-01"
+      ],
+      "decisions": [
+       "BR-02",
+       "BR-40"
+      ]
+     },
+     {
+      "id": "PS-2",
+      "short": "Seed catalogue, manual form, photo, receipt scan",
+      "text": "Four ways to add items",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-07",
+       "INS-13"
+      ],
+      "decisions": [
+       "BR-03",
+       "BR-04",
+       "BR-05",
+       "BR-06",
+       "BR-51"
+      ]
+     },
+     {
+      "id": "PS-3",
+      "short": "Outfit builder: up to three suggestions with a reason",
+      "text": "Outfits from own items with reason and swap list",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-03",
+       "INS-04",
+       "INS-05",
+       "INS-06"
+      ],
+      "decisions": [
+       "BR-10",
+       "BR-11",
+       "BR-50",
+       "BR-53"
+      ]
+     },
+     {
+      "id": "PS-4",
+      "short": "Complete the look",
+      "text": "Outfits around one item",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-10"
+      ],
+      "decisions": [
+       "BR-57"
+      ]
+     },
+     {
+      "id": "PS-5",
+      "short": "Wardrobe unlock",
+      "text": "Up to three gap items, one-tap wishlist",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-10"
+      ],
+      "decisions": [
+       "BR-58"
+      ]
+     },
+     {
+      "id": "PS-6",
+      "short": "Purchases, receipts, wishlist, currencies",
+      "text": "Purchases with receipts, wishlist and planning",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-09",
+       "INS-11"
+      ],
+      "decisions": [
+       "BR-08",
+       "BR-09",
+       "BR-12"
+      ]
+     },
+     {
+      "id": "PS-7",
+      "short": "Condition rating 0 to 100",
+      "text": "Self-rated condition",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-02"
+      ],
+      "decisions": [
+       "BR-14"
+      ]
+     },
+     {
+      "id": "PS-8",
+      "short": "Pilot notice, Leave the pilot, export",
+      "text": "Plain notice, locked-sharing explanation, leave, export, delete",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-14"
+      ],
+      "decisions": [
+       "BR-20",
+       "BR-21",
+       "BR-22",
+       "BR-24"
+      ]
+     },
+     {
+      "id": "PS-9",
+      "short": "PWA with Google sign-in",
+      "text": "Installable web app, Google sign-in, offline viewing",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-08"
+      ],
+      "decisions": [
+       "BR-01",
+       "BR-13"
+      ]
+     },
+     {
+      "id": "PS-10",
+      "short": "Optional wear log, never prompted",
+      "text": "Optional log",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-16"
+      ],
+      "decisions": [
+       "BR-15"
+      ]
+     }
+    ],
+    "relievers": [
+     {
+      "id": "PR-1",
+      "short": "Grid and filters show what is there",
+      "text": "The wardrobe grid and filters",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-01"
+      ],
+      "decisions": [
+       "BR-02"
+      ],
+      "relieves": [
+       "CP-1"
+      ],
+      "via": "PS-1"
+     },
+     {
+      "id": "PR-2",
+      "short": "Seed catalogue, photo, short form cut typing",
+      "text": "Seed catalogue, photo suggestion and a short form",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-07"
+      ],
+      "decisions": [
+       "BR-03",
+       "BR-05",
+       "BR-04"
+      ],
+      "relieves": [
+       "CP-4"
+      ],
+      "via": "PS-2"
+     },
+     {
+      "id": "PR-3",
+      "short": "Reason line, swap and reject",
+      "text": "Three suggestions each with a reason, swap and reject",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-03",
+       "INS-05",
+       "INS-06"
+      ],
+      "decisions": [
+       "BR-50",
+       "BR-53"
+      ],
+      "relieves": [
+       "CP-2",
+       "CP-3"
+      ],
+      "via": "PS-3"
+     },
+     {
+      "id": "PR-4",
+      "short": "Purchases and receipts in one place",
+      "text": "Purchases with dates and attached receipts, wishlist by month",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-09",
+       "INS-11"
+      ],
+      "decisions": [
+       "BR-08",
+       "BR-09"
+      ],
+      "relieves": [
+       "CP-5"
+      ],
+      "via": "PS-6"
+     },
+     {
+      "id": "PR-5",
+      "short": "Condition spectrum",
+      "text": "Self-rated condition gives lead time",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-02"
+      ],
+      "decisions": [
+       "BR-14"
+      ],
+      "relieves": [
+       "CP-6"
+      ],
+      "via": "PS-7"
+     },
+     {
+      "id": "PR-6",
+      "short": "Plain notice, group-size rule, no AI training, leave",
+      "text": "Plain notice, minimum group, no AI training, Leave the pilot",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-14",
+       "INS-15"
+      ],
+      "decisions": [
+       "BR-20",
+       "BR-21",
+       "BR-22",
+       "BR-26",
+       "BR-28",
+       "BR-24"
+      ],
+      "relieves": [
+       "CP-7"
+      ],
+      "via": "PS-8"
+     },
+     {
+      "id": "PR-7",
+      "short": "Light web app, one-tap Google sign-in",
+      "text": "PWA with Google sign-in",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-08"
+      ],
+      "decisions": [
+       "BR-13",
+       "BR-01"
+      ],
+      "relieves": [
+       "CP-4"
+      ],
+      "via": "PS-9"
+     }
+    ],
+    "creators": [
+     {
+      "id": "GC-1",
+      "short": "Grid with filters",
+      "text": "Searchable grid",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-01"
+      ],
+      "decisions": [
+       "BR-02"
+      ],
+      "creates": [
+       "CG-1"
+      ],
+      "via": "PS-1"
+     },
+     {
+      "id": "GC-2",
+      "short": "Three explained outfits per occasion",
+      "text": "Up to three suggestions with a reason",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-04",
+       "INS-05"
+      ],
+      "decisions": [
+       "BR-11",
+       "BR-50"
+      ],
+      "creates": [
+       "CG-2"
+      ],
+      "via": "PS-3"
+     },
+     {
+      "id": "GC-3",
+      "short": "Wardrobe unlock and Complete the look",
+      "text": "Unlock and Complete the look",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-10"
+      ],
+      "decisions": [
+       "BR-57",
+       "BR-58"
+      ],
+      "creates": [
+       "CG-3"
+      ],
+      "via": "PS-5"
+     },
+     {
+      "id": "GC-4",
+      "short": "Festive taxonomy and occasion rules",
+      "text": "Ethnic garments and festive occasions in the rules",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-12"
+      ],
+      "decisions": [
+       "BR-40",
+       "BR-10",
+       "BR-11"
+      ],
+      "creates": [
+       "CG-4"
+      ],
+      "via": "PS-3"
+     },
+     {
+      "id": "GC-5",
+      "short": "Swap, reject, leave, export",
+      "text": "Control over suggestions and data",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-06",
+       "INS-14"
+      ],
+      "decisions": [
+       "BR-53",
+       "BR-22",
+       "BR-24"
+      ],
+      "creates": [
+       "CG-5"
+      ],
+      "via": "PS-8"
+     },
+     {
+      "id": "GC-6",
+      "short": "Condition rating",
+      "text": "Condition bands",
+      "segments": [
+       "S1",
+       "S2",
+       "S3",
+       "S4",
+       "S5",
+       "S6"
+      ],
+      "insights": [
+       "INS-02"
+      ],
+      "decisions": [
+       "BR-14"
+      ],
+      "creates": [
+       "CG-6"
+      ],
+      "via": "PS-7"
+     }
+    ]
+   }
+  },
+  {
+   "id": "VPC-V",
+   "title": "Vendor value proposition canvas",
+   "side": "vendor",
+   "blocks": {
+    "jobs": [
+     {
+      "id": "VJ-1",
+      "short": "Set range depth by size and colour",
+      "text": "Decide range depth by size and colour",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01",
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-30",
+       "BR-34"
+      ]
+     },
+     {
+      "id": "VJ-2",
+      "short": "Time buys before season",
+      "text": "Time stock or production before wedding, festive and summer seasons",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-31",
+       "BR-34"
+      ]
+     },
+     {
+      "id": "VJ-3",
+      "short": "Read regional demand",
+      "text": "Understand demand in a specific region or town",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-34"
+      ]
+     },
+     {
+      "id": "VJ-4",
+      "short": "Justify a buy",
+      "text": "Justify a buy to a founder, finance or wholesaler",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-02"
+      ],
+      "decisions": [
+       "BR-31",
+       "SC-06"
+      ]
+     },
+     {
+      "id": "VJ-5",
+      "short": "Reach engaged customers",
+      "text": "Reach men who are actively organising wardrobes",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-05"
+      ],
+      "decisions": [
+       "BR-32"
+      ]
+     }
+    ],
+    "pains": [
+     {
+      "id": "VP-1",
+      "short": "Sales-only, rear-view data",
+      "text": "Ranges follow past sales and gut feel; saturation is invisible",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01"
+      ],
+      "decisions": [
+       "BO-2"
+      ]
+     },
+     {
+      "id": "VP-2",
+      "short": "Dead stock and markdowns",
+      "text": "Misjudged colours and fits lead to markdowns and stuck credit",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-02"
+      ],
+      "decisions": [
+       "BO-3"
+      ]
+     },
+     {
+      "id": "VP-3",
+      "short": "Marketplaces keep the customer",
+      "text": "No cohorts, wishlists or names from marketplaces",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01"
+      ],
+      "decisions": [
+       "BR-30"
+      ]
+     },
+     {
+      "id": "VP-4",
+      "short": "Thin or biased data; legal exposure",
+      "text": "A small sample can be over-read; individual data is a risk",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-04"
+      ],
+      "decisions": [
+       "BR-25",
+       "BR-26"
+      ]
+     },
+     {
+      "id": "VP-5",
+      "short": "Size curves do not match local demand",
+      "text": "National or wholesale sets miss local size and fit",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-34"
+      ]
+     },
+     {
+      "id": "VP-6",
+      "short": "Effort with no return",
+      "text": "Uploading a catalogue is not worth it without feedback",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-05"
+      ],
+      "decisions": [
+       "BR-32"
+      ]
+     }
+    ],
+    "gains": [
+     {
+      "id": "VG-1",
+      "short": "Early demand signal before sale",
+      "text": "See wishlist demand against ownership before buying",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01"
+      ],
+      "decisions": [
+       "BR-31"
+      ]
+     },
+     {
+      "id": "VG-2",
+      "short": "Fewer markdowns, better buying terms",
+      "text": "Order earlier and cut saturated colours",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-02"
+      ],
+      "decisions": [
+       "BR-31",
+       "SC-06"
+      ]
+     },
+     {
+      "id": "VG-3",
+      "short": "Replacement timing",
+      "text": "Know when worn items are due for replacement",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-14"
+      ]
+     },
+     {
+      "id": "VG-4",
+      "short": "Evidence for a buy decision",
+      "text": "Back a buy change of 10 to 15 percent with data",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-02"
+      ],
+      "decisions": [
+       "SC-06"
+      ]
+     },
+     {
+      "id": "VG-5",
+      "short": "Visibility of own items",
+      "text": "See how many users add the uploaded items",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-05"
+      ],
+      "decisions": [
+       "BR-32"
+      ]
+     }
+    ],
+    "services": [
+     {
+      "id": "VPS-1",
+      "short": "Dashboard: ownership mix, trends",
+      "text": "Ownership by category, colour family, fit and brand; purchase and wishlist trends",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01"
+      ],
+      "decisions": [
+       "BR-30"
+      ]
+     },
+     {
+      "id": "VPS-2",
+      "short": "Monthly gap and demand report",
+      "text": "High wishlist, low ownership, reviewed by the team",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01",
+       "INSV-02"
+      ],
+      "decisions": [
+       "BR-31"
+      ]
+     },
+     {
+      "id": "VPS-3",
+      "short": "Condition spectrum",
+      "text": "Condition bands as a replacement signal",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-14",
+       "BR-30"
+      ]
+     },
+     {
+      "id": "VPS-4",
+      "short": "Filters: size, season, price band, region",
+      "text": "One filter at a time where group sizes allow",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-34"
+      ]
+     },
+     {
+      "id": "VPS-5",
+      "short": "Product feed upload",
+      "text": "CSV or JSON feed shown in the catalogue with the vendor name",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-05"
+      ],
+      "decisions": [
+       "BR-32"
+      ]
+     },
+     {
+      "id": "VPS-6",
+      "short": "Group-size rules, coverage note, agreement",
+      "text": "Minimum group, rounding, coverage and the Vendor Pilot Agreement",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-04"
+      ],
+      "decisions": [
+       "BR-25",
+       "BR-26",
+       "BR-33",
+       "BR-35",
+       "BR-36"
+      ]
+     }
+    ],
+    "relievers": [
+     {
+      "id": "VPR-1",
+      "short": "Ownership mix shows saturation",
+      "text": "Ownership mix dashboard",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01"
+      ],
+      "decisions": [
+       "BR-30"
+      ],
+      "relieves": [
+       "VP-1"
+      ],
+      "via": "VPS-1"
+     },
+     {
+      "id": "VPR-2",
+      "short": "Gap report shows what is missing",
+      "text": "Gap and demand report",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01",
+       "INSV-02"
+      ],
+      "decisions": [
+       "BR-31"
+      ],
+      "relieves": [
+       "VP-1",
+       "VP-2"
+      ],
+      "via": "VPS-2"
+     },
+     {
+      "id": "VPR-3",
+      "short": "Independent ownership and wishlist data",
+      "text": "Data owned by the pilot, not a marketplace",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01"
+      ],
+      "decisions": [
+       "BR-30",
+       "BR-31"
+      ],
+      "relieves": [
+       "VP-3"
+      ],
+      "via": "VPS-1"
+     },
+     {
+      "id": "VPR-4",
+      "short": "Group rules and coverage note",
+      "text": "Minimum group, rounding, coverage and sample limits",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-04"
+      ],
+      "decisions": [
+       "BR-26",
+       "BR-33",
+       "BR-36"
+      ],
+      "relieves": [
+       "VP-4"
+      ],
+      "via": "VPS-6"
+     },
+     {
+      "id": "VPR-5",
+      "short": "Size, season and region filters",
+      "text": "Filters where groups allow",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-34"
+      ],
+      "relieves": [
+       "VP-5"
+      ],
+      "via": "VPS-4"
+     }
+    ],
+    "creators": [
+     {
+      "id": "VGC-1",
+      "short": "Wishlist trends against ownership",
+      "text": "Wishlist and ownership together",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-01"
+      ],
+      "decisions": [
+       "BR-30",
+       "BR-31"
+      ],
+      "creates": [
+       "VG-1",
+       "VG-2"
+      ],
+      "via": "VPS-2"
+     },
+     {
+      "id": "VGC-2",
+      "short": "Condition bands",
+      "text": "Condition spectrum",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-03"
+      ],
+      "decisions": [
+       "BR-14"
+      ],
+      "creates": [
+       "VG-3"
+      ],
+      "via": "VPS-3"
+     },
+     {
+      "id": "VGC-3",
+      "short": "Monthly report to quote in a buy meeting",
+      "text": "Report with coverage",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-02"
+      ],
+      "decisions": [
+       "BR-31"
+      ],
+      "creates": [
+       "VG-4"
+      ],
+      "via": "VPS-2"
+     },
+     {
+      "id": "VGC-4",
+      "short": "Feed with add counts (suggested)",
+      "text": "Add counts are suggested by IDI-11 and IDI-12 and are not in the FDD yet",
+      "segments": [
+       "SV"
+      ],
+      "insights": [
+       "INSV-05"
+      ],
+      "decisions": [
+       "BR-32"
+      ],
+      "creates": [
+       "VG-5"
+      ],
+      "via": "VPS-5"
+     }
+    ]
+   }
+  }
+ ],
+ "gaps": [
+  {
+   "item": "CP-8",
+   "what": "English-only text and one-person, invitation-only accounts shut out family, friends and Tier 2 users",
+   "why": "Deferred",
+   "trace": "DL-01 BR-16",
+   "source": "BRD 4.2 and 8: English only; legal: invitation-only"
+  },
+  {
+   "item": "CP-5 (part)",
+   "what": "Receipts arrive by SMS, WhatsApp and email; the pilot scans paper only",
+   "why": "Deferred",
+   "trace": "BR-06",
+   "source": "BRD 4.2: email or inbox receipt import is out of scope"
+  },
+  {
+   "item": "Wish",
+   "what": "Resale listings and creator inspiration (C-33, C-37)",
+   "why": "Deferred",
+   "trace": "BRD 4.2",
+   "source": "BRD 4.2: inspiration and payments out of scope"
+  },
+  {
+   "item": "VP-6 (part)",
+   "what": "Add counts for uploaded feeds are not in the FDD",
+   "why": "Proposed addition",
+   "trace": "BR-32",
+   "source": "IDI-11, IDI-12; candidate for the next change request"
+  },
+  {
+   "item": "VP-4 (part)",
+   "what": "A hundred users is thin and city coverage may miss a vendor's region",
+   "why": "Accepted",
+   "trace": "BR-26 RK-6 RK-1",
+   "source": "BRD 11: about 100 users, indicative"
+  }
+ ],
+ "statements": {
+  "consumer": "For men who own more clothes than they can keep track of, and who want to dress well for work, festivals and weddings without effort, Sparta is a free web wardrobe that shows everything they own, suggests up to three explained outfits, and points to the one piece worth buying next. Unlike a notes list or a shopping app, it works with what they already own, including stitched and festive pieces, and it never trains AI on their data.",
+  "vendor": "For brands and retailers who plan ranges from past sales, Sparta is a privacy-safe demand signal that shows what men already own and still want, by colour, fit, size and region. Unlike marketplace dashboards, it shows ownership and wishlist gaps before a sale, in groups large enough to be safe."
+ }
+}

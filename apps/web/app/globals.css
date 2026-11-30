@@ -145,6 +145,15 @@ button.linklike:hover { color: var(--text); background: none; }
 .item .title { display: flex; align-items: center; min-height: var(--target); color: var(--text); }
 .item .muted { margin-top: 0; min-height: var(--s10); }
 .item details { margin-top: var(--s1); }
+/* Catalogue cards: three equal buttons pinned to the bottom; stacked on a phone, one row when the card is wide enough (container query on the card). */
+.catalogue-tile { container-type: inline-size; grid-template-rows: auto auto auto 1fr; }
+.tile-actions { align-self: end; display: grid; gap: var(--s2); min-width: 0; }
+.buttons3 { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+.buttons3 button, .buy-buttons button { width: 100%; min-width: 0; text-align: center; overflow-wrap: anywhere; }
+.buy-panel, .bought { display: grid; gap: var(--s2); padding: var(--s3); border: var(--hairline-w) solid var(--rule); }
+.buy-panel p, .bought p { margin: 0; }
+.buy-buttons { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s2); }
+@container (min-width: 30rem) { .buttons3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 40rem) { .filters { grid-template-columns: repeat(5, auto); align-items: end; } .list.tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .list.tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } .list.cards { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
 .demo { margin-top: var(--s10); padding-top: var(--s4); border-top: var(--hairline-w) solid var(--rule); display: grid; gap: var(--s3); max-width: 24rem; }

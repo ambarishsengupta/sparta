@@ -10,6 +10,11 @@ import { dataBackend } from '../../lib/supabase/config';
 import { messageOf } from '../../lib/supabase/errors';
 import { addOwnWithBarcode, noMatch, severalMatches } from '../../lib/barcode-lookup';
 import type { BarcodeResult } from '../../lib/barcode-lookup';
+import { EventLog, createItemLogged } from '../../lib/events';
+import { attachmentOf, formFromCatalogue } from '../../lib/catalogue';
+import { validateForm } from '../../lib/item-form';
+import { logPurchase, ymd } from '../../lib/purchases';
+import { attempt } from '../../lib/supabase/errors';
 import { ItemForm } from '../wardrobe/ItemForm';
 import { ProductPhoto } from '../ui/ProductPhoto';
 import { useRepository } from '../use-repository';
@@ -17,15 +22,78 @@ import { BarcodeLookup } from './BarcodeLookup';
 import { catalogueCaption } from './caption';
 import { SourceLink } from './SourceLink';
 
-export function CatalogueTile({ item, onChoose }: { item: CatalogueItem; onChoose: () => void }) {
+/** What the wishlist remembers about a catalogue card: the photograph id when it has one (the demo seed stores it), else the name. */
+export const wishKey = (item: Pick<CatalogueItem, 'sku' | 'source' | 'name'>): string => hmPhotoId(item.sku, item.source) ?? item.name;
+
+/** One catalogue card. Under the photo, the name and the brand come three buttons: Buy now (a confirm panel, demo only: nothing is charged), Add to wishlist and Add to wardrobe. */
+export function CatalogueTile({ item, onChoose, wished = false, onWished }: { item: CatalogueItem; onChoose: () => void; wished?: boolean; onWished?: () => void }) {
+  const repo = useRepository();
+  const [confirming, setConfirming] = useState(false);
+  const [bought, setBought] = useState(false);
+  const [onList, setOnList] = useState(wished);
+  const [busy, setBusy] = useState(false);
+  const [problem, setProblem] = useState('');
+  useEffect(() => { if (wished) setOnList(true); }, [wished]); // the wishlist may load after the card first shows
+  const priced = item.price !== null && item.currency !== null;
+  const today = ymd(new Date());
+  const buy = async () => {
+    if (!repo || busy || item.price === null || item.currency === null) return;
+    setBusy(true);
+    setProblem('');
+    const form = validateForm(formFromCatalogue(item));
+    if (!form.ok) { setBusy(false); return setProblem('This item cannot be added to the wardrobe.'); }
+    const failed = await attempt(async () => {
+      const log = new EventLog();
+      const made = await createItemLogged(repo, log, { ...form.input, catalogue: attachmentOf(item, '') }, 'catalogue');
+      await repo.purchases.create({ itemId: made.id, date: today, store: 'H&M', price: item.price!, currency: item.currency!, quantity: 1, notes: null });
+      logPurchase(log, 'catalogue');
+    });
+    setBusy(false);
+    if (failed) return setProblem(failed);
+    setConfirming(false);
+    setBought(true);
+  };
+  const wish = async () => {
+    if (!repo || busy || onList) return;
+    setBusy(true);
+    setProblem('');
+    const failed = await attempt(async () => {
+      const photoId = hmPhotoId(item.sku, item.source);
+      await repo.wishlist.create({ name: item.name, subType: item.subType, colourFamily: item.colourFamily, origin: 'user', note: null, ...(photoId ? { photoId } : {}) });
+    });
+    setBusy(false);
+    if (failed) return setProblem(failed);
+    setOnList(true);
+    onWished?.();
+  };
   return (
-    <li className="card item">
+    <li className="card item catalogue-tile">
       <div className="swatch"><ProductPhoto id={hmPhotoId(item.sku, item.source)} name={item.name} /></div>
       <div className="grow">
         <p className="title">{item.name}</p>
         <p className="muted">{[item.brand, item.colourFamily, item.price !== null && item.currency ? formatPrice(item.price, item.currency) : null].filter(Boolean).join(' · ')}</p>
-        <div className="row">
-          <button type="button" onClick={onChoose} aria-label={`Choose ${item.name}`}>Add to wardrobe</button>
+        <div className="tile-actions">
+          {problem && <p role="alert" className="error">{problem}</p>}
+          {confirming && (
+            <div className="buy-panel" role="group" aria-label={`Confirm purchase of ${item.name}`}>
+              <p className="muted">{`${formatPrice(item.price ?? 0, item.currency ?? 'INR')} · H&M · ${today}`}</p>
+              <div className="buy-buttons">
+                <button type="button" className="primary" disabled={busy} onClick={() => void buy()} aria-label={`Confirm purchase ${item.name}`}>Confirm purchase</button>
+                <button type="button" disabled={busy} onClick={() => setConfirming(false)} aria-label={`Cancel purchase ${item.name}`}>Cancel</button>
+              </div>
+            </div>
+          )}
+          {bought && (
+            <div role="status" className="bought">
+              <p>Bought: added to your wardrobe and purchases (demo only: nothing was charged)</p>
+              <p className="row"><Link href="/purchases">Purchases</Link><Link href="/">Wardrobe</Link></p>
+            </div>
+          )}
+          <div className="buttons3">
+            <button type="button" className="primary" disabled={!priced || confirming || bought || busy} onClick={() => setConfirming(true)} aria-label={`Buy now ${item.name}`}>Buy now</button>
+            <button type="button" disabled={onList || busy} onClick={() => void wish()} aria-label={`Add to wishlist ${item.name}`}>{onList ? 'On your wishlist ✓' : 'Add to wishlist'}</button>
+            <button type="button" onClick={onChoose} aria-label={`Choose ${item.name}`}>Add to wardrobe</button>
+          </div>
           <SourceLink url={item.productUrl} />
         </div>
       </div>
@@ -45,6 +113,7 @@ export function CatalogueView() {
   const [error, setError] = useState('');
   const [barcode, setBarcode] = useState<Exclude<BarcodeResult, { kind: 'invalid' | 'one' }> | null>(null); // a lookup that found none or several
   const [chosenCode, setChosenCode] = useState<string | undefined>(); // the padded code a single match was found with
+  const [wishedKeys, setWishedKeys] = useState<ReadonlySet<string>>(new Set()); // what is already on the wishlist, so a card shows "On your wishlist" from the start
   const run = useRef(0); // only the newest request may change the screen
   const load = useCallback(async (after: CatalogueCursor | null) => {
     if (!repo) return;
@@ -67,6 +136,7 @@ export function CatalogueView() {
     section.scrollIntoView({ block: 'start' });
     section.querySelector<HTMLInputElement>('input')?.focus({ preventScroll: true });
   }, [repo, chosen]);
+  useEffect(() => { if (repo) void repo.wishlist.list().then((w) => setWishedKeys(new Set(w.map((e) => e.photoId ?? e.name))), () => setWishedKeys(new Set())); }, [repo]);
   useEffect(() => { if (repo) void repo.catalogue.brands().then(setBrands, () => setBrands([])); }, [repo]);
 
   if (chosen) return <ItemForm catalogueStart={{ item: chosen, onCancel: () => setChosen(null) }} barcode={chosenCode} />;
@@ -89,7 +159,7 @@ export function CatalogueView() {
         <div role="status">
           <p>{barcode.kind === 'none' ? noMatch(barcode.gtin) : severalMatches(barcode.items.length, barcode.gtin)}</p>
           <div className="row">
-            {barcode.kind === 'many' && <ul className="list tiles">{barcode.items.map((i) => <CatalogueTile key={i.id} item={i} onChoose={() => { setChosenCode(barcode.gtin); setChosen(i); }} />)}</ul>}
+            {barcode.kind === 'many' && <ul className="list tiles">{barcode.items.map((i) => <CatalogueTile key={i.id} item={i} onChoose={() => { setChosenCode(barcode.gtin); setChosen(i); }} wished={wishedKeys.has(wishKey(i))} />)}</ul>}
             <Link href={addOwnWithBarcode(barcode.gtin)} className="button secondary">Add my own with this barcode</Link>
             <button type="button" onClick={() => setBarcode(null)}>Back to the catalogue</button>
           </div>
@@ -134,7 +204,7 @@ export function CatalogueView() {
         </div>
       )}
       <ul className="list tiles">
-        {(rows ?? []).map((i) => <CatalogueTile key={i.id} item={i} onChoose={() => setChosen(i)} />)}
+        {(rows ?? []).map((i) => <CatalogueTile key={i.id} item={i} onChoose={() => setChosen(i)} wished={wishedKeys.has(wishKey(i))} />)}
       </ul>
       {next && <button type="button" onClick={() => void load(next)}>Show 40 more</button>}
     </>

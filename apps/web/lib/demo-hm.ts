@@ -14,6 +14,13 @@ export interface HmArticle { sku: string; name: string; category: Category; subT
 const GREY: [number, number, number] = [110, 120, 130];
 const byte = (n: unknown): n is number => typeof n === 'number' && Number.isInteger(n) && n >= 0 && n <= 255;
 
+/** The owner's demo rule of 2026-11-30: a Footwear article that is Sneakers or Boots and Black or Brown is shown as Formal shoes (Sandals stay Sandals). Applied once, at parsing, so every screen sees the same sub-type. */
+function formalIfDark(category: Category, subType: SubType, rgb: [number, number, number]): SubType {
+  if (category !== 'Footwear' || (subType !== 'Sneakers' && subType !== 'Boots')) return subType;
+  const family = colourFamily(...rgb);
+  return family === 'Black' || family === 'Brown' ? 'Formal shoes' : subType;
+}
+
 /** `[[sku, name, category, subType, r, g, b], ...]`; a row that is not exactly that (10-digit sku, known category and sub-type) is dropped, and bad JSON gives an empty list. */
 export function parseHmArticles(raw: string | null): HmArticle[] {
   let rows: unknown;
@@ -24,7 +31,8 @@ export function parseHmArticles(raw: string | null): HmArticle[] {
     const [sku, name, category, subType, ...rgb] = r as unknown[];
     if (typeof sku !== 'string' || !/^[0-9]{10}$/.test(sku) || typeof name !== 'string' || name.trim() === '' || !isCategory(category) || !isSubType(category, subType)) return [];
     if (rgb.every((c) => c === null)) return [{ sku, name: name.slice(0, 120), category, subType, rgb: null }];
-    return byte(rgb[0]) && byte(rgb[1]) && byte(rgb[2]) ? [{ sku, name: name.slice(0, 120), category, subType, rgb: [rgb[0], rgb[1], rgb[2]] }] : [];
+    if (!(byte(rgb[0]) && byte(rgb[1]) && byte(rgb[2]))) return [];
+    return [{ sku, name: name.slice(0, 120), category, subType: formalIfDark(category, subType, [rgb[0], rgb[1], rgb[2]]), rgb: [rgb[0], rgb[1], rgb[2]] }];
   });
 }
 

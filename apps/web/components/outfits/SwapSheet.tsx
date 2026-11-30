@@ -6,11 +6,13 @@ import { ProductPhoto } from '../ui/ProductPhoto';
 import styles from './outfits.module.css';
 
 /** The choices for one slot, most similar first (FR-53). It sits under the card; focus moves to it on open and Escape closes it. */
-export function SwapSheet({ slot, choices, items, onPick, onClose, featured = [], titleId = 'swap-title' }: {
+export function SwapSheet({ slot, choices, items, onPick, onClose, featured = [], original, titleId = 'swap-title' }: {
   slot: Slot;
   choices: readonly string[];
   /** Demo, ranks 4 to 10: the choices (a subset of `choices`) that come from the top three outfits; they are listed first under "From your top 3". */
   featured?: readonly string[];
+  /** Demo, top three: the piece the engine first picked for this slot; listed first under "ORIGINAL PICK" (it is also in `choices`). */
+  original?: string;
   titleId?: string;
   items: ReadonlyMap<string, StoredItem>;
   onPick: (id: string) => void;
@@ -25,10 +27,12 @@ export function SwapSheet({ slot, choices, items, onPick, onClose, featured = []
         <p className="muted">No other item fits here and keeps the outfit valid.</p>
       ) : (
         <>
+          {original && <h4 className={styles.sheetGroup}>ORIGINAL PICK</h4>}
+          {original && <ChoiceList ids={[original]} items={items} onPick={onPick} />}
           {featured.length > 0 && <h4 className={styles.sheetGroup}>From your top 3</h4>}
           <ChoiceList ids={featured} items={items} onPick={onPick} />
-          {featured.length > 0 && choices.length > featured.length && <h4 className={styles.sheetGroup}>Other choices</h4>}
-          <ChoiceList ids={choices.filter((id) => !featured.includes(id))} items={items} onPick={onPick} />
+          {featured.length > 0 && choices.filter((id) => id !== original).length > featured.length && <h4 className={styles.sheetGroup}>Other choices</h4>}
+          <ChoiceList ids={choices.filter((id) => !featured.includes(id) && id !== original)} items={items} onPick={onPick} />
         </>
       )}
       <button type="button" onClick={onClose}>Cancel</button>

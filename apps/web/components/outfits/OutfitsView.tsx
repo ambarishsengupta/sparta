@@ -6,7 +6,7 @@ import type { Ctx, Hemisphere, Slot, UnlockSuggestion } from '@sparta/rules';
 import { DEMO_WARDROBE_NAMES, loadDemoWardrobe } from '../../lib/demo';
 import { HM_ARTICLES, hmCatalogue } from '../../lib/demo-hm';
 import { isNoLoginDemo } from '../../lib/demo-mode';
-import { buildMoreOutfits, deltaText, nextPenalties, topScoreNow, topScores } from '../../lib/demo-outfit-scores';
+import { buildMoreOutfits, deltaText, penaltiesFor, topScoreNow, topScores } from '../../lib/demo-outfit-scores';
 import type { MoreOutfit, Penalties, Pieces } from '../../lib/demo-outfit-scores';
 import { engineOpts } from '../../lib/engine-config';
 import { EventLog } from '../../lib/events';
@@ -131,6 +131,13 @@ export function OutfitsView() {
     setNote(`Outfit ${n} removed.`);
     void repo!.feedback?.record(answer).then((sent) => { if (!sent) setNote(`Outfit ${n} removed. Your answer could not be sent for rule tuning.`); });
   };
+  /** The swap choices for a top card; in the demo the piece the engine first picked for the slot comes first, marked, once it has been swapped out (the engine's own list leaves it out only while it is in the outfit). */
+  const sheetChoices = (card: Card, slot: Slot): { choices: string[]; original?: string } => {
+    const choices = swapOptions(card, slot, items!, ctx!, view?.kind === 'cards' ? view.anchor : undefined);
+    const orig = scores?.original[card.key]?.[slot];
+    if (!orig || card.items[slot] === orig || !view || !applySwap(view, card.key, slot, orig, items!, ctx!).ok) return { choices };
+    return { choices: [orig, ...choices.filter((id) => id !== orig)], original: orig };
+  };
   const pickSwap = (card: Card, slot: Slot, id: string) => {
     const result = applySwap(view!, card.key, slot, id, items!, ctx!);
     if (result.ok) {
@@ -139,10 +146,10 @@ export function OutfitsView() {
       setView(result.view);
       setNote(`Swapped the ${slot}. The outfit still follows the rules.`);
       if (scores && after && scores.base[card.key] !== undefined) {
-        const before = topScoreNow(scores.base[card.key]!, scores.penalties[card.key]);
-        const penalties = nextPenalties(scores.penalties[card.key], card.key, slot, id, scores.original[card.key]!, after.items);
-        const change = topScoreNow(scores.base[card.key]!, penalties) - before;
-        setScores({ ...scores, penalties: { ...scores.penalties, [card.key]: penalties } });
+        const original = scores.original[card.key]!;
+        const penalties = penaltiesFor(card.key, original, after.items);
+        const change = topScoreNow(scores.base[card.key]!, penalties) - topScoreNow(scores.base[card.key]!, penaltiesFor(card.key, original, card.items)); // both from the pieces, so nothing stale or stacked
+        setScores((s) => (s ? { ...s, penalties: { ...s.penalties, [card.key]: penalties } } : s));
         const text = deltaText(change);
         if (text) {
           clearTimeout(flashTimers.current[card.key]);
@@ -230,7 +237,7 @@ export function OutfitsView() {
                 {...(scores?.base[card.key] !== undefined ? { demoScore: { value: topScoreNow(scores.base[card.key]!, scores.penalties[card.key]), change: flash[card.key]?.text ?? null, raised: flash[card.key]?.raised ?? false } } : {})}
                 onSwap={(slot) => { opener.current = `${card.key}:${slot}`; setCloseMore((n) => n + 1); setSwap({ key: card.key, slot }); }} />
               {swap?.key === card.key && (
-                <SwapSheet slot={swap.slot} items={byId} choices={swapOptions(card, swap.slot, items!, ctx!, view.anchor)}
+                <SwapSheet slot={swap.slot} items={byId} choices={sheetChoices(card, swap.slot).choices} {...(sheetChoices(card, swap.slot).original ? { original: sheetChoices(card, swap.slot).original! } : {})}
                   onPick={(id) => pickSwap(card, swap.slot, id)} onClose={() => setSwap(null)} />
               )}
             </li>

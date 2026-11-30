@@ -42,15 +42,14 @@ export function topScores(percents: readonly (number | null)[]): number[] {
   return out;
 }
 
-/** What a swap took off a top card, per slot: each swap away from the original piece costs 2 to 4 points on top of what was already taken; going back to the original gives that slot's points back. */
+/** What the pieces now in a top card cost it, per slot. A slot holding its original piece costs 0; any other piece costs 2 to 4 points, fixed by the card, the slot and the piece. */
 export type Penalties = Partial<Record<Slot, number>>;
 export const totalPenalty = (p: Penalties | undefined): number => Object.values(p ?? {}).reduce((a, b) => a + b, 0);
-export function nextPenalties(prev: Penalties | undefined, key: string, slot: Slot, newId: ItemId, original: Pieces, now: Pieces): Penalties {
-  if (SLOT_ORDER.every((s) => now[s] === original[s])) return {};
-  const next: Penalties = { ...(prev ?? {}) };
-  if (now[slot] === original[slot]) delete next[slot];
-  else next[slot] = (prev?.[slot] ?? 0) + dropFor(`${key}|${slot}|${newId}`);
-  return next;
+/** Worked out from the pieces now in the outfit, never added to an earlier value, so swapping the original back gives the points back exactly. */
+export function penaltiesFor(key: string, original: Pieces, now: Pieces): Penalties {
+  const out: Penalties = {};
+  for (const s of SLOT_ORDER) if (now[s] !== original[s] && now[s] !== null) out[s] = dropFor(`${key}|${s}|${now[s]}`);
+  return out;
 }
 export const topScoreNow = (base: number, p: Penalties | undefined): number => base - totalPenalty(p);
 

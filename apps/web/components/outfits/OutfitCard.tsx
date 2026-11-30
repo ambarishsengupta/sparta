@@ -16,9 +16,11 @@ export interface CardProps {
   sameAs?: number | null;
   /** Complete the look: the item that stays where it is, so it gets no Swap button. */
   anchorId?: string;
+  /** Demo only: a made-up score (0 to 100) with the change a swap just made; replaces the engine's percent and the "not scored again" line. */
+  demoScore?: { value: number; change: string | null; raised: boolean };
 }
 
-export function OutfitCard({ card, index, items, onAccept, onReject, onSwap, sameAs = null, anchorId }: CardProps) {
+export function OutfitCard({ card, index, items, onAccept, onReject, onSwap, sameAs = null, anchorId, demoScore }: CardProps) {
   const n = index + 1;
   const percent = matchPercent(card);
   const { line, rest } = reasonSummary(card);
@@ -52,7 +54,18 @@ export function OutfitCard({ card, index, items, onAccept, onReject, onSwap, sam
         </details>
       )}
       {sameAs !== null && <p className="muted">Same as outfit {sameAs}</p>}
-      {percent === null ? (
+      {demoScore ? (
+        <div className={styles.scoreBlock}>
+          <div className={styles.match}>
+            <span>Score {demoScore.value}</span>
+            {demoScore.change && <span className={demoScore.raised ? styles.raised : styles.lowered} role="status">{demoScore.change}</span>}
+            <div className={styles.meter} role="meter" aria-label={`Score for outfit ${n}`} aria-valuemin={0} aria-valuemax={100} aria-valuenow={demoScore.value}>
+              <span style={{ width: `${demoScore.value}%` }} />
+            </div>
+          </div>
+          <p className="muted">Demo score</p>
+        </div>
+      ) : percent === null ? (
         <p className="muted">Swapped by you, so it is not scored again.</p>
       ) : (
         <div className={styles.match}>

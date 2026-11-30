@@ -6,9 +6,12 @@ import { ProductPhoto } from '../ui/ProductPhoto';
 import styles from './outfits.module.css';
 
 /** The choices for one slot, most similar first (FR-53). It sits under the card; focus moves to it on open and Escape closes it. */
-export function SwapSheet({ slot, choices, items, onPick, onClose }: {
+export function SwapSheet({ slot, choices, items, onPick, onClose, featured = [], titleId = 'swap-title' }: {
   slot: Slot;
   choices: readonly string[];
+  /** Demo, ranks 4 to 10: the choices (a subset of `choices`) that come from the top three outfits; they are listed first under "From your top 3". */
+  featured?: readonly string[];
+  titleId?: string;
   items: ReadonlyMap<string, StoredItem>;
   onPick: (id: string) => void;
   onClose: () => void;
@@ -16,26 +19,38 @@ export function SwapSheet({ slot, choices, items, onPick, onClose }: {
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => heading.current?.focus(), []);
   return (
-    <section className={styles.sheet} aria-labelledby="swap-title" onKeyDown={(e) => { if (e.key === 'Escape') onClose(); }}>
-      <h3 id="swap-title" tabIndex={-1} ref={heading}>Swap {SLOT_LABEL[slot].toLowerCase()}</h3>
+    <section className={styles.sheet} aria-labelledby={titleId} onKeyDown={(e) => { if (e.key === 'Escape') onClose(); }}>
+      <h3 id={titleId} tabIndex={-1} ref={heading}>Swap {SLOT_LABEL[slot].toLowerCase()}</h3>
       {choices.length === 0 ? (
         <p className="muted">No other item fits here and keeps the outfit valid.</p>
       ) : (
-        <ul className={styles.choices}>
-          {choices.map((id) => {
-            const item = items.get(id);
-            return (
-              <li key={id}>
-                <button type="button" className={styles.choice} onClick={() => onPick(id)} aria-label={`Use ${item?.name ?? id}`}>
-                  <span className="thumb"><ProductPhoto id={item?.photoId} name={item?.name ?? id} /></span>
-                  <span>{item?.name ?? id}<span className="muted"> {item?.subType}</span></span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
+        <>
+          {featured.length > 0 && <h4 className={styles.sheetGroup}>From your top 3</h4>}
+          <ChoiceList ids={featured} items={items} onPick={onPick} />
+          {featured.length > 0 && choices.length > featured.length && <h4 className={styles.sheetGroup}>Other choices</h4>}
+          <ChoiceList ids={choices.filter((id) => !featured.includes(id))} items={items} onPick={onPick} />
+        </>
       )}
       <button type="button" onClick={onClose}>Cancel</button>
     </section>
+  );
+}
+
+function ChoiceList({ ids, items, onPick }: { ids: readonly string[]; items: ReadonlyMap<string, StoredItem>; onPick: (id: string) => void }) {
+  if (ids.length === 0) return null;
+  return (
+    <ul className={styles.choices}>
+      {ids.map((id) => {
+        const item = items.get(id);
+        return (
+          <li key={id}>
+            <button type="button" className={styles.choice} onClick={() => onPick(id)} aria-label={`Use ${item?.name ?? id}`}>
+              <span className="thumb"><ProductPhoto id={item?.photoId} name={item?.name ?? id} /></span>
+              <span>{item?.name ?? id}<span className="muted"> {item?.subType}</span></span>
+            </button>
+          </li>
+        );
+      })}
+    </ul>
   );
 }

@@ -33,3 +33,25 @@
 .piece button { width: 100%; }
 .choices { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
 .choice .thumb { width: 3.5rem; }
+
+/* Demo outfit scores (no-login demo only) */
+.scoreBlock { margin: 0 0 var(--s4); }
+.scoreBlock .match { margin-bottom: 0; }
+.scoreBlock .muted { margin-top: var(--s1); margin-bottom: 0; }
+.raised { color: var(--accent); font-weight: 500; }
+.lowered { color: var(--muted); }
+.sheetGroup { margin: var(--s2) 0 0; font-size: var(--fs-label); line-height: var(--lh-label); font-weight: 500; text-transform: uppercase; letter-spacing: 0; }
+.more { margin-top: var(--s8); }
+.more > h2 { margin: 0 0 var(--s3); padding-top: var(--s4); border-top: var(--hairline-w) solid var(--rule); font-size: var(--fs-body); line-height: var(--lh-body); letter-spacing: 0; }
+.moreList { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+.moreItem { border: var(--hairline-w) solid var(--rule); background: var(--surface); }
+.moreRow { width: 100%; justify-content: flex-start; gap: var(--s4); padding: var(--s2) var(--s3); text-align: left; font-weight: 400; border: 0; flex-wrap: wrap; }
+.moreRow[aria-expanded='true'] { background: var(--row-selected); color: var(--text); }
+.moreRank { flex: none; min-width: 2.5rem; font-weight: 500; }
+.strip { display: flex; gap: var(--s1); flex-wrap: wrap; flex: 1; min-width: 0; }
+.moreScore { flex: none; display: inline-flex; align-items: center; gap: var(--s2); }
+.tag { flex: none; padding: 0 var(--s2); border: var(--hairline-w) solid var(--rule); font-size: var(--fs-label); line-height: var(--lh-label); }
+.moreBody { padding: var(--s4); border-top: var(--hairline-w) solid var(--rule); }
+.notOwned { margin: 0; font-size: var(--fs-label); line-height: var(--lh-label); text-transform: uppercase; color: var(--muted); }
+.buy2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+.buy2 button { width: 100%; min-width: 0; overflow-wrap: anywhere; }

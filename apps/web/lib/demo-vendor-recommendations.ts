@@ -28,8 +28,8 @@ const passes = (stores: Store[], f: Filters): boolean => stores.length === 0 || 
 
 /**
  * The top actions for the dashboard filters, each with its reason. Every number comes from an existing helper (restock lines, transfer suggestions, alerts, product summaries, age mix, stock by store).
- * Order: restock by earliest stockout, then transfers (most short receiver first), then demand rises (largest ratio), overstock (most cover), slow movers (lowest sell-through).
- * A product appears once: its most urgent recommendation wins. Confidence rules, written next to each kind below: High when the figure is far past its limit, Medium when it is past it, Low when it is just past it.
+ * Inside a kind: restock by earliest stockout, transfers by the shortest receiver, demand rises by largest ratio, overstock by most cover, slow movers by lowest sell-through.
+ * Selection: first the best item of each kind in the order Restock, Transfer, Push to an age group, Clear overstock, Slow down reorders (a kind whose best items name a product already picked gives its next item with a new product); then, if fewer than `n`, the rest in that same order. A product appears once. Ranks are 1..n in the order picked. Confidence rules, written next to each kind below: High when the figure is far past its limit, Medium when it is past it, Low when it is just past it.
  */
 export function recommendations(filters: Filters, n = 5): Recommendation[] {
   const groups: Recommendation[][] = [[], [], [], [], []];   // restock, transfer, demand rise, overstock, slow mover: each already in its own order
@@ -144,12 +144,16 @@ export function recommendations(filters: Filters, n = 5): Recommendation[] {
   }
 
   const seen = new Set<string>();
-  const out: Recommendation[] = [];
-  for (const r of groups.flat()) {
-    if (seen.has(r.product.id)) continue;
-    seen.add(r.product.id);
-    out.push({ ...r, rank: out.length + 1 });
-    if (out.length >= n) break;
+  const picked: Recommendation[] = [];
+  const take = (r: Recommendation): void => { seen.add(r.product.id); picked.push({ ...r, rank: picked.length + 1 }); };
+  for (const g of groups) {   // first pass: the best item of each kind, in the order of `groups`; a kind whose best item names a product already picked gives its next item with a new product
+    if (picked.length >= n) break;
+    const r = g.find((x) => !seen.has(x.product.id));
+    if (r) take(r);
   }
-  return out;
+  for (const r of groups.flat()) {   // second pass: fill what is left in the existing order, still one card per product
+    if (picked.length >= n) break;
+    if (!seen.has(r.product.id)) take(r);
+  }
+  return picked;
 }

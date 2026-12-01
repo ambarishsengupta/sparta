@@ -56,12 +56,14 @@ function LiveGaps() {
   const [filter, dispatch] = useReducer(filterReducer, null);
   const [dim, setDim] = useState<Dimension>('category_colour_family');
   const [options, setOptions] = useState<Slot<FilterOption[]>>(null);
-  const [data, setData] = useState<Slot<GapsData>>(null);
+  const key = `${dim}|${JSON.stringify(filter)}`;   // the request the shown data answers; a new key shows "loading" (null) until its answer arrives
+  const [loaded, setLoaded] = useState<{ key: string; result: Slot<GapsData> } | null>(null);
+  const data: Slot<GapsData> = loaded?.key === key ? loaded.result : null;
   const [brands, setBrands] = useState<BrandLabels>(NO_BRAND_LABELS);
   const c = () => (client.current ??= createBrowserSupabase());
   useEffect(() => { let live = true; loadBrandLabels(c()).then((m) => live && setBrands(m), () => live && setBrands(NO_BRAND_LABELS)); return () => { live = false; }; }, []);   // once per page; a failed read keeps the guessed labels, silently
   useEffect(() => { let live = true; filterOptions(c()).then((r) => live && setOptions(r), () => live && setOptions(loadFailed())); return () => { live = false; }; }, []);
-  useEffect(() => { let live = true; setData(null); loadGaps(c(), dim, filter, base.current).then((r) => live && setData(r), () => live && setData(loadFailed())); return () => { live = false; }; }, [dim, filter]);
+  useEffect(() => { let live = true; loadGaps(c(), dim, filter, base.current).then((r) => live && setLoaded({ key, result: r }), () => live && setLoaded({ key, result: loadFailed() })); return () => { live = false; }; }, [dim, filter, key]);
   return <GapsView dim={dim} filter={filter} options={options} data={data} brands={brands} onDim={setDim} onFilter={dispatch} />;
 }
 

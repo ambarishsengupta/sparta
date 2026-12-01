@@ -1,4 +1,5 @@
 import { demoArticle } from './demo-vendor';
+import { HM_ARTICLES } from './demo-hm';
 
 /**
  * FIXED, SIMULATED DEMO DATA for the vendor location pages of the no-login demo (UI wave 3b): where the users are and location-based inventory advice. There are no real users behind any figure.
@@ -66,19 +67,21 @@ interface CardSeed {
   place: string; region: Region; age: AgeGroup; segment: { kind: 'budget'; value: Budget } | { kind: 'style'; value: Style };
   action: Action; line: string; change: string; confidence: Confidence; reason: string; opportunity: number;
   category: string; subType: string; family?: string;
+  /** The demo articles hold no ethnic wear, activewear, chinos or light linen shirt, so these cards borrow the photo of the closest garment that is there. */
+  photoAs?: { category: string; subType: string; family?: string; sku?: string };
 }
 const SEEDS: readonly CardSeed[] = [
-  { place: 'Bengaluru', region: 'South', age: '25–34', segment: { kind: 'style', value: 'Smart casual' }, action: 'Stock up', line: 'Linen-blend shirts, light colours', change: '+30% for the next 8 weeks', confidence: 'High', reason: 'Wishlist adds up 42% among 25–34 in Bengaluru; few owners; hot season', opportunity: 92, category: 'Tops', subType: 'Shirt', family: 'White' },
+  { place: 'Bengaluru', region: 'South', age: '25–34', segment: { kind: 'style', value: 'Smart casual' }, action: 'Stock up', line: 'Linen-blend shirts, light colours', change: '+30% for the next 8 weeks', confidence: 'High', reason: 'Wishlist adds up 42% among 25–34 in Bengaluru; few owners; hot season', opportunity: 92, category: 'Tops', subType: 'Shirt', family: 'White', photoAs: { category: 'Tops', subType: 'Shirt', sku: '0568478011' } },
   { place: 'Mumbai', region: 'West', age: '18–24', segment: { kind: 'style', value: 'Streetwear' }, action: 'Stock up', line: 'Oversized cotton T-shirts', change: '+25% for the next 6 weeks', confidence: 'High', reason: 'Streetwear leads among 18–24 in Mumbai; wishlist adds up 35%; humid weather', opportunity: 88, category: 'Tops', subType: 'T-shirt' },
   { place: 'Delhi', region: 'North', age: '25–34', segment: { kind: 'budget', value: 'Over ₹3,000' }, action: 'Stock up', line: 'Lightweight jackets, dark colours', change: '+35% for the next 10 weeks', confidence: 'High', reason: 'Outerwear wishlists up 75% in six months; the city is cooling; few owners', opportunity: 85, category: 'Outerwear', subType: 'Jacket', family: 'Black' },
-  { place: 'Jaipur', region: 'North', age: '18–24', segment: { kind: 'style', value: 'Ethnic fusion' }, action: 'Stock up', line: 'Short kurtas for festive wear', change: '+40% for the next 6 weeks', confidence: 'High', reason: 'Fastest-growing tier 2 city (+24%); ethnic fusion is the top style; festive season', opportunity: 80, category: 'Ethnic wear', subType: 'Kurta' },
+  { place: 'Jaipur', region: 'North', age: '18–24', segment: { kind: 'style', value: 'Ethnic fusion' }, action: 'Stock up', line: 'Short kurtas for festive wear', change: '+40% for the next 6 weeks', confidence: 'High', reason: 'Fastest-growing tier 2 city (+24%); ethnic fusion is the top style; festive season', opportunity: 80, category: 'Ethnic wear', subType: 'Kurta', photoAs: { category: 'Tops', subType: 'Shirt', sku: '0624110004' } },
   { place: 'Chandigarh', region: 'North', age: '25–34', segment: { kind: 'style', value: 'Streetwear' }, action: 'Stock up', line: 'Heavyweight hoodies', change: '+30% for the next 8 weeks', confidence: 'High', reason: 'Streetwear and athleisure lead; mild or cool now; hoodie wishlists outrun owners 3 to 1', opportunity: 78, category: 'Tops', subType: 'Hoodie' },
   { place: 'Delhi', region: 'North', age: '35–44', segment: { kind: 'style', value: 'Formal' }, action: 'Introduce', line: 'Wool-blend blazers', change: 'Start at 10% of the tops volume for 6 weeks', confidence: 'Medium', reason: 'Formal is the top style for 35–44; no blazer owners visible yet; cooler weeks ahead', opportunity: 74, category: 'Outerwear', subType: 'Blazer' },
-  { place: 'Hyderabad', region: 'South', age: '18–24', segment: { kind: 'style', value: 'Athleisure' }, action: 'Stock up', line: 'Track pants, neutral colours', change: '+20% for the next 8 weeks', confidence: 'Medium', reason: 'Athleisure leads among 18–24 in Hyderabad; activewear is under-owned; city growth +15%', opportunity: 70, category: 'Activewear', subType: 'Track pants' },
-  { place: 'Pune', region: 'West', age: '25–34', segment: { kind: 'budget', value: '₹1,500–₹3,000' }, action: 'Stock up', line: 'Slim chinos, earth tones', change: '+15% for the next 6 weeks', confidence: 'Medium', reason: 'Fastest-growing tier 1 city (+21%); most users are 25–34 in the middle budget band', opportunity: 66, category: 'Bottoms', subType: 'Chinos', family: 'Beige' },
+  { place: 'Hyderabad', region: 'South', age: '18–24', segment: { kind: 'style', value: 'Athleisure' }, action: 'Stock up', line: 'Track pants, neutral colours', change: '+20% for the next 8 weeks', confidence: 'Medium', reason: 'Athleisure leads among 18–24 in Hyderabad; activewear is under-owned; city growth +15%', opportunity: 70, category: 'Activewear', subType: 'Track pants', photoAs: { category: 'Bottoms', subType: 'Trousers', sku: '0897655001' } },
+  { place: 'Pune', region: 'West', age: '25–34', segment: { kind: 'budget', value: '₹1,500–₹3,000' }, action: 'Stock up', line: 'Slim chinos, earth tones', change: '+15% for the next 6 weeks', confidence: 'Medium', reason: 'Fastest-growing tier 1 city (+21%); most users are 25–34 in the middle budget band', opportunity: 66, category: 'Bottoms', subType: 'Chinos', family: 'Beige', photoAs: { category: 'Bottoms', subType: 'Trousers', sku: '0824816003' } },
   { place: 'Guwahati', region: 'East', age: '25–34', segment: { kind: 'style', value: 'Minimal' }, action: 'Stock up', line: 'Light rain jackets', change: '+20% for the next 8 weeks', confidence: 'Low', reason: 'Small base (10 users) but growing +26%; showers expected; outerwear wishlists lead', opportunity: 60, category: 'Outerwear', subType: 'Jacket' },
   { place: 'Indore', region: 'West', age: '18–24', segment: { kind: 'budget', value: 'Under ₹1,500' }, action: 'Introduce', line: 'White sneakers, entry price', change: 'Start with 40 pairs for 6 weeks', confidence: 'Low', reason: 'Most 18–24 users are in the lowest budget band; sneakers are a top wishlist item; small base', opportunity: 55, category: 'Footwear', subType: 'Sneakers', family: 'White' },
-  { place: 'Kolkata', region: 'East', age: '45+', segment: { kind: 'style', value: 'Ethnic fusion' }, action: 'Introduce', line: 'Nehru jackets, muted colours', change: 'Start at 5% of the outerwear volume for 8 weeks', confidence: 'Low', reason: 'Highest share of 45+ users (24%); ethnic fusion is the top style; few matching items owned', opportunity: 50, category: 'Ethnic wear', subType: 'Nehru jacket' },
+  { place: 'Kolkata', region: 'East', age: '45+', segment: { kind: 'style', value: 'Ethnic fusion' }, action: 'Introduce', line: 'Nehru jackets, muted colours', change: 'Start at 5% of the outerwear volume for 8 weeks', confidence: 'Low', reason: 'Highest share of 45+ users (24%); ethnic fusion is the top style; few matching items owned', opportunity: 50, category: 'Ethnic wear', subType: 'Nehru jacket', photoAs: { category: 'Occasion wear', subType: 'Waistcoat' } },
   { place: 'Chennai', region: 'South', age: '25–34', segment: { kind: 'budget', value: 'Under ₹1,500' }, action: 'Hold', line: 'Cotton T-shirts, basics', change: 'Keep the current level for 8 weeks', confidence: 'Medium', reason: 'Purchases and wishlists are level; ownership is already high; city growth is slow (+7%)', opportunity: 40, category: 'Tops', subType: 'T-shirt', family: 'Navy' },
   { place: 'South region', region: 'South', age: '45+', segment: { kind: 'budget', value: '₹1,500–₹3,000' }, action: 'Hold', line: 'Cotton shirts, classic colours', change: 'Keep the current level for 6 weeks', confidence: 'High', reason: 'Steady purchases among 45+ across the four southern cities; no sign of a gap', opportunity: 38, category: 'Tops', subType: 'Shirt', family: 'Blue' },
   { place: 'Lucknow', region: 'North', age: '45+', segment: { kind: 'style', value: 'Formal' }, action: 'Hold', line: 'Leather formal shoes', change: 'Keep the current level for 8 weeks', confidence: 'Low', reason: 'Formal is the top style for 45+; wishlists and ownership are about equal; small base', opportunity: 35, category: 'Footwear', subType: 'Formal shoes', family: 'Brown' },
@@ -89,10 +92,14 @@ const SEEDS: readonly CardSeed[] = [
 export interface PlanCard extends CardSeed { id: string; photoId: string | null; headline: string }
 
 /** The 16 recommendation cards. The photograph is the H&M demo article of the card's category and sub-type (null with no article list), the same every time. */
-export const planCards = (): PlanCard[] => SEEDS.map((s, i) => ({
-  ...s, id: `plan-${i + 1}`, photoId: demoArticle(s.category, 0, { subType: s.subType, ...(s.family ? { family: s.family } : {}) })?.sku ?? null,
-  headline: `${s.action}: ${s.line} in ${s.place}`,
-}));
+export const planCards = (): PlanCard[] => SEEDS.map((s, i) => {
+  const ph = s.photoAs ?? s;
+  const exact = s.photoAs?.sku ? HM_ARTICLES.find((a) => a.sku === s.photoAs?.sku) : undefined;   // the band-collar shirt and the jogger, when the article list holds them
+  return {
+    ...s, id: `plan-${i + 1}`, photoId: exact?.sku ?? demoArticle(ph.category, 0, { subType: ph.subType, ...(ph.family ? { family: ph.family } : {}) })?.sku ?? null,
+    headline: `${s.action}: ${s.line} in ${s.place}`,
+  };
+});
 
 export const segmentText = (c: { age: AgeGroup; segment: CardSeed['segment'] }) => `${c.age} · ${c.segment.value}`;
 

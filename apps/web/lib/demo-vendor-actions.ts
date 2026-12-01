@@ -28,7 +28,7 @@ function makeStore<T>(key: string, empty: T, parse: (raw: unknown) => T): Store<
   const notify = () => subs.forEach((f) => f());
   const get = (): T => {
     if (typeof window === 'undefined' || memoryOnly) return value;
-    let now: string | null = null;
+    let now: string | null;
     try { now = window.localStorage.getItem(key); } catch { return value; }
     if (now !== raw) {
       raw = now;
@@ -79,9 +79,8 @@ const thresholdStore = makeStore(THRESHOLDS_KEY, { restockCover: FACTORY_THRESHO
 /** The one live Thresholds object. `demo-vendor-retail.ts` uses it as `DEFAULT_THRESHOLDS`, so every function that takes the default sees the saved values. It is updated in place. */
 const LIVE: Thresholds = { ...FACTORY_THRESHOLDS };
 function applyLive(): void { const s = thresholdStore.get(); LIVE.restockCover = s.restockCover; LIVE.overstockCover = s.overstockCover; }
-/** The live thresholds object (the same object every time). In a browser it already holds the saved values when the first screen renders. */
+/** The live thresholds object (the same object every time). It holds the factory values until the first screen has hydrated (as on the server), then the values saved in this browser. */
 export const liveThresholds = (): Thresholds => LIVE;
-if (typeof window !== 'undefined') applyLive();
 
 /** A copy of the thresholds now in force. */
 export const getThresholds = (): Thresholds => ({ ...LIVE });
@@ -102,6 +101,8 @@ const versionSubs = new Set<() => void>();
 const bump = () => { version += 1; versionSubs.forEach((f) => f()); };
 const subscribeVersion = (cb: () => void) => {
   versionSubs.add(cb);
+  const saved = thresholdStore.get();   // first subscription after hydration: switch from the factory values to the saved ones
+  if (saved.restockCover !== LIVE.restockCover || saved.overstockCover !== LIVE.overstockCover) { applyLive(); bump(); }
   const off = thresholdStore.subscribe(() => { applyLive(); bump(); });   // a change made in another tab
   return () => { versionSubs.delete(cb); off(); };
 };

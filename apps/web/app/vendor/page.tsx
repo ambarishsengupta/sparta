@@ -3,6 +3,7 @@ import { RetailDashboard } from '../../components/vendor/dashboard/RetailDashboa
 import { Teasers } from '../../components/vendor/insights/Teasers';
 import { Dashboard } from '../../components/vendor/Dashboard';
 import { isNoLoginDemo } from '../../lib/demo-mode';
+import { ThresholdsKeyed } from '../../components/vendor/actions/ThresholdsKeyed';
 import { DEMO_VENDOR_NAME } from '../../lib/demo-vendor';
 import { createServerSupabase } from '../../lib/supabase/server';
 import { ownVendor } from '../../lib/vendor/access';
@@ -15,7 +16,7 @@ export default async function Page() {
         <h1>Dashboard</h1>
         <p className="muted">{DEMO_VENDOR_NAME}</p>
         <p className="muted">Simulated demo data: no real users or sales.</p>
-        <Suspense fallback={<p role="status">Loading the dashboard.</p>}><RetailDashboard /></Suspense>
+        <ThresholdsKeyed><Suspense fallback={<p role="status">Loading the dashboard.</p>}><RetailDashboard /></Suspense></ThresholdsKeyed>
         <div className="wide vd-below"><Teasers /></div>
         <h2>Pilot audience insights</h2>
         <Dashboard />

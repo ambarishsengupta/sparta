@@ -10,7 +10,7 @@ import { liveThresholds } from './demo-vendor-actions';
  *
  * Shape of the data (hand-made, so the screens have something to say): a seasonal lift on outerwear, two best sellers (the graphic T-shirt and the slim jeans), two slow movers (shorts, blazer),
  * three products heading for a stockout within 2 weeks at named stores (hoodie, cargo trousers, bomber jacket), one overstocked (sandals), one new launch, the 25-34 group the largest overall and
- * 18-24 leading in the streetwear-like items. The weeks run Mon 31 Aug 2026 to Sun 22 Nov 2026 (12 weeks, "now" is the end of week 12), plus a 4-week forecast; the 12 weeks before them are used
+ * 18-24 leading in the streetwear-like items. The 12 weeks end with the last full week before today (Monday to Sunday, "now" is the end of week 12), so stockout dates always lie ahead; then a 4-week forecast; the 12 weeks before them are used
  * only for the "versus previous period" figures.
  */
 
@@ -112,7 +112,13 @@ const PRE = 12;                       // hidden weeks before week 0, used only f
 const T_NOW = PRE + HISTORY_WEEKS - 1; // internal index of the last actual week (public week 11)
 const T = PRE + WEEK_COUNT;           // internal weeks 0 to 27
 const DAY = 86_400_000;
-const WEEK0 = Date.UTC(2026, 7, 31);  // Monday 31 August 2026
+/** Monday of public week 0: eleven weeks before the Monday of the last full week. Only the dates move with the calendar; every number stays the same. */
+const WEEK0 = (() => {
+  const now = new Date();
+  const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const thisMonday = today - ((now.getUTCDay() + 6) % 7) * DAY;
+  return thisMonday - HISTORY_WEEKS * 7 * DAY;   // the last full week starts 7 days before this Monday; week 0 starts 11 weeks before that
+})();
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const iso = (ms: number): string => new Date(ms).toISOString().slice(0, 10);
 /** The Monday of public week w (0 to 15; negative is before the 12 shown). */
@@ -170,12 +176,13 @@ const NEW_LAUNCH = 5;   // week index of the one new launch
 function pickArticles(): (HmArticle | null)[] {
   const out: (HmArticle | null)[] = [];
   const used = new Set<string>();
+  const usedNames = new Set<string>();   // two colours of one article share a name; showing both would list the name twice
   for (const spec of SPECS) {
     const pool = HM_ARTICLES.filter((a) => a.category === spec.cat).sort((a, b) => (a.sku < b.sku ? -1 : 1));
-    const fresh = pool.filter((a) => !used.has(a.sku));
+    const fresh = pool.filter((a) => !used.has(a.sku) && !usedNames.has(a.name.toLowerCase()));
     const from = fresh.length > 0 ? fresh : pool;
     const pick = from.find((a) => a.subType === spec.sub) ?? from[0] ?? null;
-    if (pick) used.add(pick.sku);
+    if (pick) { used.add(pick.sku); usedNames.add(pick.name.toLowerCase()); }
     out.push(pick);
   }
   return out;
@@ -229,7 +236,6 @@ function growth(spec: Spec, i: number): number {
   if (spec.rising || spec.short) return 0.02;
   return ((i * 37) % 11) / 1000 - 0.003;  // between -0.003 and +0.007 a week
 }
-const roleOf = (i: number): Role | undefined => SPECS[i]?.role;
 
 // cube[p][s][a][t]
 const UN: number[][][][] = [];

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useMemo, useState } from 'react';
 import { StatusBadge } from '../../ui/charts';
-import { PACK_SIZE, PRODUCTS, STORES, DEMO_TODAY, formatInr, formatNumber, formatWeeks, getProduct, restockSuggestion, stockByStore, type Product, type StockStatus, type Store } from '../../../lib/demo-vendor-retail';
+import { PACK_SIZE, PRODUCTS, STORES, formatInr, formatNumber, formatWeeks, getProduct, restockSuggestion, stockByStore, type Product, type StockStatus, type Store } from '../../../lib/demo-vendor-retail';
 import { createOrder, type DemoOrder } from '../../../lib/demo-vendor-actions';
 import { downloadCsv } from '../../../lib/demo-csv';
 import { useThresholdsVersion } from './hooks';
@@ -34,11 +34,16 @@ export function RestockBuilder() {
 
 function Builder({ pre }: { pre: string }) {
   const tv = useThresholdsVersion();
-  const lines = useMemo(suggestedLines, [tv]);
+  // tv changes when the thresholds change, which recomputes the suggested lines
+  const lines = useMemo(() => { void tv; return suggestedLines(); }, [tv]);
   const [product, setProduct] = useState(pre);
   const [store, setStore] = useState('');
   const [qty, setQty] = useState<Record<string, number>>({});
-  const [ticked, setTicked] = useState<Set<string>>(() => new Set(lines.filter((l) => (pre ? l.product.id === pre : l.status === 'Restock now')).map((l) => l.key)));
+  const [ticked, setTicked] = useState<Set<string>>(() => {
+    const urgent = lines.filter((l) => l.status === 'Restock now' && (!pre || l.product.id === pre));
+    const start = pre && urgent.length === 0 ? lines.filter((l) => l.product.id === pre) : urgent;   // a product with no urgent store: tick all of its lines
+    return new Set(start.map((l) => l.key));
+  });
   const [created, setCreated] = useState<DemoOrder | null>(null);
 
   const unitsOf = (l: Line) => qty[l.key] ?? l.suggested;
@@ -51,7 +56,7 @@ function Builder({ pre }: { pre: string }) {
   const step = (l: Line, by: number) => setQty((q) => ({ ...q, [l.key]: Math.min(MAX_UNITS, Math.max(PACK_SIZE, (q[l.key] ?? l.suggested) + by)) }));
   const create = () => {
     if (picked.length === 0) return;
-    setCreated(createOrder(picked.map((l) => ({ productId: l.product.id, storeId: l.store.id, units: unitsOf(l), unitCost: l.product.cost })), DEMO_TODAY));
+    setCreated(createOrder(picked.map((l) => ({ productId: l.product.id, storeId: l.store.id, units: unitsOf(l), unitCost: l.product.cost })), new Date().toISOString().slice(0, 10)));   // the order is dated the day it is created
     setTicked(new Set());
   };
   const exportCsv = () => downloadCsv('northline-restock-list.csv', [
@@ -66,7 +71,7 @@ function Builder({ pre }: { pre: string }) {
         <label>Store<select value={store} onChange={(e) => setStore(e.target.value)}><option value="">All stores</option>{STORES.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</select></label>
         <button type="button" onClick={exportCsv} disabled={shown.length === 0}>Export CSV</button>
       </div>
-      {pre ? <p className="muted">Opened for {getProduct(pre)?.name}: its lines are ticked. Choose "All products" to see the rest.</p> : null}
+      {pre ? <p className="muted">Opened for {getProduct(pre)?.name}: the stores where it needs restocking now are ticked (all its stores when none does). Choose "All products" to see the rest.</p> : null}
 
       <section className="va-total" aria-label="Order total">
         <p role="status"><b>{picked.length}</b> {picked.length === 1 ? 'line' : 'lines'} ticked · <b>{formatNumber(totalUnits)}</b> units · <b>{formatInr(totalCost)}</b> at cost</p>

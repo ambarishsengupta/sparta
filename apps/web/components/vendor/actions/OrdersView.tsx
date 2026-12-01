@@ -31,11 +31,16 @@ export function OrdersView() {
             <tbody>
               {rows.map((o) => {
                 const next = nextOf(o);
+                const products = [...new Map(o.lines.map((l) => [l.productId, getProduct(l.productId)] as const)).values()].filter((p) => p !== undefined);
                 return (
                     <tr key={o.number}>
                       <th scope="row">{o.number}</th>
                       <td>{formatDate(o.date)}</td>
                       <td>
+                        <div className="va-strip" aria-label={`Products in order ${o.number}`}>
+                          {products.slice(0, 6).map((p) => <Thumb key={p.id} product={p} />)}
+                          {products.length > 6 ? <span className="muted">+{products.length - 6} more</span> : null}
+                        </div>
                         <details className="va-lines">
                           <summary>{o.lines.length} {o.lines.length === 1 ? 'line' : 'lines'}</summary>
                           <ul>

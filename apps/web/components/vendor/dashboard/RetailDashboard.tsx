@@ -6,6 +6,7 @@ import { kpis, type Filters } from '../../../lib/demo-vendor-retail';
 import { ChartsRow1, ChartsRow2, ChartsRow3 } from './ChartRows';
 import { FilterBar } from './FilterBar';
 import { ItemAgeHeatmap } from './Heat';
+import { Recommendations } from './Recommendations';
 import { StoreBoard } from './StoreBoard';
 import { BestPerformersStrip, NeedsStockStrip } from './Strips';
 import { filtersFromQuery, queryFromFilters } from './filters';
@@ -22,6 +23,7 @@ export function RetailDashboard() {
   return (
     <div className="wide vd">
       <FilterBar filters={filters} onChange={onChange} />
+      <Recommendations filters={filters} />
       <section className="vd-block" aria-label={`Key figures, ${period}`}>
         <div className="vd-kpis">
           {tiles.map((k) => (

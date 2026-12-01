@@ -27,7 +27,7 @@ export function GapsTable({ caption, rows, hidden = [] }: { caption: string; row
       <tbody>
         {rows.map((r) => (
           <tr key={r.code ?? r.segment}>
-            {photos && <td><div className="thumb"><ProductPhoto id={r.photo} name={r.segment} /></div></td>}
+            {photos && <td><div className="vgap-photo"><ProductPhoto id={r.photo} name={r.segment} /></div></td>}
             <th scope="row">{r.segment}</th>
             <td>{r.owner_users_rounded === null ? <Suppressed /> : r.owner_users_rounded}</td>
             <td>{r.wishlist_users_rounded}</td>

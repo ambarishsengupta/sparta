@@ -6,7 +6,7 @@ import type { Ctx, Hemisphere, Slot, UnlockSuggestion } from '@sparta/rules';
 import { DEMO_WARDROBE_NAMES, loadDemoWardrobe } from '../../lib/demo';
 import { HM_ARTICLES, hmCatalogue } from '../../lib/demo-hm';
 import { isNoLoginDemo } from '../../lib/demo-mode';
-import { buildMoreOutfits, deltaText, guideScoreOfIds } from '../../lib/demo-outfit-scores';
+import { deltaText, guideScoreOfIds, rankAllTen } from '../../lib/demo-outfit-scores';
 import type { MoreOutfit, Pieces } from '../../lib/demo-outfit-scores';
 import { engineOpts } from '../../lib/engine-config';
 import { EventLog } from '../../lib/events';
@@ -29,7 +29,7 @@ import { SwapSheet } from './SwapSheet';
 import { UnlockPanel } from './UnlockPanel';
 import styles from './outfits.module.css';
 
-/** Demo outfit scores (no-login demo only): the top cards' keys best score first (display order only), their first pieces, and the #4 to #10 list built for this occasion. Every score is worked out from the Sparta Outfit Guide. */
+/** Demo outfit scores (no-login demo only): the top cards' keys in rank order (best guide score first; the three cards are the guide's best three, see rankAllTen), their first pieces, and the #4 to #10 list built for this occasion. Every score is worked out from the Sparta Outfit Guide. */
 interface DemoScores { order: string[]; original: Record<string, Pieces>; more: MoreOutfit[]; catalogue: ReadonlyMap<string, CatalogueItem>; round: number }
 const DEMO = DEMO_WARDROBE_NAMES.includes('Office regular') ? 'Office regular' : (DEMO_WARDROBE_NAMES[0] ?? '');
 
@@ -85,15 +85,20 @@ export function OutfitsView() {
     if (!o || !list) { setCtx(null); setView(null); return; }
     const next = buildCtx(o, h);
     setCtx(next);
-    const started = startView(list, next, { ...engine.suggest, ...(a ? { anchor: a } : {}) });
+    const engineView = startView(list, next, { ...engine.suggest, ...(a ? { anchor: a } : {}) });
+    if (!demoOn || engineView.kind !== 'cards') { setView(engineView); setScores(null); return; }
+    // Demo, no anchor: rank all ten by the guide score (the top three are the guide's best three, not the engine's picks). Complete the look keeps the engine's cards.
+    const ranked = a ? null : rankAllTen(list, next, shop);
+    const started: View = ranked && ranked.top.length > 0 ? { kind: 'cards', cards: ranked.top } : engineView;
     setView(started);
-    if (!demoOn || started.kind !== 'cards') { setScores(null); return; }
-    const built = a ? null : buildMoreOutfits(list, next, started.cards.map((c) => c.key), shop);
+    if (started.kind !== 'cards') { setScores(null); return; }
     const listById = new Map(list.map((i) => [i.id, i]));
-    const order = started.cards.map((c, i) => ({ key: c.key, i, score: guideScoreOfIds(c.items, next, (id) => listById.get(id)).score })).sort((x, y) => y.score - x.score || x.i - y.i).map((x) => x.key); // best first, once per view
+    const order = a // the anchor case keeps a display order: best guide score first, once per view; otherwise the cards are already in rank order
+      ? started.cards.map((c, i) => ({ key: c.key, i, score: guideScoreOfIds(c.items, next, (id) => listById.get(id)).score })).sort((x, y) => y.score - x.score || x.i - y.i).map((x) => x.key)
+      : started.cards.map((c) => c.key);
     setScores((old) => ({
       order, original: Object.fromEntries(started.cards.map((c) => [c.key, { ...c.items }])),
-      more: built?.outfits ?? [], catalogue: built?.catalogue ?? new Map(), round: (old?.round ?? 0) + 1,
+      more: ranked?.outfits ?? [], catalogue: ranked?.catalogue ?? new Map(), round: (old?.round ?? 0) + 1,
     }));
   };
   const pick = (o: Occasion) => { setOccasion(o); ask(o, hemisphere); };
@@ -173,7 +178,7 @@ export function OutfitsView() {
   };
 
   const rankOf = (key: string) => { const n = scores?.order.indexOf(key) ?? -1; return n < 0 ? Number.MAX_SAFE_INTEGER : n; };
-  const shownCards = view?.kind === 'cards' ? (scores ? [...view.cards].sort((a, b) => rankOf(a.key) - rankOf(b.key)) : view.cards) : []; // display order only: best guide score first at the start of a view
+  const shownCards = view?.kind === 'cards' ? (scores && anchor ? [...view.cards].sort((a, b) => rankOf(a.key) - rankOf(b.key)) : view.cards) : []; // Complete the look only: best guide score first at the start of a view; otherwise the cards are in rank order already and never re-sort
   /** The score on a top card: from the card's pieces as they are now, with the change a swap just made. */
   const demoScoreOf = (card: Card) => { const explain = guideScoreOfIds(card.items, ctx!, itemOf); return { value: explain.score, explain, change: flash[card.key]?.text ?? null, raised: flash[card.key]?.raised ?? false }; };
   const noActive = items !== null && !items.some((i) => i.status === 'active');

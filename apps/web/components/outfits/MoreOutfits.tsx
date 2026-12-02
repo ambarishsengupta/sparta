@@ -38,7 +38,7 @@ function chipsFor(items: Pieces): { id: string; slots: Slot[] }[] {
 interface Flash { text: string; raised: boolean }
 
 /**
- * Demo, ranks 4 to 10: a condensed list under the top three, sorted by guide score (best first) when it is built and not again after a swap, so rows do not jump. One row per outfit (rank, small photos, score, "N TO BUY"); a click opens it in place (one at a time)
+ * Demo, ranks 4 to 10: a condensed list under the top three, ranks 4 to 10 of the ten outfits ranked by guide score (rankAllTen: every one scores no higher than card 3, best first). It is sorted once when built and not again after a swap, so rows do not jump. One row per outfit (rank, small photos, score, "N TO BUY"); a click opens it in place (one at a time)
  * to the same photo layout as the top three. A piece the user does not own can be bought or wished for here, exactly as on a catalogue card.
  */
 export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, closeSignal, onSheetOpen, onBought }: {
@@ -108,6 +108,7 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, clos
   return (
     <section className={styles.more} aria-labelledby="more-title">
       <h2 id="more-title">{`#4 to #10: more outfits for ${ctx.occasion}`}</h2>
+      <p className="muted">Ranked by the guide score, best first. Outfits that need a purchase appear where they score.</p>
       <ul className={styles.moreList}>
         {outfits.map((o, idx) => {
           const rank = idx + 4;

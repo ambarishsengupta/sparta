@@ -2,67 +2,31 @@ import { hexToRgb } from '@sparta/taxonomy';
 import { outfitProblems, rankedPool, usablePlacements } from '@sparta/rules';
 import type { Ctx, Item, ItemId, Slot } from '@sparta/rules';
 import type { CatalogueItem } from './catalogue';
+import { guideScore } from './demo-guide-score';
+import type { GuideScore } from './demo-guide-score';
 
 /**
- * DEMO OUTFIT SCORES (no-login demo only). A preview of a later feature whose scores will come from the training catalogue:
- * every number here is made up by the rules below, never measured, and every rule is deterministic (the same outfit and the same swaps give the same score).
+ * DEMO OUTFIT SCORES (no-login demo only). Every score is worked out from the Sparta Outfit Guide by lib/demo-guide-score.ts: the closest guide look,
+ * slot by slot (sub-type for shape, CIELAB distance for colour; the colours of guide pieces are approximate, chosen by name). Deterministic: the same outfit gives the same score.
+ * This file builds the #4 to #10 list and keeps the demo helpers for swaps.
  */
 export const SLOT_ORDER: readonly Slot[] = ['top', 'bottom', 'layer', 'footwear', 'accessory'];
 export type Pieces = Record<Slot, ItemId | null>;
-
-/** Used for a top card when the engine gives no percent. */
-export const FALLBACK_SCORES: readonly number[] = [92, 87, 81];
-const TOP_GAP = 3; // the top three are at least this far apart
-const TOP_MAX = 99;
-const TOP_MIN = 60; // keeps room under card 3 for seven more outfits that never go below the floor
-export const MORE_FLOOR = 50;
 export const MORE_COUNT = 7;
 const BUY_TARGET = 2; // of the seven, up to this many are built with H&M pieces the user does not own
 
-/** FNV-1a: a small stable hash, so a "random" step is the same every time for the same text. */
-export function hashOf(text: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < text.length; i += 1) { h ^= text.charCodeAt(i); h = Math.imul(h, 16777619); }
-  return h >>> 0;
-}
-/** 2, 3 or 4 points, fixed by the text. */
-export const dropFor = (text: string): number => 2 + (hashOf(`drop|${text}`) % 3);
-/** 3, 4 or 5 points, fixed by the text. */
-export const raiseFor = (text: string): number => 3 + (hashOf(`raise|${text}`) % 3);
-
 export const itemSetKey = (items: Pieces): string => Object.values(items).filter((id): id is string => id !== null).sort().join('+');
-
-/** Rule 1: the scores of the top cards. Each starts at the engine's percent (or 92, 87, 81 when it gives none), is kept between 60 and 99, then is forced at least 3 below the card above it. */
-export function topScores(percents: readonly (number | null)[]): number[] {
-  const out: number[] = [];
-  percents.forEach((p, i) => {
-    const start = Math.min(TOP_MAX, Math.max(TOP_MIN, p ?? FALLBACK_SCORES[i] ?? FALLBACK_SCORES[FALLBACK_SCORES.length - 1]!));
-    out.push(i === 0 ? start : Math.min(start, out[i - 1]! - TOP_GAP));
-  });
-  return out;
-}
-
-/** What the pieces now in a top card cost it, per slot. A slot holding its original piece costs 0; any other piece costs 2 to 4 points, fixed by the card, the slot and the piece. */
-export type Penalties = Partial<Record<Slot, number>>;
-export const totalPenalty = (p: Penalties | undefined): number => Object.values(p ?? {}).reduce((a, b) => a + b, 0);
-/** Worked out from the pieces now in the outfit, never added to an earlier value, so swapping the original back gives the points back exactly. */
-export function penaltiesFor(key: string, original: Pieces, now: Pieces): Penalties {
-  const out: Penalties = {};
-  for (const s of SLOT_ORDER) if (now[s] !== original[s] && now[s] !== null) out[s] = dropFor(`${key}|${s}|${now[s]}`);
-  return out;
-}
-export const topScoreNow = (base: number, p: Penalties | undefined): number => base - totalPenalty(p);
 
 /** A signed change for the little note next to a score: a real minus sign, and nothing when nothing changed. */
 export const deltaText = (d: number): string | null => (d === 0 ? null : d > 0 ? `+${d}` : `−${Math.abs(d)}`);
 
 /* ------------------------------ ranks 4 to 10 ------------------------------ */
 
-export interface MoreOutfit { id: string; items: Pieces; stored: number }
+export interface MoreOutfit { id: string; items: Pieces }
 
 /** The catalogue item as the engine reads an item; null when its colour is unknown. */
 export function catalogueAsItem(c: CatalogueItem): Item | null {
-  if (!c.colourFamily || !/^#[0-9A-Fa-f]{6}$/.test(c.hex)) return null;
+  if (!c.colourFamily || !/^#[0-9a-f]{6}$/i.test(c.hex)) return null;
   return { id: c.id, name: c.name, category: c.category, subType: c.subType, rgb: hexToRgb(c.hex), colourFamily: c.colourFamily, pattern: c.pattern, seasons: c.seasons, occasions: c.occasions, condition: null, favourite: false, status: 'active' };
 }
 
@@ -77,9 +41,9 @@ export interface BuiltMore { outfits: MoreOutfit[]; catalogue: ReadonlyMap<strin
  *  - own: the best other combinations of the user's own wardrobe (the engine's own list of valid outfits, not the top three, each next pick the best one that reuses the fewest pieces);
  *  - buy: up to 2 outfits where one or two pieces of one of those are swapped for an H&M demo catalogue item the user does not own (same slot, matching sub-type first, the occasion tag must match, and the whole outfit must pass the hard rules);
  *  - if the catalogue gives fewer than 2, own combinations fill the rest, and if the wardrobe gives fewer than 7 in all, fewer are shown.
- * Scores: card 3's start score minus 2 to 4 for the first, then 2 to 4 less for each next one (the step is fixed by the outfit), never below 50 and always strictly falling.
+ * Order: the seven are sorted by their guide score, best first, once, when the list is built (ties keep the engine's order). Nothing caps them under card 3: a #4 to #10 outfit may score above it.
  */
-export function buildMoreOutfits(own: readonly Item[], ctx: Ctx, topKeys: readonly string[], card3Score: number, catalogue: readonly CatalogueItem[]): BuiltMore {
+export function buildMoreOutfits(own: readonly Item[], ctx: Ctx, topKeys: readonly string[], catalogue: readonly CatalogueItem[]): BuiltMore {
   const ranked = rankedPool(own.filter((i) => i.status === 'active'), ctx);
   const none: BuiltMore = { outfits: [], catalogue: new Map() };
   if ('missing' in ranked) return none;
@@ -143,25 +107,17 @@ export function buildMoreOutfits(own: readonly Item[], ctx: Ctx, topKeys: readon
   const keep = Math.min(chosen.length, MORE_COUNT - buys.length);
   const merged = [...chosen.slice(0, keep), ...buys].sort((a, b) => b.base - a.base || (a.key < b.key ? -1 : 1));
 
-  // demo scores: strictly falling, 2 to 4 apart, never below 50 and always below card 3
-  const out: MoreOutfit[] = [];
-  let prev = card3Score;
-  merged.forEach((m, i) => {
-    const step = dropFor(`more|${m.key}`);
-    const stored = Math.max(MORE_FLOOR + (merged.length - 1 - i), prev - step);
-    out.push({ id: `more-${i + 1}`, items: idsOf(m.outfit), stored });
-    prev = stored;
-  });
+  // sorted by the real guide score, best first (a stable sort: ties keep the engine's order)
+  const out: MoreOutfit[] = merged.map((m, i) => ({ m, i, score: guideScore(m.outfit, ctx).score })).sort((a, b) => b.score - a.score || a.i - b.i)
+    .map(({ m }, i) => ({ id: `more-${i + 1}`, items: idsOf(m.outfit) }));
   const used2 = new Map<string, CatalogueItem>();
   for (const m of out) for (const id of Object.values(m.items)) { const c = id ? byCatalogueId.get(id) : undefined; if (c) used2.set(c.id, c); }
   return { outfits: out, catalogue: used2 };
 }
 
-/** What each #4 to #10 outfit shows: sorted by stored score (ties keep their order), every one at least 1 under the one above, the first under `ceiling` (card 3's score), none under 50. */
-export function shownScores(list: readonly MoreOutfit[], ceiling: number): { outfit: MoreOutfit; shown: number }[] {
-  const sorted = list.map((o, i) => ({ o, i })).sort((a, b) => b.o.stored - a.o.stored || a.i - b.i);
-  let prev = ceiling;
-  return sorted.map(({ o }) => { const shown = Math.max(MORE_FLOOR, Math.min(o.stored, prev - 1)); prev = shown; return { outfit: o, shown }; });
+/** The guide score of an outfit held as piece ids; an id that cannot be found counts as an empty slot. */
+export function guideScoreOfIds(items: Pieces, ctx: Ctx, itemOf: (id: ItemId) => Item | undefined): GuideScore {
+  return guideScore(Object.fromEntries(SLOT_ORDER.map((s) => [s, itemOf(items[s] ?? '') ?? null])) as Record<Slot, Item | null>, ctx);
 }
 
 /** Put `newId` in `slot` of a #4 to #10 outfit and check the whole outfit with the engine's own check; null when it would break a rule. A piece that fills two slots leaves both first. */
@@ -178,7 +134,3 @@ export function swapMore(items: Pieces, slot: Slot, newId: ItemId, ctx: Ctx, ite
   }
   return null;
 }
-
-/** The score change a swap in a #4 to #10 outfit makes: up 3 to 5 for a piece from the top three, down 2 to 4 for any other. */
-export const moreChange = (outfitId: string, slot: Slot, newId: ItemId, fromTop: boolean): number =>
-  (fromTop ? raiseFor : (t: string) => -dropFor(t))(`${outfitId}|${slot}|${newId}`);

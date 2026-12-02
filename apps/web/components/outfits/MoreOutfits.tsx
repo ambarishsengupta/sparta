@@ -5,7 +5,7 @@ import { swapChoices } from '@sparta/rules';
 import type { Ctx, Item, Slot } from '@sparta/rules';
 import { attachmentOf, formFromCatalogue, hmPhotoId } from '../../lib/catalogue';
 import type { CatalogueItem } from '../../lib/catalogue';
-import { catalogueAsItem, deltaText, moreChange, shownScores, swapMore, MORE_FLOOR } from '../../lib/demo-outfit-scores';
+import { catalogueAsItem, deltaText, guideScoreOfIds, swapMore } from '../../lib/demo-outfit-scores';
 import type { MoreOutfit, Pieces } from '../../lib/demo-outfit-scores';
 import { EventLog, createItemLogged } from '../../lib/events';
 import { validateForm } from '../../lib/item-form';
@@ -17,6 +17,7 @@ import { SLOT_LABEL } from '../../lib/suggestions-view-model';
 import type { Card } from '../../lib/suggestions-view-model';
 import { ProductPhoto } from '../ui/ProductPhoto';
 import { useRepository } from '../use-repository';
+import { ScoreExplain } from './ScoreExplain';
 import { SwapSheet } from './SwapSheet';
 import styles from './outfits.module.css';
 
@@ -37,18 +38,16 @@ function chipsFor(items: Pieces): { id: string; slots: Slot[] }[] {
 interface Flash { text: string; raised: boolean }
 
 /**
- * Demo, ranks 4 to 10: a condensed list under the top three. One row per outfit (rank, small photos, score, "N TO BUY"); a click opens it in place (one at a time)
+ * Demo, ranks 4 to 10: a condensed list under the top three, sorted by guide score (best first) when it is built and not again after a swap, so rows do not jump. One row per outfit (rank, small photos, score, "N TO BUY"); a click opens it in place (one at a time)
  * to the same photo layout as the top three. A piece the user does not own can be bought or wished for here, exactly as on a catalogue card.
  */
-export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, ceiling, closeSignal, onSheetOpen, onBought }: {
+export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, closeSignal, onSheetOpen, onBought }: {
   initial: MoreOutfit[];
   catalogue: ReadonlyMap<string, CatalogueItem>;
   own: readonly StoredItem[];
   byId: ReadonlyMap<string, StoredItem>;
   ctx: Ctx;
   topCards: readonly Card[];
-  /** Card 3's score on screen: nothing here ever reaches it. */
-  ceiling: number;
   /** Changes when the top-three sheet opens, so this sheet closes (one swap sheet at a time). */
   closeSignal: number;
   onSheetOpen: () => void;
@@ -57,14 +56,14 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, ceil
   const repo = useRepository();
   const [outfits, setOutfits] = useState<MoreOutfit[]>(initial);
   const [open, setOpen] = useState<string | null>(null);
-  const [swap, setSwap] = useState<{ id: string; slot: Slot } | null>(null);
+  const [opened, setSwap] = useState<{ id: string; slot: Slot; signal: number } | null>(null);
+  const swap = opened && opened.signal === closeSignal ? opened : null; // the top-three sheet opening (a new closeSignal) closes this one
   const [flash, setFlash] = useState<Record<string, Flash>>({});
   const [bought, setBought] = useState<ReadonlySet<string>>(new Set());
   const [wishedKeys, setWishedKeys] = useState<ReadonlySet<string>>(new Set());
   const timers = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
   const opener = useRef<string | null>(null);
   useEffect(() => () => { Object.values(timers.current).forEach(clearTimeout); }, []);
-  useEffect(() => { setSwap(null); }, [closeSignal]);
   useEffect(() => { if (repo) void repo.wishlist.list().then((w) => setWishedKeys(new Set(w.map((e) => e.photoId ?? e.name))), () => setWishedKeys(new Set())); }, [repo]);
   useEffect(() => { // after Cancel, Escape or a pick, focus goes back to the Swap button that opened the sheet
     if (swap === null && opener.current) { document.querySelector<HTMLElement>(`[data-swap-more="${opener.current}"]`)?.focus(); opener.current = null; }
@@ -80,14 +79,13 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, ceil
   };
   const toBuy = (o: MoreOutfit): number => chipsFor(o.items).filter((c) => !byId.has(c.id) && catalogue.has(c.id) && !bought.has(c.id)).length;
 
-  const shown = shownScores(outfits, ceiling);
-  const shownOf = (list: readonly MoreOutfit[], id: string): number => shownScores(list, ceiling).find((s) => s.outfit.id === id)!.shown;
+  const scoreOf = (o: MoreOutfit) => guideScoreOfIds(o.items, ctx, itemOf); // memoised per outfit, occasion and season in demo-guide-score.ts
   const say = (id: string, change: number) => {
     const text = deltaText(change);
     if (!text) return;
     clearTimeout(timers.current[id]);
     setFlash((f) => ({ ...f, [id]: { text, raised: change > 0 } }));
-    timers.current[id] = setTimeout(() => setFlash((f) => { const { [id]: _gone, ...rest } = f; return rest; }), 4000);
+    timers.current[id] = setTimeout(() => setFlash((f) => Object.fromEntries(Object.entries(f).filter(([k]) => k !== id))), 4000);
   };
 
   const sheetFor = (o: MoreOutfit, slot: Slot) => {
@@ -97,15 +95,12 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, ceil
     const featured = [...new Set(topCards.map((c) => c.items[slot]).filter((id): id is string => id !== null))].filter((id) => choices.includes(id));
     return { choices, featured };
   };
-  const pick = (o: MoreOutfit, slot: Slot, id: string, featured: readonly string[]) => {
+  const pick = (o: MoreOutfit, slot: Slot, id: string) => {
     const next = swapMore(o.items, slot, id, ctx, itemOf);
     setSwap(null);
     if (!next) return;
-    const raise = featured.includes(id);
-    const move = moreChange(o.id, slot, id, raise);
-    const stored = raise ? Math.min(o.stored + move, ceiling - 1) : Math.max(MORE_FLOOR, o.stored + move);
-    const after = outfits.map((x) => (x.id === o.id ? { ...x, items: next, stored } : x));
-    say(o.id, shownOf(after, o.id) - shownOf(outfits, o.id)); // the change the person sees, which a cap under card 3 can make smaller than 3 to 5
+    const after = outfits.map((x) => (x.id === o.id ? { ...x, items: next } : x));
+    say(o.id, guideScoreOfIds(next, ctx, itemOf).score - scoreOf(o).score); // the change the person sees: the new score minus the old
     setOutfits(after);
   };
 
@@ -114,8 +109,11 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, ceil
     <section className={styles.more} aria-labelledby="more-title">
       <h2 id="more-title">{`#4 to #10: more outfits for ${ctx.occasion}`}</h2>
       <ul className={styles.moreList}>
-        {shown.map(({ outfit: o, shown: score }, idx) => {
+        {outfits.map((o, idx) => {
           const rank = idx + 4;
+          const detail = scoreOf(o);
+          const sheet = swap?.id === o.id ? sheetFor(o, swap.slot) : null;
+          const score = detail.score;
           const isOpen = open === o.id;
           const n = toBuy(o);
           const chips = chipsFor(o.items);
@@ -150,7 +148,7 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, ceil
                             {unowned && <span className={styles.notOwned}>Not in your wardrobe · {p.item!.price !== null ? `₹${p.item!.price}` : 'no price'}</span>}
                           </p>
                           <button type="button" data-swap-more={`${o.id}:${c.slots[0]}`} aria-label={`Swap ${p.name}`}
-                            onClick={() => { opener.current = `${o.id}:${c.slots[0]}`; onSheetOpen(); setSwap({ id: o.id, slot: c.slots[0]! }); }}>Swap</button>
+                            onClick={() => { opener.current = `${o.id}:${c.slots[0]}`; onSheetOpen(); setSwap({ id: o.id, slot: c.slots[0]!, signal: closeSignal }); }}>Swap</button>
                           {p.item !== null && (
                             <BuyBar item={p.item!} wished={wishedKeys.has(hmPhotoId(p.item!.sku, p.item!.source) ?? p.item!.name)}
                               onBought={() => { setBought((b) => new Set(b).add(c.id)); onBought(); }} />
@@ -167,13 +165,12 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, ceil
                         <span style={{ width: `${score}%` }} />
                       </div>
                     </div>
-                    <p className="muted">Demo score</p>
+                    <ScoreExplain score={detail} label={`the outfit ranked ${rank}`} />
                   </div>
-                  {swap?.id === o.id && (() => {
-                    const { choices, featured } = sheetFor(o, swap.slot);
-                    return <SwapSheet slot={swap.slot} items={byId} choices={choices} featured={featured} titleId="swap-title-more"
-                      onPick={(id) => pick(o, swap.slot, id, featured)} onClose={() => setSwap(null)} />;
-                  })()}
+                  {sheet && swap && (
+                    <SwapSheet slot={swap.slot} items={byId} choices={sheet.choices} featured={sheet.featured} titleId="swap-title-more"
+                      onPick={(id) => pick(o, swap.slot, id)} onClose={() => setSwap(null)} />
+                  )}
                 </div>
               )}
             </li>
@@ -189,10 +186,10 @@ function BuyBar({ item, wished, onBought }: { item: CatalogueItem; wished: boole
   const repo = useRepository();
   const [confirming, setConfirming] = useState(false);
   const [done, setDone] = useState(false);
-  const [onList, setOnList] = useState(wished);
+  const [added, setOnList] = useState(false);
+  const onList = wished || added; // the wishlist may load after the piece first shows
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState('');
-  useEffect(() => { if (wished) setOnList(true); }, [wished]); // the wishlist may load after the piece first shows
   const priced = item.price !== null && item.currency !== null;
   const today = ymd(new Date());
   const buy = async () => {

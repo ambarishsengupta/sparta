@@ -1,8 +1,10 @@
 import type { Slot } from '@sparta/rules';
+import type { GuideScore } from '../../lib/demo-guide-score';
 import { SLOT_LABEL, chipsOf, matchPercent, reasonSummary } from '../../lib/suggestions-view-model';
 import type { Card } from '../../lib/suggestions-view-model';
 import type { StoredItem } from '../../lib/repository';
 import { ProductPhoto } from '../ui/ProductPhoto';
+import { ScoreExplain } from './ScoreExplain';
 import styles from './outfits.module.css';
 
 export interface CardProps {
@@ -16,8 +18,8 @@ export interface CardProps {
   sameAs?: number | null;
   /** Complete the look: the item that stays where it is, so it gets no Swap button. */
   anchorId?: string;
-  /** Demo only: a made-up score (0 to 100) with the change a swap just made; replaces the engine's percent and the "not scored again" line. */
-  demoScore?: { value: number; change: string | null; raised: boolean };
+  /** Demo only: the score from the Sparta Outfit Guide (0 to 100, the closest look slot by slot) with the change a swap just made; replaces the engine's percent and the "not scored again" line. */
+  demoScore?: { value: number; change: string | null; raised: boolean; explain: GuideScore };
 }
 
 export function OutfitCard({ card, index, items, onAccept, onReject, onSwap, sameAs = null, anchorId, demoScore }: CardProps) {
@@ -63,7 +65,7 @@ export function OutfitCard({ card, index, items, onAccept, onReject, onSwap, sam
               <span style={{ width: `${demoScore.value}%` }} />
             </div>
           </div>
-          <p className="muted">Demo score</p>
+          <ScoreExplain score={demoScore.explain} label={`outfit ${n}`} />
         </div>
       ) : percent === null ? (
         <p className="muted">Swapped by you, so it is not scored again.</p>

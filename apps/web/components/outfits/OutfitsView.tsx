@@ -6,8 +6,8 @@ import type { Ctx, Hemisphere, Slot, UnlockSuggestion } from '@sparta/rules';
 import { DEMO_WARDROBE_NAMES, loadDemoWardrobe } from '../../lib/demo';
 import { HM_ARTICLES, hmCatalogue } from '../../lib/demo-hm';
 import { isNoLoginDemo } from '../../lib/demo-mode';
-import { buildMoreOutfits, deltaText, penaltiesFor, topScoreNow, topScores } from '../../lib/demo-outfit-scores';
-import type { MoreOutfit, Penalties, Pieces } from '../../lib/demo-outfit-scores';
+import { buildMoreOutfits, deltaText, guideScoreOfIds } from '../../lib/demo-outfit-scores';
+import type { MoreOutfit, Pieces } from '../../lib/demo-outfit-scores';
 import { engineOpts } from '../../lib/engine-config';
 import { EventLog } from '../../lib/events';
 import { browserStorage } from '../../lib/local-repository';
@@ -15,7 +15,7 @@ import type { StoredItem } from '../../lib/repository';
 import { dataBackend } from '../../lib/supabase/config';
 import { attempt, messageOf } from '../../lib/supabase/errors';
 import {
-  OCCASIONS, anchorIntro, applySwap, buildCtx, eventDetails, loadHemisphere, markSaved, matchPercent, reject, saveHemisphere, sameAs, seasonOf, startView, swapOptions, thinMessage, toOutfitInput,
+  OCCASIONS, anchorIntro, applySwap, buildCtx, eventDetails, loadHemisphere, markSaved, reject, saveHemisphere, sameAs, seasonOf, startView, swapOptions, thinMessage, toOutfitInput,
 } from '../../lib/suggestions-view-model';
 import type { Card, View } from '../../lib/suggestions-view-model';
 import type { CatalogueItem } from '../../lib/catalogue';
@@ -29,8 +29,8 @@ import { SwapSheet } from './SwapSheet';
 import { UnlockPanel } from './UnlockPanel';
 import styles from './outfits.module.css';
 
-/** Demo outfit scores (no-login demo only): what the top cards started with, their pieces, what swaps took off, and the #4 to #10 list built for this occasion. */
-interface DemoScores { base: Record<string, number>; original: Record<string, Pieces>; penalties: Record<string, Penalties>; more: MoreOutfit[]; catalogue: ReadonlyMap<string, CatalogueItem>; round: number }
+/** Demo outfit scores (no-login demo only): the top cards' keys best score first (display order only), their first pieces, and the #4 to #10 list built for this occasion. Every score is worked out from the Sparta Outfit Guide. */
+interface DemoScores { order: string[]; original: Record<string, Pieces>; more: MoreOutfit[]; catalogue: ReadonlyMap<string, CatalogueItem>; round: number }
 const DEMO = DEMO_WARDROBE_NAMES.includes('Office regular') ? 'Office regular' : (DEMO_WARDROBE_NAMES[0] ?? '');
 
 export function OutfitsView() {
@@ -59,6 +59,7 @@ export function OutfitsView() {
   const log = useRef<EventLog | null>(null);
   const events = () => (log.current ??= new EventLog());
   const byId = useMemo(() => new Map((items ?? []).map((i) => [i.id, i])), [items]);
+  const itemOf = (id: string) => byId.get(id);
 
   useEffect(() => {
     setHemisphere(loadHemisphere(browserStorage()));
@@ -87,11 +88,12 @@ export function OutfitsView() {
     const started = startView(list, next, { ...engine.suggest, ...(a ? { anchor: a } : {}) });
     setView(started);
     if (!demoOn || started.kind !== 'cards') { setScores(null); return; }
-    const base = topScores(started.cards.map(matchPercent));
-    const built = a ? null : buildMoreOutfits(list, next, started.cards.map((c) => c.key), base[started.cards.length - 1] ?? 81, shop);
+    const built = a ? null : buildMoreOutfits(list, next, started.cards.map((c) => c.key), shop);
+    const listById = new Map(list.map((i) => [i.id, i]));
+    const order = started.cards.map((c, i) => ({ key: c.key, i, score: guideScoreOfIds(c.items, next, (id) => listById.get(id)).score })).sort((x, y) => y.score - x.score || x.i - y.i).map((x) => x.key); // best first, once per view
     setScores((old) => ({
-      base: Object.fromEntries(started.cards.map((c, i) => [c.key, base[i]!])), original: Object.fromEntries(started.cards.map((c) => [c.key, { ...c.items }])),
-      penalties: {}, more: built?.outfits ?? [], catalogue: built?.catalogue ?? new Map(), round: (old?.round ?? 0) + 1,
+      order, original: Object.fromEntries(started.cards.map((c) => [c.key, { ...c.items }])),
+      more: built?.outfits ?? [], catalogue: built?.catalogue ?? new Map(), round: (old?.round ?? 0) + 1,
     }));
   };
   const pick = (o: Occasion) => { setOccasion(o); ask(o, hemisphere); };
@@ -145,16 +147,13 @@ export function OutfitsView() {
       events().record('suggestion_swapped', details(after, slot)); // the card as it is now (R1 and R2), not its pre-swap rule ids
       setView(result.view);
       setNote(`Swapped the ${slot}. The outfit still follows the rules.`);
-      if (scores && after && scores.base[card.key] !== undefined) {
-        const original = scores.original[card.key]!;
-        const penalties = penaltiesFor(card.key, original, after.items);
-        const change = topScoreNow(scores.base[card.key]!, penalties) - topScoreNow(scores.base[card.key]!, penaltiesFor(card.key, original, card.items)); // both from the pieces, so nothing stale or stacked
-        setScores((s) => (s ? { ...s, penalties: { ...s.penalties, [card.key]: penalties } } : s));
+      if (scores && after && scores.order.includes(card.key)) {
+        const change = guideScoreOfIds(after.items, ctx!, itemOf).score - guideScoreOfIds(card.items, ctx!, itemOf).score; // the new score minus the old, both worked out from the pieces
         const text = deltaText(change);
         if (text) {
           clearTimeout(flashTimers.current[card.key]);
           setFlash((f) => ({ ...f, [card.key]: { text, raised: change > 0 } }));
-          flashTimers.current[card.key] = setTimeout(() => setFlash((f) => { const { [card.key]: _gone, ...rest } = f; return rest; }), 4000);
+          flashTimers.current[card.key] = setTimeout(() => setFlash((f) => Object.fromEntries(Object.entries(f).filter(([k]) => k !== card.key))), 4000);
         }
       }
     } else {
@@ -173,6 +172,10 @@ export function OutfitsView() {
     setNote(`Added ${n} items from the ${DEMO} demo wardrobe.`);
   };
 
+  const rankOf = (key: string) => { const n = scores?.order.indexOf(key) ?? -1; return n < 0 ? Number.MAX_SAFE_INTEGER : n; };
+  const shownCards = view?.kind === 'cards' ? (scores ? [...view.cards].sort((a, b) => rankOf(a.key) - rankOf(b.key)) : view.cards) : []; // display order only: best guide score first at the start of a view
+  /** The score on a top card: from the card's pieces as they are now, with the change a swap just made. */
+  const demoScoreOf = (card: Card) => { const explain = guideScoreOfIds(card.items, ctx!, itemOf); return { value: explain.score, explain, change: flash[card.key]?.text ?? null, raised: flash[card.key]?.raised ?? false }; };
   const noActive = items !== null && !items.some((i) => i.status === 'active');
   return (
     <>
@@ -229,12 +232,12 @@ export function OutfitsView() {
       )}
       {view?.kind === 'cards' && (
         <ul className={`wide ${styles.grid}`}>
-          {view.cards.map((card, i) => (
+          {shownCards.map((card, i) => (
             <li key={card.key} className={styles.outfit}>
               <OutfitCard card={card} index={i} items={byId}
                 onAccept={() => void accept(card, i + 1)} onReject={() => dismiss(card, i + 1)}
-                sameAs={sameAs(view.cards, card)} anchorId={view.anchor}
-                {...(scores?.base[card.key] !== undefined ? { demoScore: { value: topScoreNow(scores.base[card.key]!, scores.penalties[card.key]), change: flash[card.key]?.text ?? null, raised: flash[card.key]?.raised ?? false } } : {})}
+                sameAs={sameAs(shownCards, card)} anchorId={view.anchor}
+                {...(scores?.order.includes(card.key) ? { demoScore: demoScoreOf(card) } : {})}
                 onSwap={(slot) => { opener.current = `${card.key}:${slot}`; setCloseMore((n) => n + 1); setSwap({ key: card.key, slot }); }} />
               {swap?.key === card.key && (
                 <SwapSheet slot={swap.slot} items={byId} choices={sheetChoices(card, swap.slot).choices} {...(sheetChoices(card, swap.slot).original ? { original: sheetChoices(card, swap.slot).original! } : {})}
@@ -245,8 +248,7 @@ export function OutfitsView() {
         </ul>
       )}
       {demoOn && scores && view?.kind === 'cards' && !view.anchor && ctx && items && scores.more.length > 0 && view.cards.length > 0 && (
-        <MoreOutfits key={scores.round} initial={scores.more} catalogue={scores.catalogue} own={items} byId={byId} ctx={ctx} topCards={view.cards}
-          ceiling={topScoreNow(scores.base[(view.cards[2] ?? view.cards[view.cards.length - 1]!).key] ?? 0, scores.penalties[(view.cards[2] ?? view.cards[view.cards.length - 1]!).key])}
+        <MoreOutfits key={scores.round} initial={scores.more} catalogue={scores.catalogue} own={items} byId={byId} ctx={ctx} topCards={shownCards}
           closeSignal={closeMore} onSheetOpen={() => setSwap(null)} onBought={() => { if (repo) void repo.items.list().then(setItems, (e) => setError(messageOf(e, false))); }} />
       )}
       <p className="muted">{dataBackend() === 'supabase'

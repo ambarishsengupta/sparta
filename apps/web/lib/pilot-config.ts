@@ -17,6 +17,12 @@ export function hostingRegion(): string | null {
   return value === '' ? null : value.slice(0, 100);
 }
 
+/** The third-party brand items of the local demo (NEXT_PUBLIC_THIRD_PARTY_DEMO_ITEMS, start-demo.sh --3p): compact JSON made by workflow/demo/3p/load_3p_demo_catalog.py; null when empty (the usual case). */
+export function thirdPartyDemoItems(): string | null {
+  const value = process.env.NEXT_PUBLIC_THIRD_PARTY_DEMO_ITEMS ?? '';
+  return value === '' ? null : value;
+}
+
 /** The H&M demo articles of the no-login mode (NEXT_PUBLIC_HM_DEMO_ARTICLES, WO-0122): compact JSON made by `load_hm_demo_catalog.py --json`, local demo only; null when empty (the usual case). */
 export function hmDemoArticles(): string | null {
   const value = process.env.NEXT_PUBLIC_HM_DEMO_ARTICLES ?? '';

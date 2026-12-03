@@ -4,9 +4,11 @@ named `hm-demo` (allowed = false, so the collector never selects it). READ-ONLY 
 exist; it copies, hashes and keeps nothing of it, and nothing H&M-derived is ever committed (only `--json` writes rows, into the git-ignored out/ folder).
   ~/.sparta-venv/bin/python workflow/demo/hm/load_hm_demo_catalog.py [--count N] [--db-url URL]   (default 1500; idempotent)
   ... --remove   deletes only the hm-demo source and its items      ... --counts   prints what is loaded
-  ... --json [N] (WO-0122) writes N (default 200) articles as compact JSON to workflow/demo/hm/out/hm-demo.json (git-ignored) for the no-login demo; no database
+  ... --json [N] [--sport M] (WO-0122) writes N (default 200) menswear articles, then M (default 24) men's sport articles, as compact JSON
+      `[[sku, name, category, sub_type, r, g, b, pattern], ...]` to workflow/demo/hm/out/hm-demo.json (git-ignored) for the no-login demo; no database
 The URL (or SPARTA_DEMO_DB_URL) is REFUSED unless its host is 127.0.0.1, localhost or [::1]. Uses psql if installed, else `docker exec` into the local stack."""
 import argparse, csv, json, os, random, re, shutil, subprocess, sys
+from collections import Counter
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[3]
@@ -46,19 +48,51 @@ def load_mapping():
     return m["types"], {k: (fam[v]["rgb"] if v else None) for k, v in m["colours"].items()}
 
 
-def read_articles(root):
-    """Menswear rows of a mapped type, with a photo file, as dicts. Photo path: images/<first three digits>/<id>.jpg, built from the id only."""
+def load_tables():
+    """The hand-written sport table and pattern table of mapping.json."""
+    m = json.loads((HERE / "mapping.json").read_text())
+    return m["sport_types"], m["patterns"]
+
+
+def finer_sub_type(sub, name, garment_group):
+    """Finer sub-types by name (hand-written rules, first match wins): H&M files jeans, chinos and joggers all as Trousers, and a hoodie as a Sweater."""
+    n = name.lower()
+    if sub == "Trousers":
+        if "denim" in garment_group.lower() or any(w in n for w in ("denim", "5pkt", "5 pkt", "jean")):
+            return "Jeans"
+        if "chino" in n:
+            return "Chinos"
+        if any(w in n for w in ("jogger", "sweatpant", "track")):
+            return "Joggers"
+    elif sub in ("Sweater", "Cardigan") and "hood" in n:
+        return "Hoodie"
+    elif sub in ("Boots", "Sneakers") and any(w in n for w in ("loafer", "oxford", "derby", "brogue")):
+        return "Formal shoes"
+    return sub
+
+
+def read_articles(root, sport=False):
+    """Menswear rows of a mapped type (or, with sport=True, rows of index group Sport and section "Men H&M Sport" by the sport table), with a photo file, as dicts.
+    Every row has a finer sub-type (menswear only) and a pattern from graphical_appearance_name. Photo path: images/<first three digits>/<id>.jpg, built from the id only."""
     types, colours = load_mapping()
+    sport_types, patterns = load_tables()
     out = []
     with open(root / "articles.csv", newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             sku, name = r["article_id"], re.sub(r"[\x00-\x1f]", " ", r["prod_name"]).strip()
-            if r["index_group_name"] != "Menswear" or r["product_type_name"] not in types or not name or not ID_RE.fullmatch(sku):
+            ptype = r["product_type_name"]
+            if sport:
+                if r["index_group_name"] != "Sport" or r["section_name"] != "Men H&M Sport" or ptype not in sport_types:
+                    continue
+            elif r["index_group_name"] != "Menswear" or ptype not in types:
                 continue
-            if not (root / "images" / sku[:3] / f"{sku}.jpg").is_file():
+            if not name or not ID_RE.fullmatch(sku) or not (root / "images" / sku[:3] / f"{sku}.jpg").is_file():
                 continue
-            cat, sub = types[r["product_type_name"]]
-            out.append({"sku": sku, "name": name, "category": cat, "sub_type": sub, "rgb": colours.get(r["colour_group_name"])})
+            cat, sub = sport_types[ptype] if sport else types[ptype]
+            if not sport:
+                sub = finer_sub_type(sub, name, r["garment_group_name"])
+            look = r["graphical_appearance_name"]
+            out.append({"sku": sku, "name": name, "category": cat, "sub_type": sub, "rgb": colours.get(r["colour_group_name"]), "look": look, "pattern": patterns.get(look, "Solid")})
     return out
 
 
@@ -87,9 +121,9 @@ JSON_OUT = HERE / "out" / "hm-demo.json"
 
 
 def write_json(rows, path=JSON_OUT):
-    """Compact `[[sku, name, category, sub_type, r, g, b], ...]` (r, g, b are null when the article has no colour); the folder is git-ignored."""
+    """Compact `[[sku, name, category, sub_type, r, g, b, pattern], ...]` (r, g, b are null when the article has no colour); the folder is git-ignored."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps([[r["sku"], r["name"], r["category"], r["sub_type"], *(r["rgb"] or [None] * 3)] for r in rows], separators=(",", ":"), ensure_ascii=False))
+    path.write_text(json.dumps([[r["sku"], r["name"], r["category"], r["sub_type"], *(r["rgb"] or [None] * 3), r["pattern"]] for r in rows], separators=(",", ":"), ensure_ascii=False))
 
 
 def lit(s):
@@ -139,17 +173,28 @@ def main(argv=None):
     ap.add_argument("--remove", action="store_true")
     ap.add_argument("--counts", action="store_true")
     ap.add_argument("--json", nargs="?", type=int, const=200, default=None, metavar="N")
+    ap.add_argument("--sport", type=int, default=24, metavar="M", help="with --json: how many men's sport articles to append (default 24, 0 allowed)")
     ap.add_argument("--db-url", default=os.environ.get("SPARTA_DEMO_DB_URL", DEFAULT_URL))
     a = ap.parse_args(argv)
     url = check_url(a.db_url)   # before anything is read
     if a.json is not None:
         if not 1 <= a.json <= 2000:
             die("--json must be between 1 and 2000.")
-        chosen = sample(read_articles(data_root()), a.json)
+        if not 0 <= a.sport <= 2000:
+            die("--sport must be between 0 and 2000.")
+        root = data_root()
+        men = read_articles(root)
+        chosen = sample(men, a.json)   # the menswear sample never depends on the sport rows
         if not chosen:
             die("no menswear article of a mapped type with a photo was found.")
-        write_json(chosen)
-        print(f"wrote {len(chosen)} articles to workflow/demo/hm/out/hm-demo.json")
+        all_sport = read_articles(root, sport=True)
+        sport = sample(all_sport, a.sport) if a.sport else []
+        write_json(chosen + sport)
+        print("graphical_appearance_name -> pattern (rows read, menswear and sport):")
+        patterns = load_tables()[1]
+        for look, n in sorted(Counter(r["look"] for r in men + all_sport).items()):
+            print(f"  {look or '(empty)'}: {patterns.get(look, 'Solid')} ({n} rows)")
+        print(f"wrote {len(chosen)} menswear and {len(sport)} sport articles to workflow/demo/hm/out/hm-demo.json")
         return
     if a.remove or a.counts:
         print(run_sql(REMOVE_SQL if a.remove else COUNTS_SQL, url))

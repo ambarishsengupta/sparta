@@ -65,6 +65,8 @@ supabase/scripts/set-collector-password.sh
 
 # H&M demo (WO-0120): anything the loader or the demo derives from the H&M folder stays local; never commit it
 workflow/demo/hm/out/
+# Third-party brand demo (start-demo.sh --3p): the item list derived from the local 3Pimages folder stays local; never commit it
+workflow/demo/3p/out/
 # WO-0121: screenshots that show an H&M photograph stay local
 workflow/evidence/Demo/screenshots/hm-*
 
@@ -72,3 +74,6 @@ workflow/evidence/Demo/screenshots/hm-*
 .env
 .env.*
 !.env.example
+
+# Demo-PPT (owner, 2026-12-03): the guide PDF and deck hold other brands' product photos; kept local, never published on this public repo
+Demo-PPT/

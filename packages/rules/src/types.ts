@@ -66,4 +66,6 @@ export interface Rules {
 export interface SuggestOpts {
   prior?: unknown;
   anchor?: ItemId;
+  /** How many candidates per slot the outfit search keeps (default 8, the engine's own). Only the no-login demo passes a larger one. */
+  perSlot?: number;
 }

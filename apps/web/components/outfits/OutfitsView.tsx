@@ -2,8 +2,15 @@
 import Link from 'next/link';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Occasion } from '@sparta/taxonomy';
+import { MAX_SUGGESTIONS } from '@sparta/rules';
 import type { Ctx, Hemisphere, Slot, UnlockSuggestion } from '@sparta/rules';
 import { DEMO_WARDROBE_NAMES, loadDemoWardrobe } from '../../lib/demo';
+import { HM_ARTICLES, hmCatalogue } from '../../lib/demo-hm';
+import { isNoLoginDemo } from '../../lib/demo-mode';
+import { deltaText, guideScoreOfIds, rankAllTen } from '../../lib/demo-outfit-scores';
+import { unlockGains } from '../../lib/demo-unlock-gain';
+import type { UnlockGains } from '../../lib/demo-unlock-gain';
+import type { MoreOutfit, Pieces } from '../../lib/demo-outfit-scores';
 import { engineOpts } from '../../lib/engine-config';
 import { EventLog } from '../../lib/events';
 import { browserStorage } from '../../lib/local-repository';
@@ -14,14 +21,19 @@ import {
   OCCASIONS, anchorIntro, applySwap, buildCtx, eventDetails, loadHemisphere, markSaved, reject, saveHemisphere, sameAs, seasonOf, startView, swapOptions, thinMessage, toOutfitInput,
 } from '../../lib/suggestions-view-model';
 import type { Card, View } from '../../lib/suggestions-view-model';
+import type { CatalogueItem } from '../../lib/catalogue';
 import { addUnlockToWishlist, unlockFor, unlockKey } from '../../lib/wishlist';
+import { ProductPhoto } from '../ui/ProductPhoto';
 import { useLearned } from '../use-learned';
 import { useRepository } from '../use-repository';
+import { MoreOutfits } from './MoreOutfits';
 import { OutfitCard } from './OutfitCard';
 import { SwapSheet } from './SwapSheet';
 import { UnlockPanel } from './UnlockPanel';
 import styles from './outfits.module.css';
 
+/** Demo outfit scores (no-login demo only): the top cards' keys in rank order (best guide score first; the three cards are the guide's best three, see rankAllTen), their first pieces, and the #4 to #10 list built for this occasion. Every score is worked out from the Sparta Outfit Guide. */
+interface DemoScores { order: string[]; original: Record<string, Pieces>; more: MoreOutfit[]; catalogue: ReadonlyMap<string, CatalogueItem>; round: number }
 const DEMO = DEMO_WARDROBE_NAMES.includes('Office regular') ? 'Office regular' : (DEMO_WARDROBE_NAMES[0] ?? '');
 
 export function OutfitsView() {
@@ -39,10 +51,19 @@ export function OutfitsView() {
   const [note, setNote] = useState('');
   const [error, setError] = useState(''); // a failed load or save: said out loud, and the outfit is not marked saved
   const [today, setToday] = useState<Date | null>(null); // read in the browser only, so the server page never bakes in a season
+  const demoOn = isNoLoginDemo();
+  const [scores, setScores] = useState<DemoScores | null>(null);
+  const [gains, setGains] = useState<UnlockGains | null>(null); // demo: the unlock suggestions by score gain, worked out once when a view starts
+  const [flash, setFlash] = useState<Record<string, { text: string; raised: boolean }>>({}); // the "−3" next to a top card's score, for a few seconds
+  const [closeMore, setCloseMore] = useState(0);
+  const flashTimers = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
+  useEffect(() => () => { Object.values(flashTimers.current).forEach(clearTimeout); }, []);
+  const shop = useMemo(() => hmCatalogue(HM_ARTICLES), []);
   const opener = useRef<string | null>(null); // `key:slot` of the Swap button that opened the sheet, so focus can return to it
   const log = useRef<EventLog | null>(null);
   const events = () => (log.current ??= new EventLog());
   const byId = useMemo(() => new Map((items ?? []).map((i) => [i.id, i])), [items]);
+  const itemOf = (id: string) => byId.get(id);
 
   useEffect(() => {
     setHemisphere(loadHemisphere(browserStorage()));
@@ -65,10 +86,28 @@ export function OutfitsView() {
     setSwap(null);
     opener.current = null;
     setNote('');
-    if (!o || !list) { setCtx(null); setView(null); return; }
+    if (!o || !list) { setCtx(null); setView(null); setGains(null); return; }
     const next = buildCtx(o, h);
     setCtx(next);
-    setView(startView(list, next, { ...engine.suggest, ...(a ? { anchor: a } : {}) }));
+    const engineView = startView(list, next, { ...engine.suggest, ...(a ? { anchor: a } : {}) });
+    if (!demoOn || engineView.kind !== 'cards') { setView(engineView); setScores(null); setGains(null); return; }
+    // Demo: rank all ten by the guide score (the top three are the guide's best three, not the engine's picks); with an anchor (Complete the look) every outfit holds that item.
+    // When the ranking gives nothing (anchor_invalid never reaches here; a thin wardrobe may), the engine's own view and messages stay.
+    const ranked = rankAllTen(list, next, shop, undefined, a ?? undefined);
+    const started: View = ranked && ranked.top.length > 0
+      ? { kind: 'cards', cards: ranked.top, ...(a ? { anchor: a, thin: ranked.top.length < MAX_SUGGESTIONS } : {}) }
+      : engineView;
+    setView(started);
+    if (started.kind !== 'cards') { setScores(null); setGains(null); return; }
+    setScores((old) => ({
+      order: started.cards.map((c) => c.key), original: Object.fromEntries(started.cards.map((c) => [c.key, { ...c.items }])),
+      more: ranked?.outfits ?? [], catalogue: ranked?.catalogue ?? new Map(), round: (old?.round ?? 0) + 1,
+    }));
+    if (ranked && ranked.top.length > 0) { // Wardrobe unlock by score gain: today's best is card 1's score
+      const byIdNow = new Map(list.map((i) => [i.id, i]));
+      const today = guideScoreOfIds(ranked.top[0]!.items, next, (id) => byIdNow.get(id)).score;
+      setGains(unlockGains(list, next, unlockFor(list, next, undefined, learned), shop, today, a ?? undefined));
+    } else setGains(null);
   };
   const pick = (o: Occasion) => { setOccasion(o); ask(o, hemisphere); };
   const toggleHemisphere = (south: boolean) => {
@@ -107,6 +146,26 @@ export function OutfitsView() {
     setNote(`Outfit ${n} removed.`);
     void repo!.feedback?.record(answer).then((sent) => { if (!sent) setNote(`Outfit ${n} removed. Your answer could not be sent for rule tuning.`); });
   };
+  /** The swap choices for a top card; in the demo the piece the engine first picked for the slot comes first, marked, once it has been swapped out (the engine's own list leaves it out only while it is in the outfit). */
+  const sheetChoices = (card: Card, slot: Slot): { choices: string[]; original?: string } => {
+    const choices = swapOptions(card, slot, items!, ctx!, view?.kind === 'cards' ? view.anchor : undefined);
+    const orig = scores?.original[card.key]?.[slot];
+    if (!orig || card.items[slot] === orig || !view || !applySwap(view, card.key, slot, orig, items!, ctx!).ok) return { choices };
+    return { choices: [orig, ...choices.filter((id) => id !== orig)], original: orig };
+  };
+  /** Demo: the choices with the change each would make to the card's guide score (the swap is tried with `applySwap`, the score worked out from the pieces); a choice that would break a rule is left out. Order is unchanged. */
+  const sheetWithScores = (card: Card, slot: Slot): { choices: string[]; original?: string; deltas?: ReadonlyMap<string, number> } => {
+    const sheet = sheetChoices(card, slot);
+    if (!demoOn || !scores || !view || !ctx || !items) return sheet;
+    const now = guideScoreOfIds(card.items, ctx, itemOf).score;
+    const deltas = new Map<string, number>();
+    for (const id of sheet.choices) {
+      const result = applySwap(view, card.key, slot, id, items, ctx);
+      const after = result.ok && result.view.kind === 'cards' ? result.view.cards.find((c) => c.key === card.key) : undefined;
+      if (after) deltas.set(id, guideScoreOfIds(after.items, ctx, itemOf).score - now);
+    }
+    return { ...sheet, choices: sheet.choices.filter((id) => deltas.has(id)), deltas };
+  };
   const pickSwap = (card: Card, slot: Slot, id: string) => {
     const result = applySwap(view!, card.key, slot, id, items!, ctx!);
     if (result.ok) {
@@ -114,6 +173,15 @@ export function OutfitsView() {
       events().record('suggestion_swapped', details(after, slot)); // the card as it is now (R1 and R2), not its pre-swap rule ids
       setView(result.view);
       setNote(`Swapped the ${slot}. The outfit still follows the rules.`);
+      if (scores && after && scores.order.includes(card.key)) {
+        const change = guideScoreOfIds(after.items, ctx!, itemOf).score - guideScoreOfIds(card.items, ctx!, itemOf).score; // the new score minus the old, both worked out from the pieces
+        const text = deltaText(change);
+        if (text) {
+          clearTimeout(flashTimers.current[card.key]);
+          setFlash((f) => ({ ...f, [card.key]: { text, raised: change > 0 } }));
+          flashTimers.current[card.key] = setTimeout(() => setFlash((f) => Object.fromEntries(Object.entries(f).filter(([k]) => k !== card.key))), 4000);
+        }
+      }
     } else {
       setNote('That swap would break the rules, so nothing changed.');
     }
@@ -130,13 +198,13 @@ export function OutfitsView() {
     setNote(`Added ${n} items from the ${DEMO} demo wardrobe.`);
   };
 
+  const shownCards = view?.kind === 'cards' ? view.cards : []; // in rank order already (rankAllTen); a swap never re-sorts
+  /** The score on a top card: from the card's pieces as they are now, with the change a swap just made. */
+  const demoScoreOf = (card: Card) => { const explain = guideScoreOfIds(card.items, ctx!, itemOf); return { value: explain.score, explain, change: flash[card.key]?.text ?? null, raised: flash[card.key]?.raised ?? false }; };
   const noActive = items !== null && !items.some((i) => i.status === 'active');
   return (
     <>
       <h1>Outfits</h1>
-      <p className="muted">{dataBackend() === 'supabase'
-        ? 'Outfits are worked out in this browser. The outfits you save are kept in your account, and each Accept or Reject sends only the occasion and the rules involved (never item names).'
-        : 'Everything is worked out in this browser. Nothing is sent anywhere.'}</p>
       <fieldset className={styles.picker}>
         <legend>Occasion</legend>
         {OCCASIONS.map((o) => (
@@ -154,6 +222,7 @@ export function OutfitsView() {
       {anchor && (
         <section className={styles.anchor} aria-labelledby="anchor-title">
           <h2 id="anchor-title">Complete the look{anchorName ? ` around ${anchorName}` : ''}</h2>
+          {anchor && byId.get(anchor) && <div className="thumb"><ProductPhoto id={byId.get(anchor)?.photoId} name={anchorName ?? 'Your pick'} /></div>}
           {anchorIntro(view, occasion) && <p className="muted">{anchorIntro(view, occasion)}</p>}
           <div className="row"><button type="button" onClick={leaveAnchor}>Back to normal suggestions</button></div>
         </section>
@@ -187,22 +256,33 @@ export function OutfitsView() {
         </div>
       )}
       {view?.kind === 'cards' && (
-        <ul className="list cards">
-          {view.cards.map((card, i) => (
+        <ul className={`wide ${styles.grid}`}>
+          {shownCards.map((card, i) => (
             <li key={card.key} className={styles.outfit}>
               <OutfitCard card={card} index={i} items={byId}
                 onAccept={() => void accept(card, i + 1)} onReject={() => dismiss(card, i + 1)}
-                sameAs={sameAs(view.cards, card)} anchorId={view.anchor}
-                onSwap={(slot) => { opener.current = `${card.key}:${slot}`; setSwap({ key: card.key, slot }); }} />
-              {swap?.key === card.key && (
-                <SwapSheet slot={swap.slot} items={byId} choices={swapOptions(card, swap.slot, items!, ctx!, view.anchor)}
-                  onPick={(id) => pickSwap(card, swap.slot, id)} onClose={() => setSwap(null)} />
-              )}
+                sameAs={sameAs(shownCards, card)} anchorId={view.anchor}
+                {...(scores?.order.includes(card.key) ? { demoScore: demoScoreOf(card) } : {})}
+                onSwap={(slot) => { opener.current = `${card.key}:${slot}`; setCloseMore((n) => n + 1); setSwap({ key: card.key, slot }); }} />
+              {swap?.key === card.key && (() => {
+                const sheet = sheetWithScores(card, swap.slot);
+                return (
+                  <SwapSheet slot={swap.slot} items={byId} choices={sheet.choices} {...(sheet.original ? { original: sheet.original } : {})} {...(sheet.deltas ? { deltas: sheet.deltas } : {})}
+                    onPick={(id) => pickSwap(card, swap.slot, id)} onClose={() => setSwap(null)} />
+                );
+              })()}
             </li>
           ))}
         </ul>
       )}
-      {ctx && view?.kind !== 'empty' && <UnlockPanel entries={unlockList} listed={wished} onAdd={(e) => void addUnlock(e)} />}
+      {demoOn && scores && view?.kind === 'cards' && ctx && items && scores.more.length > 0 && view.cards.length > 0 && (
+        <MoreOutfits key={scores.round} initial={scores.more} catalogue={scores.catalogue} own={items} byId={byId} ctx={ctx} topCards={shownCards} {...(view.anchor ? { anchorId: view.anchor } : {})}
+          closeSignal={closeMore} onSheetOpen={() => setSwap(null)} onBought={() => { if (repo) void repo.items.list().then(setItems, (e) => setError(messageOf(e, false))); }} />
+      )}
+      <p className="muted">{dataBackend() === 'supabase'
+        ? 'Outfits are worked out in this browser. The outfits you save are kept in your account, and each Accept or Reject sends only the occasion and the rules involved (never item names).'
+        : 'Everything is worked out in this browser. Nothing is sent anywhere.'}</p>
+      {ctx && view?.kind !== 'empty' && <UnlockPanel entries={unlockList} listed={wished} onAdd={(e) => void addUnlock(e)} gains={demoOn ? gains : null} />}
     </>
   );
 }

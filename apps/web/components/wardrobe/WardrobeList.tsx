@@ -8,9 +8,9 @@ import { DEMO_WARDROBE_NAMES, loadDemoWardrobe } from '../../lib/demo';
 import { NO_FILTER, filterItems } from '../../lib/filters';
 import type { WardrobeFilter } from '../../lib/filters';
 import type { ArchiveReason, StoredItem } from '../../lib/repository';
+import { isNoLoginDemo } from '../../lib/demo-mode';
 import { dataBackend } from '../../lib/supabase/config';
 import { attempt, messageOf } from '../../lib/supabase/errors';
-import { CategoryIllustration } from '../ui/illustrations';
 import { ProductPhoto } from '../ui/ProductPhoto';
 import { useRepository } from '../use-repository';
 
@@ -23,7 +23,7 @@ export function ItemCard({ item, onArchive, onRestore }: {
   const band = item.condition === null ? null : conditionBandOf(item.condition);
   return (
     <li className="card item">
-      <div className="swatch"><ProductPhoto id={item.photoId} name={item.name}><CategoryIllustration category={item.category} hex={item.hex} label={`${item.subType} illustration`} /></ProductPhoto></div>
+      <div className="swatch"><ProductPhoto id={item.photoId} name={item.name} src={item.localPhoto} /></div>
       <div className="grow">
         <Link href={`/items/${item.id}`} prefetch={false} className="title">{item.name}</Link>
         <p className="muted">
@@ -31,13 +31,13 @@ export function ItemCard({ item, onArchive, onRestore }: {
           {item.favourite ? ' · Favourite' : ''}{item.status === 'archived' && item.archiveReason ? ` · ${item.archiveReason}` : ''}
         </p>
         {item.status === 'active' && isOffered(item) && (
-          <Link href={`/outfits?anchor=${item.id}`} prefetch={false} className="button secondary" aria-label={`Build outfits around this: ${item.name}`}>Build outfits around this</Link>
+          <Link href={`/outfits?anchor=${item.id}`} prefetch={false} className="button secondary" aria-label={`Build outfits around this: ${item.name}`}>Style this</Link>
         )}
         {item.status === 'archived' ? (
           <button type="button" onClick={onRestore}>Restore {item.name}</button>
         ) : (
           <details>
-            <summary>Archive {item.name}</summary>
+            <summary aria-label={`Archive ${item.name}`}>Archive</summary>
             <div className="row">
               <label>Reason
                 <select value={reason} onChange={(e) => setReason(e.target.value as ArchiveReason)}>
@@ -77,8 +77,9 @@ export function WardrobeList() {
       <div className="row between">
         <h1>Wardrobe</h1>
         <div className="row">
-          {dataBackend() === 'supabase' && <Link href="/items/new/photo" className="button secondary">Add by photo</Link>}
+          {(dataBackend() === 'supabase' || isNoLoginDemo()) && <Link href="/items/new/photo" className="button secondary">Add by photo</Link>}
           <Link href="/catalogue" className="button secondary">Add from catalogue</Link>
+          <Link href="/catalogue?barcode=1" className="button secondary">Add by barcode</Link>
           <Link href="/items/new" className="button">Add item</Link>
         </div>
       </div>

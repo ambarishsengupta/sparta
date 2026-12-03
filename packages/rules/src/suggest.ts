@@ -40,7 +40,7 @@ export function rankedPool(items: readonly Item[], ctx: Ctx, opts: SuggestOpts =
   const eligible = eligibleItems(items, ctx).filter((i) => i.id !== anchor?.id);
   const placements = anchor ? usablePlacements(anchor, ctx.occasion) : [];
   const outfitsFor = (c: Candidates): Outfit[] => (anchor ? placements.flatMap((p) => anchoredOutfits(c, anchor, p, ctx)) : enumerateOutfits(c, ctx));
-  let candidates = slotCandidates(eligible, ctx);
+  let candidates = slotCandidates(eligible, ctx, opts.perSlot); // undefined keeps the default eight
   let all = outfitsFor(candidates);
   if (anchor && all.length === 0) {
     candidates = slotCandidates(eligible, ctx, Infinity); // the best eight may have hidden every partner of the anchor

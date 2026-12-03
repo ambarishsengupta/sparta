@@ -18,6 +18,7 @@ export type { EngineConfigOpts } from './config.js';
 export { MAX_SUGGESTIONS } from './rank.js';
 export { PART_NAMES } from './score.js';
 export type { ScoreParts } from './score.js';
+export { reasonsFor } from './reasons.js';
 export { isMissing, rankedPool, suggest } from './suggest.js';
 export type { RankedSuggestion } from './suggest.js';
 export { swapChoices } from './swap.js';

@@ -10,7 +10,7 @@ import type { StorageLike } from './local-repository';
 const SUBS: [HmArticle['category'], HmArticle['subType']][] = [['Tops', 'T-shirt'], ['Tops', 'Shirt'], ['Bottoms', 'Trousers'], ['Footwear', 'Sneakers'], ['Outerwear', 'Jacket'], ['Accessories', 'Belt'], ['Bottoms', 'Shorts'], ['Footwear', 'Sandals']];
 const articles: HmArticle[] = Array.from({ length: 120 }, (_, n) => {
   const [category, subType] = SUBS[n % SUBS.length]!;
-  return { sku: `099${String(n).padStart(7, '0')}`, name: `Zzyx ${subType} ${n}`, category, subType, rgb: n % 10 === 0 ? null : [n * 2 % 256, 90, 140] };
+  return { sku: `099${String(n).padStart(7, '0')}`, name: `Zzyx ${subType} ${n}`, category, subType, rgb: n % 10 === 0 ? null : [n * 2 % 256, 90, 140], pattern: 'Solid' };
 });
 const raw = JSON.stringify(articles.map((a) => [a.sku, a.name, a.category, a.subType, ...(a.rgb ?? [null, null, null])]));
 const mem = (): StorageLike => { const m = new Map<string, string>(); return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => void m.set(k, v) }; };

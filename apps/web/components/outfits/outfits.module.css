@@ -21,3 +21,49 @@
 .anchor h2 { margin: 0; font-size: var(--fs-body); line-height: var(--lh-body); letter-spacing: 0; }
 .unlock { margin-top: var(--s12); padding-top: var(--s4); border-top: var(--hairline-w) solid var(--rule); }
 .unlock h2 { margin: 0 0 var(--s1); }
+
+.grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s6); align-items: start; }
+@media (min-width: 64rem) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.flatlay { list-style: none; margin: 0 0 var(--s3); padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4) var(--s3); }
+@media (min-width: 40rem) { .flatlay { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.piece { display: grid; grid-template-rows: auto 1fr auto; gap: var(--s2); align-content: start; }
+.photo { aspect-ratio: 3 / 4; width: 100%; background: var(--paper); border: var(--hairline-w) solid var(--rule); overflow: hidden; }
+.pieceName { margin: 0; display: grid; gap: var(--s1); font-size: var(--fs-label); line-height: var(--lh-label); }
+.pieceName .title { text-transform: uppercase; }
+.piece button { width: 100%; }
+.choiceDelta { margin-left: auto; flex: none; font-size: var(--fs-label); line-height: var(--lh-label); }
+.unlockLine { display: block; }
+.choices { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+.choice .thumb { width: 3.5rem; }
+
+/* Demo outfit scores (no-login demo only) */
+.scoreBlock { margin: 0 0 var(--s4); }
+.scoreBlock .match { margin-bottom: 0; }
+.scoreBlock .muted { margin-top: var(--s1); margin-bottom: 0; }
+.raised { color: var(--accent); font-weight: 500; }
+.lowered { color: var(--muted); }
+.sheetGroup { margin: var(--s2) 0 0; font-size: var(--fs-label); line-height: var(--lh-label); font-weight: 500; text-transform: uppercase; letter-spacing: 0; }
+.more { margin-top: var(--s8); }
+.more > h2 { margin: 0 0 var(--s3); padding-top: var(--s4); border-top: var(--hairline-w) solid var(--rule); font-size: var(--fs-body); line-height: var(--lh-body); letter-spacing: 0; }
+.moreList { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+.moreItem { border: var(--hairline-w) solid var(--rule); background: var(--surface); }
+.moreRow { width: 100%; justify-content: flex-start; gap: var(--s4); padding: var(--s2) var(--s3); text-align: left; font-weight: 400; border: 0; flex-wrap: wrap; }
+.moreRow[aria-expanded='true'] { background: var(--row-selected); color: var(--text); }
+.moreRank { flex: none; min-width: 2.5rem; font-weight: 500; }
+.strip { display: flex; gap: var(--s1); flex-wrap: wrap; flex: 1; min-width: 0; }
+.moreScore { flex: none; display: inline-flex; align-items: center; gap: var(--s2); }
+.tag { flex: none; padding: 0 var(--s2); border: var(--hairline-w) solid var(--rule); font-size: var(--fs-label); line-height: var(--lh-label); }
+.moreBody { padding: var(--s4); border-top: var(--hairline-w) solid var(--rule); }
+.notOwned { margin: 0; font-size: var(--fs-label); line-height: var(--lh-label); text-transform: uppercase; color: var(--muted); }
+.buy2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+.buy2 button { width: 100%; min-width: 0; overflow-wrap: anywhere; }
+
+/* Score explanation (demo): the table scrolls inside its own box, never the page */
+.explain { margin: var(--s2) 0 var(--s3); }
+.explain p { margin: 0 0 var(--s2); font-size: var(--fs-label); line-height: var(--lh-label); }
+.explain ol { margin: 0 0 var(--s2); padding-left: var(--s4); font-size: var(--fs-label); line-height: var(--lh-label); }
+.tableBox { max-width: 100%; overflow-x: auto; margin: 0 0 var(--s2); border: var(--hairline-w) solid var(--rule); }
+.scoreTable { width: 100%; min-width: 36rem; border-collapse: collapse; font-size: var(--fs-label); line-height: var(--lh-label); }
+.scoreTable th, .scoreTable td { padding: var(--s1) var(--s2); text-align: left; vertical-align: top; font-weight: 400; border-bottom: var(--hairline-w) solid var(--hairline); }
+.scoreTable thead th { text-transform: uppercase; border-bottom: var(--hairline-w) solid var(--rule); }
+.scoreTable tbody th { text-transform: uppercase; }

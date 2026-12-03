@@ -1,5 +1,19 @@
 {
-  "comment": "Hand-written (WO-0120). types: H&M product_type_name -> [taxonomy category, sub-type]; a type that is not listed is skipped. colours: H&M colour_group_name -> a family of jobs/collector/mapping/colour.json (its reference RGB is used); null = no colour recorded. Nothing here is learned from data.",
+  "comment": "Hand-written (WO-0120). types: H&M product_type_name -> [taxonomy category, sub-type]; a type that is not listed is skipped. colours: H&M colour_group_name -> a family of jobs/collector/mapping/colour.json (its reference RGB is used); null = no colour recorded. Nothing here is learned from data. sport_types (rows of index group Sport, section Men H&M Sport): product_type_name -> [category, sub-type]. patterns: graphical_appearance_name -> taxonomy Pattern, hand-written; a value that is not listed is Solid. Finer sub-types (Jeans, Chinos, Joggers, Hoodie, Formal shoes) are name rules in load_hm_demo_catalog.py.",
+  "sport_types": {
+    "T-shirt": ["Activewear", "Sports T-shirt"],
+    "Top": ["Activewear", "Sports T-shirt"],
+    "Trousers": ["Activewear", "Track pants"],
+    "Shorts": ["Activewear", "Sports shorts"],
+    "Jacket": ["Activewear", "Track jacket"],
+    "Hoodie": ["Tops", "Hoodie"]
+  },
+  "patterns": {
+    "Stripe": "Striped", "Check": "Checked", "Argyle": "Checked",
+    "Front print": "Graphic", "Placement print": "Graphic", "Application/3D": "Graphic", "Sequin": "Graphic",
+    "All over pattern": "Printed", "Dot": "Printed", "Mixed solid/pattern": "Printed",
+    "Colour blocking": "Other", "Jacquard": "Other", "Lace": "Other", "Other pattern": "Other"
+  },
   "types": {
     "Trousers": ["Bottoms", "Trousers"],
     "Shorts": ["Bottoms", "Shorts"],

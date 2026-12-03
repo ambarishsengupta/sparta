@@ -8,12 +8,18 @@ import type { GuideScore } from './demo-guide-score';
 
 /**
  * DEMO OUTFIT SCORES (no-login demo only). Every score is worked out from the Sparta Outfit Guide by lib/demo-guide-score.ts: the closest guide look,
- * slot by slot (sub-type for shape, CIELAB distance for colour; the colours of guide pieces are approximate, chosen by name). Deterministic: the same outfit gives the same score.
+ * the mean of its three closest guide looks (graded sub-type shape, CIELAB distance for colour, slot weights), plus pairing rules and formality rules, score version 2 ( the colours of guide pieces are approximate, chosen by name). Deterministic: the same outfit gives the same score.
  * This file ranks all ten outfits of a view (rankAllTen: the top three and #4 to #10, best guide score first) and keeps the demo helpers for swaps.
  */
 export const SLOT_ORDER: readonly Slot[] = ['top', 'bottom', 'layer', 'footwear', 'accessory'];
 export type Pieces = Record<Slot, ItemId | null>;
 export const MORE_COUNT = 7;
+/**
+ * Candidates per slot the demo's outfit search keeps (the engine's default is 8). The largest of Infinity, 16, 12, 10 whose slowest occasion builds in at most 400 ms.
+ * Measured on this Mac, 60-item H&M wardrobe, 2026-12-03, north, full rankAllTen, one fresh process per value, slowest occasion (Casual, pool size):
+ * 8: 106 ms (3712); 10: 195 ms (7320); 12: 300 ms (11616); 16: 464 ms (17402); Infinity: 485 ms (18568). So 12.
+ */
+export const DEMO_PER_SLOT = 12;
 const BUY_TARGET = 2; // of the seven, up to this many are built with H&M pieces the user does not own
 
 export const itemSetKey = (items: Pieces): string => Object.values(items).filter((id): id is string => id !== null).sort().join('+');
@@ -41,7 +47,7 @@ export interface BuiltMore { outfits: MoreOutfit[]; catalogue: ReadonlyMap<strin
 /** The ten ranked outfits at the start of a view: `top` are the three cards (Card, built like the engine's), `more` is #4 to #10. */
 export interface RankedTen extends BuiltMore { top: Card[]; poolSize: number; scored: number }
 
-/* Every outfit of the pool is scored: measured at 1 to 25 ms for the "Office regular" wardrobe on every occasion (pools of 27 to 490 outfits), far under the 300 ms limit, so there is no cut-off. */
+/* Every outfit of the pool is scored, no cut-off: DEMO_PER_SLOT is what keeps the slowest occasion of the 60-item H&M wardrobe under 400 ms. */
 const byKey = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0);
 const sharedPieces = (a: readonly string[], b: readonly string[]): number => a.filter((id) => b.includes(id)).length;
 
@@ -55,8 +61,8 @@ const sharedPieces = (a: readonly string[], b: readonly string[]): number => a.f
  *  Invariant: the ten guide scores, outfit 1 to #10, never go up. It is true by construction; a broken one throws (in every build, see the check at the end), it is never re-sorted away.
  * After this nothing re-sorts: a swap changes one outfit's score in place.
  */
-export function rankAllTen(own: readonly Item[], ctx: Ctx, catalogue: readonly CatalogueItem[]): RankedTen | null {
-  const ranked = rankedPool(own.filter((i) => i.status === 'active'), ctx);
+export function rankAllTen(own: readonly Item[], ctx: Ctx, catalogue: readonly CatalogueItem[], perSlot: number = DEMO_PER_SLOT): RankedTen | null {
+  const ranked = rankedPool(own.filter((i) => i.status === 'active'), ctx, { perSlot });
   if ('missing' in ranked) return null;
   const engineOrder = (a: Scored, b: Scored): number => b.evaluation.score - a.evaluation.score || byKey(a.key, b.key);
   const pool = [...ranked.pool].sort(engineOrder);

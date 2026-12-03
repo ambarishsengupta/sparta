@@ -59,6 +59,7 @@
 /* Score explanation (demo): the table scrolls inside its own box, never the page */
 .explain { margin: var(--s2) 0 var(--s3); }
 .explain p { margin: 0 0 var(--s2); font-size: var(--fs-label); line-height: var(--lh-label); }
+.explain ol { margin: 0 0 var(--s2); padding-left: var(--s4); font-size: var(--fs-label); line-height: var(--lh-label); }
 .tableBox { max-width: 100%; overflow-x: auto; margin: 0 0 var(--s2); border: var(--hairline-w) solid var(--rule); }
 .scoreTable { width: 100%; min-width: 36rem; border-collapse: collapse; font-size: var(--fs-label); line-height: var(--lh-label); }
 .scoreTable th, .scoreTable td { padding: var(--s1) var(--s2); text-align: left; vertical-align: top; font-weight: 400; border-bottom: var(--hairline-w) solid var(--hairline); }

@@ -74,3 +74,6 @@ workflow/evidence/Demo/screenshots/hm-*
 .env
 .env.*
 !.env.example
+
+# Demo-PPT (owner, 2026-12-03): the guide PDF and deck hold other brands' product photos; kept local, never published on this public repo
+Demo-PPT/

@@ -25,7 +25,7 @@ export interface CardProps {
 export function OutfitCard({ card, index, items, onAccept, onReject, onSwap, sameAs = null, anchorId, demoScore }: CardProps) {
   const n = index + 1;
   const percent = matchPercent(card);
-  const { line, rest } = reasonSummary(card);
+  const { line, rest } = reasonSummary(card); // in the demo the rest joins the score explanation (one block per outfit)
   return (
     <>
       <h2 id={`outfit-title-${n}`} tabIndex={-1} className={styles.heading}>Outfit {n}{card.saved ? ' (saved)' : ''}</h2>
@@ -47,7 +47,7 @@ export function OutfitCard({ card, index, items, onAccept, onReject, onSwap, sam
         })}
       </ul>
       <p className={styles.line}>{line}</p>
-      {rest.length > 0 && (
+      {rest.length > 0 && !demoScore && (
         <details>
           <summary>Why this outfit?</summary>
           <ul className={styles.reasons} aria-label={`More reasons for outfit ${n}`}>
@@ -65,7 +65,7 @@ export function OutfitCard({ card, index, items, onAccept, onReject, onSwap, sam
               <span style={{ width: `${demoScore.value}%` }} />
             </div>
           </div>
-          <ScoreExplain score={demoScore.explain} label={`outfit ${n}`} />
+          <ScoreExplain score={demoScore.explain} label={`outfit ${n}`} reasons={card.reasons} />
         </div>
       ) : percent === null ? (
         <p className="muted">Swapped by you, so it is not scored again.</p>

@@ -4,18 +4,18 @@ import { SLOT_LABEL } from '../../lib/suggestions-view-model';
 import styles from './outfits.module.css';
 
 /**
- * "How this score works" (no-login demo only, score version 2): the three closest guide looks, the slot table of the closest one, the look match
- * (the average of the three), each rule and penalty that applied, the score sum, the setting rule, and the line that the garment model is off.
+ * "Why this outfit and score" (no-login demo only, score version 2): the three closest guide looks, the slot table of the closest one, the look match
+ * (the average of the three), each rule and penalty that applied, the score sum, the setting rule, and the line that the garment model is off; then, when there are any, "Rules it meets" (the engine's reasons for the outfit).
  * The table scrolls sideways inside its own box, so the page itself never does.
  */
 const lookTitle = (look: GuideScore['closest']['look']): string => `${look.id} ${look.title}, ${look.activity ? `${look.setting} / ${look.activity}` : look.setting}, seasons: ${look.seasons.join(' + ')}`;
 const slotLabel = (s: SlotMatch): string => (s.slot === 'accessory' ? 'Belt' : SLOT_LABEL[s.slot]);
 const shapeWords = (s: SlotMatch): string => (s.sameSubType ? 'same sub-type' : s.shape >= SHAPE_CLOSE_FROM ? 'close sub-type' : 'different sub-type');
 
-export function ScoreExplain({ score, label }: { score: GuideScore; label: string }) {
+export function ScoreExplain({ score, label, reasons = [] }: { score: GuideScore; label: string; reasons?: readonly string[] }) {
   return (
     <details className={styles.explain}>
-      <summary>How this score works</summary>
+      <summary>Why this outfit and score</summary>
       <p>The three closest guide looks:</p>
       <ol>
         {score.looks.map((l) => <li key={l.look.id}>{`${lookTitle(l.look)}: look match ${(100 * l.match).toFixed(1)}`}</li>)}
@@ -47,6 +47,14 @@ export function ScoreExplain({ score, label }: { score: GuideScore; label: strin
       <p className="muted">closeness = 0.6 × shape + 0.4 × colour; slots weighted top 0.25, bottom 0.25, layer 0.2, shoes 0.2, belt 0.1. colour = 1 − ΔE / 100 (CIE76, never below 0). Guide piece colours are approximate, chosen by name.</p>
       <p className="muted">{score.rule}</p>
       <p className="muted">{GARMENT_MODEL_NOTE}</p>
+      {reasons.length > 0 && (
+        <>
+          <h4 className={styles.sheetGroup}>Rules it meets</h4>
+          <ul className={styles.reasons} aria-label={`Rules it meets, ${label}`}>
+            {reasons.map((r, i) => <li key={`${i}-${r}`}>{r}</li>)}
+          </ul>
+        </>
+      )}
     </details>
   );
 }

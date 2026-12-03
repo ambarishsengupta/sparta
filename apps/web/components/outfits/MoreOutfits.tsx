@@ -41,13 +41,15 @@ interface Flash { text: string; raised: boolean }
  * Demo, ranks 4 to 10: a condensed list under the top three, ranks 4 to 10 of the ten outfits ranked by guide score (rankAllTen: every one scores no higher than card 3, best first). It is sorted once when built and not again after a swap, so rows do not jump. One row per outfit (rank, small photos, score, "N TO BUY"); a click opens it in place (one at a time)
  * to the same photo layout as the top three. A piece the user does not own can be bought or wished for here, exactly as on a catalogue card.
  */
-export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, closeSignal, onSheetOpen, onBought }: {
+export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, anchorId, closeSignal, onSheetOpen, onBought }: {
   initial: MoreOutfit[];
   catalogue: ReadonlyMap<string, CatalogueItem>;
   own: readonly StoredItem[];
   byId: ReadonlyMap<string, StoredItem>;
   ctx: Ctx;
   topCards: readonly Card[];
+  /** Complete the look: the item every outfit here keeps, so it gets no Swap button and no swap may push it out. */
+  anchorId?: string;
   /** Changes when the top-three sheet opens, so this sheet closes (one swap sheet at a time). */
   closeSignal: number;
   onSheetOpen: () => void;
@@ -91,15 +93,21 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, clos
   const sheetFor = (o: MoreOutfit, slot: Slot) => {
     const sheetItems: Item[] = [...own.filter((i) => i.status === 'active'), ...chipsFor(o.items).flatMap((c) => { const i = catalogueItems.get(c.id); return i ? [i] : []; })];
     const skus = new Set(chipsFor(o.items).map((c) => pieceOf(c.id).photoId).filter(Boolean));
-    const choices = swapChoices({ items: o.items, score: 0, reasons: [], ruleIds: [] }, slot, sheetItems, {}, ctx).filter((id) => !skus.has(byId.get(id)?.photoId ?? ''));
+    const now = scoreOf(o).score;
+    const deltas = new Map<string, number>(); // the change each choice would make to this outfit's guide score; a choice that would break a rule (or push the anchor out) is not listed
+    for (const id of swapChoices({ items: o.items, score: 0, reasons: [], ruleIds: [] }, slot, sheetItems, {}, ctx).filter((c) => !skus.has(byId.get(c)?.photoId ?? ''))) {
+      const next = swapMore(o.items, slot, id, ctx, itemOf);
+      if (next && (anchorId === undefined || Object.values(next).includes(anchorId))) deltas.set(id, guideScoreOfIds(next, ctx, itemOf).score - now);
+    }
+    const choices = [...deltas.keys()]; // swapChoices order: most similar first
     const featured = [...new Set(topCards.map((c) => c.items[slot]).filter((id): id is string => id !== null))].filter((id) => choices.includes(id));
-    return { choices, featured };
+    return { choices, featured, deltas };
   };
   const pick = (o: MoreOutfit, slot: Slot, id: string) => {
     const next = swapMore(o.items, slot, id, ctx, itemOf);
     setSwap(null);
     if (!next) return;
-    const after = outfits.map((x) => (x.id === o.id ? { ...x, items: next } : x));
+    const after = outfits.map((x) => (x.id === o.id ? { id: x.id, items: next } : x)); // the engine's reasons were for the outfit as built, so they go after a swap
     say(o.id, guideScoreOfIds(next, ctx, itemOf).score - scoreOf(o).score); // the change the person sees: the new score minus the old
     setOutfits(after);
   };
@@ -145,11 +153,13 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, clos
                           <div className={styles.photo}><ProductPhoto id={p.photoId} name={p.name} /></div>
                           <p className={styles.pieceName}>
                             <span className="title">{p.name}</span>
-                            <span className="muted">{c.slots.map((s) => SLOT_LABEL[s]).join(' and ')}</span>
+                            <span className="muted">{c.slots.map((s) => SLOT_LABEL[s]).join(' and ')}{c.id === anchorId ? ' · your pick' : ''}</span>
                             {unowned && <span className={styles.notOwned}>Not in your wardrobe · {p.item!.price !== null ? `₹${p.item!.price}` : 'no price'}</span>}
                           </p>
-                          <button type="button" data-swap-more={`${o.id}:${c.slots[0]}`} aria-label={`Swap ${p.name}`}
-                            onClick={() => { opener.current = `${o.id}:${c.slots[0]}`; onSheetOpen(); setSwap({ id: o.id, slot: c.slots[0]!, signal: closeSignal }); }}>Swap</button>
+                          {c.id !== anchorId && (
+                            <button type="button" data-swap-more={`${o.id}:${c.slots[0]}`} aria-label={`Swap ${p.name}`}
+                              onClick={() => { opener.current = `${o.id}:${c.slots[0]}`; onSheetOpen(); setSwap({ id: o.id, slot: c.slots[0]!, signal: closeSignal }); }}>Swap</button>
+                          )}
                           {p.item !== null && (
                             <BuyBar item={p.item!} wished={wishedKeys.has(hmPhotoId(p.item!.sku, p.item!.source) ?? p.item!.name)}
                               onBought={() => { setBought((b) => new Set(b).add(c.id)); onBought(); }} />
@@ -166,10 +176,10 @@ export function MoreOutfits({ initial, catalogue, own, byId, ctx, topCards, clos
                         <span style={{ width: `${score}%` }} />
                       </div>
                     </div>
-                    <ScoreExplain score={detail} label={`the outfit ranked ${rank}`} />
+                    <ScoreExplain score={detail} label={`the outfit ranked ${rank}`} reasons={o.reasons ?? []} />
                   </div>
                   {sheet && swap && (
-                    <SwapSheet slot={swap.slot} items={byId} choices={sheet.choices} featured={sheet.featured} titleId="swap-title-more"
+                    <SwapSheet slot={swap.slot} items={byId} choices={sheet.choices} featured={sheet.featured} deltas={sheet.deltas} titleId="swap-title-more"
                       onPick={(id) => pick(o, swap.slot, id)} onClose={() => setSwap(null)} />
                   )}
                 </div>

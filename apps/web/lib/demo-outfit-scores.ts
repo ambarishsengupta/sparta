@@ -31,7 +31,8 @@ export const deltaText = (d: number): string | null => (d === 0 ? null : d > 0 ?
 
 type Scored = Exclude<ReturnType<typeof rankedPool>, { missing: string[] }>['pool'][number];
 
-export interface MoreOutfit { id: string; items: Pieces }
+/** `reasons`: the engine's reasons for an own-wardrobe outfit as it was built (none for an outfit with H&M pieces, which the engine never scored; the screen drops them after a swap). */
+export interface MoreOutfit { id: string; items: Pieces; reasons?: string[] }
 
 /** The catalogue item as the engine reads an item; null when its colour is unknown. */
 export function catalogueAsItem(c: CatalogueItem): Item | null {
@@ -52,8 +53,8 @@ const byKey = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0);
 const sharedPieces = (a: readonly string[], b: readonly string[]): number => a.filter((id) => b.includes(id)).length;
 
 /**
- * Rank all ten (no-login demo, a view that starts without an anchor; Complete the look keeps the engine's cards).
- *  1. Pool: the engine's valid outfits from the user's own wardrobe (`rankedPool`). Every one is scored with `guideScore`
+ * Rank all ten (no-login demo). With `anchor` (Complete the look) the pool holds only outfits that contain that item, and a buy outfit never replaces the anchor's slot or slots.
+ *  1. Pool: the engine's valid outfits from the user's own wardrobe (`rankedPool`, with the anchor when there is one). Every one is scored with `guideScore`
  * *  2. Top three: the best three by guide score (ties: higher engine score, then the key). A candidate that shares more than 2 piece ids with a card already chosen is skipped;
  *     if that leaves fewer than three the limit is relaxed to 3 shared pieces, then removed. The three are built like the engine's cards (key, items, engine score, `reasonsFor`).
  *  3. #4 to #10: up to seven outfits, every one with a guide score no higher than card 3's, none of the top three: own combinations (a reused piece costs 0.04, as before) and up to 2 "buy" outfits
@@ -61,9 +62,10 @@ const sharedPieces = (a: readonly string[], b: readonly string[]): number => a.f
  *  Invariant: the ten guide scores, outfit 1 to #10, never go up. It is true by construction; a broken one throws (in every build, see the check at the end), it is never re-sorted away.
  * After this nothing re-sorts: a swap changes one outfit's score in place.
  */
-export function rankAllTen(own: readonly Item[], ctx: Ctx, catalogue: readonly CatalogueItem[], perSlot: number = DEMO_PER_SLOT): RankedTen | null {
-  const ranked = rankedPool(own.filter((i) => i.status === 'active'), ctx, { perSlot });
+export function rankAllTen(own: readonly Item[], ctx: Ctx, catalogue: readonly CatalogueItem[], perSlot: number = DEMO_PER_SLOT, anchor?: string): RankedTen | null {
+  const ranked = rankedPool(own.filter((i) => i.status === 'active'), ctx, { perSlot, ...(anchor ? { anchor } : {}) });
   if ('missing' in ranked) return null;
+  const anchorItem = ranked.anchor;
   const engineOrder = (a: Scored, b: Scored): number => b.evaluation.score - a.evaluation.score || byKey(a.key, b.key);
   const pool = [...ranked.pool].sort(engineOrder);
   const scoredPool = pool.map((s) => ({ s, guide: guideScore(s.outfit, ctx).score, key: itemSetKey(idsOf(s.outfit)) }));
@@ -83,13 +85,14 @@ export function rankAllTen(own: readonly Item[], ctx: Ctx, catalogue: readonly C
   const topKeys = top.map((t) => t.key);
   const cards: Card[] = top.map((t) => {
     const { reasons, ruleIds } = reasonsFor(t.s.evaluation, ctx);
-    return { key: t.key, items: idsOf(t.s.outfit), score: t.s.evaluation.score, reasons, ruleIds, saved: false, swaps: 0 };
+    // with an anchor the engine puts its own reason first ("Built around your <name>", rule id ANCHOR); the text is the same as packages/rules/src/anchor.ts, which does not export it
+    return { key: t.key, items: idsOf(t.s.outfit), score: t.s.evaluation.score, reasons: anchorItem ? [`Built around your ${anchorItem.name}`, ...reasons] : reasons, ruleIds: anchorItem ? ['ANCHOR', ...ruleIds] : ruleIds, saved: false, swaps: 0 };
   });
 
   // own combinations for #4 to #10, spread out: a piece already used by the top three or by an earlier pick costs 0.04
   const used = new Map<string, number>();
   for (const k of topKeys) for (const id of k.split('+')) used.set(id, (used.get(id) ?? 0) + 1);
-  const chosen: { outfit: Record<Slot, Item | null>; base: number; key: string }[] = [];
+  const chosen: { outfit: Record<Slot, Item | null>; base: number; key: string; reasons?: string[] }[] = [];
   const left = scoredPool.filter((c) => !topKeys.includes(c.key) && c.guide <= cap).map((c) => c.s);
   while (chosen.length < MORE_COUNT && left.length > 0) {
     let best = 0;
@@ -99,7 +102,8 @@ export function rankAllTen(own: readonly Item[], ctx: Ctx, catalogue: readonly C
       if (value > bestValue) { best = i; bestValue = value; }
     });
     const [pick] = left.splice(best, 1);
-    chosen.push({ outfit: pick!.outfit, base: pick!.evaluation.score, key: itemSetKey(idsOf(pick!.outfit)) });
+    const { reasons } = reasonsFor(pick!.evaluation, ctx);
+    chosen.push({ outfit: pick!.outfit, base: pick!.evaluation.score, key: itemSetKey(idsOf(pick!.outfit)), reasons: anchorItem ? [`Built around your ${anchorItem.name}`, ...reasons] : reasons });
     for (const id of pick!.ids) used.set(id, (used.get(id) ?? 0) + 1);
   }
 
@@ -108,9 +112,9 @@ export function rankAllTen(own: readonly Item[], ctx: Ctx, catalogue: readonly C
   const shop = catalogue.flatMap((c) => { const item = catalogueAsItem(c); return item && !(c.sku && ownSkus.has(c.sku)) ? [{ c, item }] : []; }).sort((a, b) => (a.c.id < b.c.id ? -1 : 1));
   const byCatalogueId = new Map(catalogue.map((c) => [c.id, c]));
   const boughtFrom = new Set<string>();
-  const buys: { outfit: Record<Slot, Item | null>; base: number; key: string }[] = [];
+  const buys: { outfit: Record<Slot, Item | null>; base: number; key: string; reasons?: string[] }[] = [];
   const seen = new Set([...topKeys, ...chosen.map((c) => c.key)]);
-  const lone = (o: Record<Slot, Item | null>, slot: Slot): boolean => o[slot] !== null && SLOT_ORDER.filter((s) => o[s]?.id === o[slot]!.id).length === 1;
+  const lone = (o: Record<Slot, Item | null>, slot: Slot): boolean => o[slot] !== null && o[slot]!.id !== anchorItem?.id && SLOT_ORDER.filter((s) => o[s]?.id === o[slot]!.id).length === 1;
   const replacements = (o: Record<Slot, Item | null>, slot: Slot) => {
     const now = o[slot]!;
     return shop.filter((s) => !boughtFrom.has(s.c.id) && s.c.occasions.includes(ctx.occasion) && soloSlot(s.item, slot, ctx.occasion))
@@ -146,7 +150,7 @@ export function rankAllTen(own: readonly Item[], ctx: Ctx, catalogue: readonly C
 
   // sorted by the real guide score, best first (a stable sort: ties keep the engine's order)
   const sorted = merged.map((m, i) => ({ m, i, score: guideScore(m.outfit, ctx).score })).sort((a, b) => b.score - a.score || a.i - b.i);
-  const out: MoreOutfit[] = sorted.map(({ m }, i) => ({ id: `more-${i + 1}`, items: idsOf(m.outfit) }));
+  const out: MoreOutfit[] = sorted.map(({ m }, i) => ({ id: `more-${i + 1}`, items: idsOf(m.outfit), ...(m.reasons ? { reasons: m.reasons } : {}) }));
   const used2 = new Map<string, CatalogueItem>();
   for (const m of out) for (const id of Object.values(m.items)) { const c = id ? byCatalogueId.get(id) : undefined; if (c) used2.set(c.id, c); }
 

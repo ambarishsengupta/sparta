@@ -31,6 +31,8 @@
 .pieceName { margin: 0; display: grid; gap: var(--s1); font-size: var(--fs-label); line-height: var(--lh-label); }
 .pieceName .title { text-transform: uppercase; }
 .piece button { width: 100%; }
+.choiceDelta { margin-left: auto; flex: none; font-size: var(--fs-label); line-height: var(--lh-label); }
+.unlockLine { display: block; }
 .choices { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
 .choice .thumb { width: 3.5rem; }
 

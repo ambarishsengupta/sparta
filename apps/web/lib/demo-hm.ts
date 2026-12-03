@@ -15,9 +15,9 @@ export interface HmArticle { sku: string; name: string; category: Category; subT
 const GREY: [number, number, number] = [110, 120, 130];
 const byte = (n: unknown): n is number => typeof n === 'number' && Number.isInteger(n) && n >= 0 && n <= 255;
 
-/** The owner's demo rule of 2026-11-30: a Footwear article that is Sneakers or Boots and Black or Brown is shown as Formal shoes (Sandals stay Sandals). Applied once, at parsing, so every screen sees the same sub-type. */
+/** The owner's demo rule of 2026-11-30, narrowed by the owner on 2026-12-03 (sneakers stay Sneakers): a Footwear article that is Boots and Black or Brown is shown as Formal shoes. Applied once, at parsing, so every screen sees the same sub-type. */
 function formalIfDark(category: Category, subType: SubType, rgb: [number, number, number]): SubType {
-  if (category !== 'Footwear' || (subType !== 'Sneakers' && subType !== 'Boots')) return subType;
+  if (category !== 'Footwear' || subType !== 'Boots') return subType;
   const family = colourFamily(...rgb);
   return family === 'Black' || family === 'Brown' ? 'Formal shoes' : subType;
 }

@@ -40,11 +40,11 @@ export function parseHmArticles(raw: string | null): HmArticle[] {
   });
 }
 
-const SIZES: Partial<Record<Category, string[]>> = { Tops: ['S', 'M', 'L'], Outerwear: ['M', 'L'], Bottoms: ['30', '32', '34'], Footwear: ['8', '9', '10'] };
+export const SIZES: Partial<Record<Category, string[]>> = { Tops: ['S', 'M', 'L'], Outerwear: ['M', 'L'], Bottoms: ['30', '32', '34'], Footwear: ['8', '9', '10'] };
 const PRICE: Partial<Record<Category, number>> = { Tops: 799, Bottoms: 1499, Footwear: 2999, Outerwear: 3999, Accessories: 899 };
 const NEUTRAL_FAMILIES = ['White', 'Black', 'Navy', 'Grey'];
 /** Soft occasion tags by sub-type (the engine's hard rules are separate). Sneakers get Work only in a neutral colour family (White, Black, Navy or Grey). */
-function occasionsOf(s: SubType, family: ColourFamily | null): Occasion[] {
+export function occasionsOf(s: SubType, family: ColourFamily | null): Occasion[] {
   if (['Shirt', 'Polo', 'Chinos', 'Watch', 'Belt'].includes(s)) return ['Casual', 'Work', 'Date'];
   if (s === 'Trousers') return ['Work', 'Formal', 'Date'];
   if (['Formal shoes', 'Blazer', 'Tie'].includes(s)) return ['Work', 'Formal', 'Date', 'Party'];
@@ -55,7 +55,7 @@ function occasionsOf(s: SubType, family: ColourFamily | null): Occasion[] {
   return ['Casual', 'Travel'];
 }
 /** The seasons rule of demo-data.sh: Activewear all year, Outerwear Autumn and Winter, Shorts, Sandals and T-shirts Spring and Summer, the rest all year. */
-const seasonsOf = (c: Category, s: SubType): Season[] => (c === 'Activewear' ? ['All year'] : c === 'Outerwear' ? ['Autumn', 'Winter'] : ['Shorts', 'Sandals', 'T-shirt'].includes(s) ? ['Spring', 'Summer'] : ['All year']);
+export const seasonsOf = (c: Category, s: SubType): Season[] => (c === 'Activewear' ? ['All year'] : c === 'Outerwear' ? ['Autumn', 'Winter'] : ['Shorts', 'Sandals', 'T-shirt'].includes(s) ? ['Spring', 'Summer'] : ['All year']);
 const familyOf = (a: HmArticle): ColourFamily | null => colourFamily(...(a.rgb ?? GREY));
 const hexOf = (a: HmArticle): string => rgbToHex(...(a.rgb ?? GREY));
 

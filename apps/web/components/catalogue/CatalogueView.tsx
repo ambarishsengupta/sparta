@@ -6,6 +6,7 @@ import { NO_CATALOGUE_FILTER, STYLES, hmPhotoId, styleLabel } from '../../lib/ca
 import type { CatalogueCursor, CatalogueFilter, CatalogueItem } from '../../lib/catalogue';
 import { formatPrice } from '../../lib/money';
 import { HM_ARTICLES } from '../../lib/demo-hm';
+import { THIRD_PARTY_ITEMS } from '../../lib/demo-third-party';
 import { dataBackend } from '../../lib/supabase/config';
 import { messageOf } from '../../lib/supabase/errors';
 import { addOwnWithBarcode, noMatch, severalMatches } from '../../lib/barcode-lookup';
@@ -45,7 +46,7 @@ export function CatalogueTile({ item, onChoose, wished = false, onWished }: { it
     const failed = await attempt(async () => {
       const log = new EventLog();
       const made = await createItemLogged(repo, log, { ...form.input, catalogue: attachmentOf(item, '') }, 'catalogue');
-      await repo.purchases.create({ itemId: made.id, date: today, store: 'H&M', price: item.price!, currency: item.currency!, quantity: 1, notes: null });
+      await repo.purchases.create({ itemId: made.id, date: today, store: item.brand ?? 'H&M', price: item.price!, currency: item.currency!, quantity: 1, notes: null });
       logPurchase(log, 'catalogue');
     });
     setBusy(false);
@@ -76,7 +77,7 @@ export function CatalogueTile({ item, onChoose, wished = false, onWished }: { it
           {problem && <p role="alert" className="error">{problem}</p>}
           {confirming && (
             <div className="buy-panel" role="group" aria-label={`Confirm purchase of ${item.name}`}>
-              <p className="muted">{`${formatPrice(item.price ?? 0, item.currency ?? 'INR')} · H&M · ${today}`}</p>
+              <p className="muted">{`${formatPrice(item.price ?? 0, item.currency ?? 'INR')} · ${item.brand ?? 'H&M'} · ${today}`}</p>
               <div className="buy-buttons">
                 <button type="button" className="primary" disabled={busy} onClick={() => void buy()} aria-label={`Confirm purchase ${item.name}`}>Confirm purchase</button>
                 <button type="button" disabled={busy} onClick={() => setConfirming(false)} aria-label={`Cancel purchase ${item.name}`}>Cancel</button>
@@ -142,7 +143,7 @@ export function CatalogueView() {
   if (chosen) return <ItemForm catalogueStart={{ item: chosen, onCancel: () => setChosen(null) }} barcode={chosenCode} />;
   const pick = (patch: Partial<CatalogueFilter>) => { const n = { ...draft, ...patch }; setDraft(n); setApplied(n); };
   const filtered = JSON.stringify(applied) !== JSON.stringify(NO_CATALOGUE_FILTER);
-  const caption = catalogueCaption(dataBackend(), HM_ARTICLES.length > 0);
+  const caption = catalogueCaption(dataBackend(), HM_ARTICLES.length > 0, THIRD_PARTY_ITEMS.length > 0);
   return (
     <>
       <div className="row between">

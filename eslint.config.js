@@ -165,13 +165,13 @@ export default tseslint.config(
     rules: { 'no-restricted-syntax': ['error', FOCUSED_TEST, ...UNSAFE_HTML, SECRET_ENV, COMPUTED_ENV, UNTYPED_CLIENT, UNTYPED_FACTORY, ...DYNAMIC_FETCH_WRAPPER, ...DYNAMIC_TEST_SUPPORT] },
   },
   {
-    // The two readers of server-only variables (LLD 6): the secret-key module and the worker route.
-    files: [`${WEB}/lib/server/admin.ts`, `${WEB}/lib/server/hm-demo.ts`, `${WEB}/app/api/worker/signed-urls/route.ts`],
+    // The readers of server-only variables (LLD 6): the secret-key module, the worker route and the two local demo photo roots (H&M, third-party brands).
+    files: [`${WEB}/lib/server/admin.ts`, `${WEB}/lib/server/hm-demo.ts`, `${WEB}/lib/server/third-party-demo.ts`, `${WEB}/app/api/worker/signed-urls/route.ts`],
     rules: { 'no-restricted-syntax': ['error', FOCUSED_TEST, ...UNSAFE_HTML, COMPUTED_ENV, UNTYPED_CLIENT, UNTYPED_FACTORY, ...DYNAMIC_FETCH_WRAPPER, ...DYNAMIC_TEST_SUPPORT] },
   },
   {
     // Who may import lib/server: the route handlers and lib/server itself. They still may not build other Supabase clients.
-    files: [`${WEB}/app/api/**/route.ts`, `${WEB}/app/hm-image/[[]id]/route.ts`, `${WEB}/lib/server/**/*.ts`],
+    files: [`${WEB}/app/api/**/route.ts`, `${WEB}/app/hm-image/[[]id]/route.ts`, `${WEB}/app/3p-image/[[]id]/route.ts`, `${WEB}/lib/server/**/*.ts`],
     ignores: TESTS,
     rules: { '@typescript-eslint/no-restricted-imports': restrictImports(SUPABASE_FACTORIES, FETCH_WRAPPERS, NO_TEST_SUPPORT) },
   },

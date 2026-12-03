@@ -57,8 +57,15 @@ const sourceNameFrom = (v: unknown): string | undefined => {
   const name = typeof v === 'object' && v !== null && !Array.isArray(v) ? (v as Row).name : undefined;
   return typeof name === 'string' && name !== '' ? name : undefined;
 };
-/** The 10-digit H&M article id whose photograph a tile may show: only for the `hm-demo` source and a sku of exactly 10 digits. */
-export const hmPhotoId = (sku: string | undefined, source: string | undefined): string | null => (source === HM_DEMO_SOURCE && sku !== undefined && /^[0-9]{10}$/.test(sku) ? sku : null);
+/** The local third-party brand demo (start-demo.sh --3p): its rows carry the photo's file slug as their sku. */
+export const THIRD_PARTY_DEMO_SOURCE = '3p-demo';
+/** The id of the photograph a tile may show: the 10-digit H&M article id for the `hm-demo` source, or `3p-<slug>` for the `3p-demo` source (lower-case letters, digits and hyphens); null otherwise. */
+export const hmPhotoId = (sku: string | undefined, source: string | undefined): string | null => {
+  if (sku === undefined) return null;
+  if (source === HM_DEMO_SOURCE) return /^[0-9]{10}$/.test(sku) ? sku : null;
+  if (source === THIRD_PARTY_DEMO_SOURCE) return /^[a-z0-9][a-z0-9-]{0,119}$/.test(sku) ? `3p-${sku}` : null;
+  return null;
+};
 
 /** A catalogue row, or null when it cannot be shown (no id, name or link, or a category and sub-type the taxonomy does not know). */
 export function catalogueFromRow(r: Row): CatalogueItem | null {

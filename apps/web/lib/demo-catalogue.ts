@@ -2,6 +2,7 @@ import type { Category, Fit, Material, SubType } from '@sparta/taxonomy';
 import { colourFamily, hexToRgb } from '@sparta/taxonomy';
 import type { CatalogueItem } from './catalogue';
 import { HM_ARTICLES, hmCatalogue } from './demo-hm';
+import { THIRD_PARTY_ITEMS } from './demo-third-party';
 
 /**
  * SYNTHETIC demo catalogue for the browser-only (no-login) prototype: 40 invented items (8 garments x 5 colours) under 8 invented brands, so the
@@ -24,5 +25,6 @@ export const DEMO_CATALOGUE_SYNTHETIC_ITEMS: readonly CatalogueItem[] = TEMPLATE
   productUrl: `/demo/DEMO-${String(t * 5 + c + 1).padStart(4, '0')}`,
 })));
 
-/** The picker's list: the 40 synthetic items, or, in the local no-login H&M demo (`start-demo.sh --no-login --hm`, WO-0122), the H&M demo articles in their place. */
-export const DEMO_CATALOGUE: readonly CatalogueItem[] = HM_ARTICLES.length > 0 ? hmCatalogue(HM_ARTICLES) : DEMO_CATALOGUE_SYNTHETIC_ITEMS;
+/** The picker's list: the 40 synthetic items, or, in the local no-login demo, the real products in their place: the H&M demo articles (`--hm`, WO-0122) and the third-party brand items (`--3p`), together when both are on. */
+const REAL_ITEMS: readonly CatalogueItem[] = [...hmCatalogue(HM_ARTICLES), ...THIRD_PARTY_ITEMS];
+export const DEMO_CATALOGUE: readonly CatalogueItem[] = REAL_ITEMS.length > 0 ? REAL_ITEMS : DEMO_CATALOGUE_SYNTHETIC_ITEMS;
